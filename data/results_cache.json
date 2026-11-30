@@ -13,6 +13,34 @@
   "checked": "2026-11-28",
   "source": "web search"
  },
+ "ABB": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Q3 CY26: Rev ₹3,738 Cr +19%, PAT ₹443 Cr +8–10% YoY",
+  "checked": "2026-11-30",
+  "source": "web search"
+ },
+ "ABBOTINDIA": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "PAT ₹453 Cr +9%, EBITDA ₹568 Cr (29.1% margin) YoY",
+  "checked": "2026-11-30",
+  "source": "web search"
+ },
+ "ABDL": {
+  "quarter": "Q2 FY27",
+  "verdict": "NA",
+  "text": "result not verified: income +15.8%, PAT reports conflict",
+  "checked": "2026-11-30",
+  "source": "web search"
+ },
+ "ABREL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "PAT ₹919 Cr vs loss ₹18 Cr, one-off pulp & paper sale gain; total income +660% YoY",
+  "checked": "2026-11-30",
+  "source": "web search"
+ },
  "ACE": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -104,6 +132,13 @@
   "checked": "2026-11-27",
   "source": "web search"
  },
+ "ANURAS": {
+  "quarter": "Q2 FY27",
+  "verdict": "NA",
+  "text": "PAT not found; Rev ₹821 Cr +11%, EBITDA +41% YoY",
+  "checked": "2026-11-30",
+  "source": "web search"
+ },
  "APOLLOHOSP": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -130,6 +165,13 @@
   "verdict": "Good",
   "text": "Rev +36.9%, PAT ₹167 Cr vs ₹56.6 Cr (+195%) YoY",
   "checked": "2026-11-28",
+  "source": "web search"
+ },
+ "AUBANK": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "PAT ₹858 Cr +53%, deposits +28.6% YoY",
+  "checked": "2026-11-30",
   "source": "web search"
  },
  "AUROPHARMA": {
@@ -174,6 +216,13 @@
   "checked": "2026-11-27",
   "source": "web search"
  },
+ "BELRISE": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev +16.7%, PAT ₹167 Cr +25% YoY",
+  "checked": "2026-11-30",
+  "source": "web search"
+ },
  "BEML": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -188,6 +237,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "BOSCHLTD": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹7,655 Cr +28.2%, PAT +19% YoY",
+  "checked": "2026-11-30",
+  "source": "web search"
+ },
  "BPLPHARMA": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -201,6 +257,13 @@
   "text": "Rev ₹5,598 Cr +16%, PAT ₹726 Cr +11% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "BSE": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev +34%, PAT ₹808 Cr +45% YoY",
+  "checked": "2026-11-30",
+  "source": "web search"
  },
  "CENTRALBK": {
   "quarter": "Q2 FY27",
@@ -223,6 +286,13 @@
   "checked": "2026-11-27",
   "source": "web search"
  },
+ "CIEINDIA": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Q3 CY26: Rev +18%, PAT ₹244 Cr +14% (co. deck says +17%) YoY",
+  "checked": "2026-11-30",
+  "source": "web search"
+ },
  "CIPLA": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -235,6 +305,13 @@
   "verdict": "Good",
   "text": "Rev ₹6,171 Cr +53.6%, PAT ₹588 Cr +56.5% YoY",
   "checked": "2026-11-28",
+  "source": "web search"
+ },
+ "COHANCE": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹477 Cr -14%, PAT -96.5% YoY",
+  "checked": "2026-11-30",
   "source": "web search"
  },
  "CRAFTSMAN": {
@@ -250,6 +327,13 @@
   "text": "Rev ₹3,563 Cr +12%, PAT ₹499 Cr +12% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "DIVISLAB": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Total income ₹3,770 Cr, PAT ₹1,127 Cr +64% YoY",
+  "checked": "2026-11-30",
+  "source": "web search"
  },
  "DLF": {
   "quarter": "Q2 FY27",

@@ -244,6 +244,13 @@
   "checked": "2026-11-27",
   "source": "web search"
  },
+ "BHARATFORG": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev +20.8%, PAT ₹279 Cr −6.9% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
+ },
  "BHEL": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -468,6 +475,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "ICICIBANK": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "NII +15.9%, PAT ₹16,333 Cr +22.3% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
+ },
  "IDEAFORGE": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -510,6 +524,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "JINDALSTEL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Gross rev ₹19,448 Cr +44%, PAT ₹771 Cr +21% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
+ },
  "KAJARIACER": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -531,6 +552,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "LAURUSLABS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹2,206 Cr +33%, PAT ₹441 Cr +126% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
+ },
  "LINDEINDIA": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -544,6 +572,13 @@
   "text": "Rev ₹3,040 Cr +12%; PAT ₹548 Cr +67% (+16.5% ex ₹165 Cr one-off), beat consensus",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "LUPIN": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev +14%, PAT ₹1,155 Cr −22% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
  },
  "MAHABANK": {
   "quarter": "Q2 FY27",
@@ -559,6 +594,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "MANKIND": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹4,338 Cr +17%, PAT ₹716 Cr +38% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
+ },
  "MARICO": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -572,6 +614,13 @@
   "text": "Rev ₹53,356 Cr +26%, PAT ₹2,466 Cr −26% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "MAZDOCK": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "PAT ₹344 Cr −54% YoY (higher provisions)",
+  "checked": "2026-12-02",
+  "source": "web search"
  },
  "METROPOLIS": {
   "quarter": "Q2 FY27",
@@ -587,12 +636,33 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "NAVINFLUOR": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev +57%, PAT ₹269 Cr +82% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
+ },
  "NSE": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
   "text": "Rev ₹4,067 Cr +11% YoY, PAT ₹2,578 Cr +23% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "NTPC": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev +21%, PAT ₹7,351 Cr +41% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
+ },
+ "OBEROIRLTY": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹1,736 Cr −6%, PAT ₹762 Cr ~flat YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
  },
  "PHOENIXLTD": {
   "quarter": "Q2 FY27",
@@ -607,6 +677,13 @@
   "text": "Rev ₹11,816 Cr +3%, PAT ₹3,866 Cr +8% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "POWERINDIA": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹2,997 Cr +63.5%, PAT ₹318 Cr +21% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
  },
  "PRESTIGE": {
   "quarter": "Q2 FY27",
@@ -628,6 +705,13 @@
   "text": "Rev ₹2,105 Cr +17%, PAT ₹263 Cr +148% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "RECLTD": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Total income −1%, PAT ₹3,478 Cr −21% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
  },
  "RELIANCE": {
   "quarter": "Q2 FY27",

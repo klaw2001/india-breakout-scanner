@@ -76,6 +76,13 @@
   "checked": "2026-11-27",
   "source": "web search"
  },
+ "AEGISVOPAK": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹271 Cr +16.6%, PAT ₹96 Cr -3.8% (owners' ₹87 Cr -2.3%) YoY",
+  "checked": "2026-12-01",
+  "source": "web search"
+ },
  "AEROPLANE": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -202,6 +209,13 @@
   "checked": "2026-11-28",
   "source": "web search"
  },
+ "BDL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Standalone: Rev ₹1,664 Cr +45%, PAT ₹183 Cr -15% YoY",
+  "checked": "2026-12-01",
+  "source": "web search"
+ },
  "BECTORFOOD": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -228,6 +242,13 @@
   "verdict": "Bad",
   "text": "Rev ₹1,192 Cr +42%, PAT ₹33 Cr -30.5% YoY",
   "checked": "2026-11-27",
+  "source": "web search"
+ },
+ "BHEL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹9,300 Cr +24%, PAT ₹821 Cr +119% YoY",
+  "checked": "2026-12-01",
   "source": "web search"
  },
  "BLUESTARCO": {
@@ -300,6 +321,13 @@
   "checked": "2026-11-27",
   "source": "web search"
  },
+ "CMPDI": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Standalone: Rev ₹593 Cr +7.5%, PAT ₹195 Cr +10% YoY",
+  "checked": "2026-12-01",
+  "source": "web search"
+ },
  "COFORGE": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -328,6 +356,20 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "DATAPATTNS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹133 Cr -57%, PAT ₹22 Cr -56% YoY",
+  "checked": "2026-12-01",
+  "source": "web search"
+ },
+ "DEEPAKFERT": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹3,334 Cr +11%, PAT ₹394 Cr +84% YoY",
+  "checked": "2026-12-01",
+  "source": "web search"
+ },
  "DIVISLAB": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -342,12 +384,26 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "DOMS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹668 Cr +17.6%, PAT ₹38 Cr -37% YoY (incl. ₹11 Cr flood loss)",
+  "checked": "2026-12-01",
+  "source": "web search"
+ },
  "EICHERMOT": {
   "quarter": "Q2 FY27",
   "verdict": "In-line",
   "text": "Rev ₹7,422 Cr +20%, PAT ₹1,573 Cr +14.9% YoY (just under the +15% Good cutoff)",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "EIHOTEL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹694 Cr +16%, PAT ₹141 Cr +21% YoY",
+  "checked": "2026-12-01",
+  "source": "web search"
  },
  "EMAMILTD": {
   "quarter": "Q2 FY27",
@@ -362,6 +418,34 @@
   "text": "PAT ₹125 Cr +92% but below street; revenue ₹24,138 Cr +78% and EBITDA beat",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "GESHIP": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,824 Cr +47%, PAT ₹1,269 Cr +118% (incl. ₹308 Cr asset-sale gains) YoY",
+  "checked": "2026-12-01",
+  "source": "web search"
+ },
+ "GLAND": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,834 Cr +23%, PAT ₹291 Cr +58% YoY",
+  "checked": "2026-12-01",
+  "source": "web search"
+ },
+ "GLAXO": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,180 Cr +21%, PAT ₹335 Cr +31% YoY",
+  "checked": "2026-12-01",
+  "source": "web search"
+ },
+ "GRAPHITE": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹826 Cr +13%, PAT ₹94 Cr +24% (after ₹22 Cr German exit charge) YoY",
+  "checked": "2026-12-01",
+  "source": "web search"
  },
  "GRASIM": {
   "quarter": "Q2 FY27",

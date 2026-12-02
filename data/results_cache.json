@@ -153,6 +153,13 @@
   "checked": "2026-11-30",
   "source": "web search"
  },
+ "APARINDS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev +21%, PAT ₹447 Cr +78% YoY",
+  "checked": "2026-12-03",
+  "source": "web search"
+ },
  "APOLLOHOSP": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -384,6 +391,13 @@
   "checked": "2026-12-01",
   "source": "web search"
  },
+ "DELHIVERY": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹3,066 Cr +20%, PAT ₹41 Cr vs ₹50 Cr loss YoY",
+  "checked": "2026-12-03",
+  "source": "web search"
+ },
  "DIVISLAB": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -426,12 +440,26 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "ENRIN": {
+  "quarter": "Q2 FY27",
+  "verdict": "NA",
+  "text": "result not found",
+  "checked": "2026-12-03",
+  "source": "web search"
+ },
  "ETERNAL": {
   "quarter": "Q2 FY27",
   "verdict": "In-line",
   "text": "PAT ₹125 Cr +92% but below street; revenue ₹24,138 Cr +78% and EBITDA beat",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "GAIL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹45,924 Cr, PAT ₹4,650 Cr, more than double YoY",
+  "checked": "2026-12-03",
+  "source": "web search"
  },
  "GESHIP": {
   "quarter": "Q2 FY27",
@@ -482,6 +510,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "HINDALCO": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹91,708 Cr +39%, PAT ₹7,533 Cr +59% YoY",
+  "checked": "2026-12-03",
+  "source": "web search"
+ },
  "ICICIBANK": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -495,6 +530,13 @@
   "text": "Rev ₹91 Cr +124%; PAT ₹6.5 Cr vs −₹19.6 Cr loss",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "INDHOTEL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹2,484 Cr +22%, consol PAT +19% YoY",
+  "checked": "2026-12-03",
+  "source": "web search"
  },
  "INDIGO": {
   "quarter": "Q2 FY27",
@@ -706,6 +748,13 @@
   "checked": "2026-12-02",
   "source": "web search"
  },
+ "NYKAA": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹3,006 Cr +28%, PAT ₹101 Cr +207% YoY",
+  "checked": "2026-12-03",
+  "source": "web search"
+ },
  "OBEROIRLTY": {
   "quarter": "Q2 FY27",
   "verdict": "In-line",
@@ -804,6 +853,27 @@
   "checked": "2026-12-02",
   "source": "web search"
  },
+ "SIEMENS": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹5,734 Cr +17%, PAT ₹504 Cr vs ₹485 Cr (+4%) YoY",
+  "checked": "2026-12-03",
+  "source": "web search"
+ },
+ "SOLARINDS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev +69%, PAT ₹620 Cr +80% YoY",
+  "checked": "2026-12-03",
+  "source": "web search"
+ },
+ "SONACOMS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "PAT ₹223 Cr +29% YoY",
+  "checked": "2026-12-03",
+  "source": "web search"
+ },
  "THOMASCOOK": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -817,6 +887,20 @@
   "text": "Rev ₹793 Cr −1%, PAT ₹63 Cr +70% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "TORNTPHARM": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹4,979 Cr +51%, PAT ₹534 Cr -10% YoY",
+  "checked": "2026-12-03",
+  "source": "web search"
+ },
+ "TRENT": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹5,788 Cr +22%, PAT ₹468 Cr +25% YoY",
+  "checked": "2026-12-03",
+  "source": "web search"
  },
  "TVSMOTOR": {
   "quarter": "Q2 FY27",

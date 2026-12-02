@@ -97,6 +97,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "AFCONS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "PAT ₹41 Cr −61% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
+ },
  "AFFLE": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -517,6 +524,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "ITCHOTELS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,054 Cr +26%, PAT ₹203 Cr +52% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
+ },
  "IXIGO": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -528,6 +542,20 @@
   "quarter": "Q2 FY27",
   "verdict": "Good",
   "text": "Gross rev ₹19,448 Cr +44%, PAT ₹771 Cr +21% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
+ },
+ "JSWCEMENT": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹1,912 Cr +33%, PAT ₹78 Cr +3% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
+ },
+ "JYOTICNC": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹602 Cr +19%, PAT ₹73 Cr −15% YoY",
   "checked": "2026-12-02",
   "source": "web search"
  },
@@ -565,6 +593,13 @@
   "text": "Rev ₹723 Cr +12%, PAT ₹119 Cr −30% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "LODHA": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Total income ₹4,585 Cr, PAT ₹1,013 Cr +28% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
  },
  "LTTS": {
   "quarter": "Q2 FY27",
@@ -622,6 +657,13 @@
   "checked": "2026-12-02",
   "source": "web search"
  },
+ "MCX": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev +114%, PAT ₹455 Cr +130% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
+ },
  "METROPOLIS": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -640,6 +682,13 @@
   "quarter": "Q2 FY27",
   "verdict": "Good",
   "text": "Rev +57%, PAT ₹269 Cr +82% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
+ },
+ "NHPC": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "PAT ₹1,549 Cr +52% YoY",
   "checked": "2026-12-02",
   "source": "web search"
  },
@@ -692,6 +741,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "PRIVISCL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹773 Cr, PAT ₹117 Cr +25% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
+ },
  "PTCIL": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -719,6 +775,34 @@
   "text": "Rev ₹3,30,601 Cr +30%, EBITDA +23%, PAT ₹29,550 Cr +34% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "RUBICON": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹576 Cr +40%, PAT ₹90 Cr +68% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
+ },
+ "SANSERA": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev +32%, PAT ₹109 Cr +51% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
+ },
+ "SBILIFE": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Premium income ₹26,878 Cr, PAT ₹549 Cr +11% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
+ },
+ "SCHAEFFLER": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Jul–Sep: Rev +27%, PAT ₹349 Cr +21% YoY",
+  "checked": "2026-12-02",
+  "source": "web search"
  },
  "THOMASCOOK": {
   "quarter": "Q2 FY27",

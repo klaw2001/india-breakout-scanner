@@ -272,6 +272,13 @@
   "checked": "2026-12-01",
   "source": "web search"
  },
+ "BIOCON": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹4,389 Cr +2%, PAT ₹41 Cr -52% YoY",
+  "checked": "2026-12-03",
+  "source": "web search"
+ },
  "BLUESTARCO": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -369,6 +376,13 @@
   "text": "Rev ₹2,945 Cr +47%, PAT ₹153 Cr +68% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "CYIENT": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹2,235 Cr +25%, PAT ₹121-133 Cr, down 5-7% YoY (sources differ)",
+  "checked": "2026-12-03",
+  "source": "web search"
  },
  "DABUR": {
   "quarter": "Q2 FY27",
@@ -587,6 +601,13 @@
   "checked": "2026-12-02",
   "source": "web search"
  },
+ "JKTYRE": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹4,841 Cr +21%, PAT ₹65 Cr vs ₹227 Cr, -71% YoY (cost squeeze)",
+  "checked": "2026-12-03",
+  "source": "web search"
+ },
  "JSWCEMENT": {
   "quarter": "Q2 FY27",
   "verdict": "In-line",
@@ -692,6 +713,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "MAXHEALTH": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹2,569 Cr +20%, PAT ₹415 Cr -15.5% YoY (base had tax credit; PBT +21%)",
+  "checked": "2026-12-03",
+  "source": "web search"
+ },
  "MAZDOCK": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -704,6 +732,13 @@
   "verdict": "Good",
   "text": "Rev +114%, PAT ₹455 Cr +130% YoY",
   "checked": "2026-12-02",
+  "source": "web search"
+ },
+ "MEESHO": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹4,132 Cr +34%, net loss ₹132 Cr, narrowed 68% YoY",
+  "checked": "2026-12-03",
   "source": "web search"
  },
  "METROPOLIS": {
@@ -725,6 +760,13 @@
   "verdict": "Good",
   "text": "Rev +57%, PAT ₹269 Cr +82% YoY",
   "checked": "2026-12-02",
+  "source": "web search"
+ },
+ "NETWEB": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,323 Cr +336%, PAT ₹137 Cr +335% YoY",
+  "checked": "2026-12-03",
   "source": "web search"
  },
  "NHPC": {
@@ -783,6 +825,13 @@
   "checked": "2026-12-02",
   "source": "web search"
  },
+ "PPLPHARMA": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹2,617 Cr +28%, PAT ₹5 Cr vs ₹99 Cr loss YoY",
+  "checked": "2026-12-03",
+  "source": "web search"
+ },
  "PRESTIGE": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -811,6 +860,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "RAINBOW": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹543 Cr +22%, PAT ₹82 Cr +9% YoY",
+  "checked": "2026-12-03",
+  "source": "web search"
+ },
  "RECLTD": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -824,6 +880,13 @@
   "text": "Rev ₹3,30,601 Cr +30%, EBITDA +23%, PAT ₹29,550 Cr +34% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "RKFORGE": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,405 Cr +55%, PAT ₹70.6 Cr vs ₹9.5 Cr loss YoY",
+  "checked": "2026-12-03",
+  "source": "web search"
  },
  "RUBICON": {
   "quarter": "Q2 FY27",
@@ -860,6 +923,13 @@
   "checked": "2026-12-03",
   "source": "web search"
  },
+ "SOBHA": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹970 Cr -31%, PAT ₹33 Cr -55% YoY",
+  "checked": "2026-12-03",
+  "source": "web search"
+ },
  "SOLARINDS": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -871,6 +941,20 @@
   "quarter": "Q2 FY27",
   "verdict": "Good",
   "text": "PAT ₹223 Cr +29% YoY",
+  "checked": "2026-12-03",
+  "source": "web search"
+ },
+ "SRF": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹4,904 Cr +35%, PAT ₹509 Cr +31% YoY",
+  "checked": "2026-12-03",
+  "source": "web search"
+ },
+ "SYRMA": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹2,000 Cr +73%, PAT ₹117 Cr +83% YoY",
   "checked": "2026-12-03",
   "source": "web search"
  },

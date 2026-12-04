@@ -216,6 +216,20 @@
   "checked": "2026-11-27",
   "source": "web search"
  },
+ "BALRAMCHIN": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,910 Cr, PAT ₹102 Cr +90% YoY",
+  "checked": "2026-12-04",
+  "source": "web search"
+ },
+ "BANKBARODA": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "NSE stake gain helped; standalone PAT ₹6,532 Cr +36% YoY",
+  "checked": "2026-12-04",
+  "source": "web search"
+ },
  "BANKINDIA": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -277,6 +291,13 @@
   "verdict": "Bad",
   "text": "Rev ₹4,389 Cr +2%, PAT ₹41 Cr -52% YoY",
   "checked": "2026-12-03",
+  "source": "web search"
+ },
+ "BLS": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹973 Cr +32%, PAT ₹186 Cr +6% YoY",
+  "checked": "2026-12-04",
   "source": "web search"
  },
  "BLUESTARCO": {
@@ -433,6 +454,13 @@
   "checked": "2026-12-01",
   "source": "web search"
  },
+ "ECLERX": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹1,189 Cr +18%, PAT ₹180 Cr −1.5% YoY",
+  "checked": "2026-12-04",
+  "source": "web search"
+ },
  "EICHERMOT": {
   "quarter": "Q2 FY27",
   "verdict": "In-line",
@@ -467,6 +495,13 @@
   "text": "PAT ₹125 Cr +92% but below street; revenue ₹24,138 Cr +78% and EBITDA beat",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "FLUOROCHEM": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev +45%, PAT ₹240 Cr +34% YoY",
+  "checked": "2026-12-04",
+  "source": "web search"
  },
  "GAIL": {
   "quarter": "Q2 FY27",
@@ -510,6 +545,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "GROWW": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev +44–47%, PAT ₹725 Cr +54% YoY",
+  "checked": "2026-12-04",
+  "source": "web search"
+ },
  "GUFICBIO": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -529,6 +571,13 @@
   "verdict": "Good",
   "text": "Rev ₹91,708 Cr +39%, PAT ₹7,533 Cr +59% YoY",
   "checked": "2026-12-03",
+  "source": "web search"
+ },
+ "HINDUNILVR": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹18,071 Cr, PAT ~₹2,790 Cr +4% YoY",
+  "checked": "2026-12-04",
   "source": "web search"
  },
  "ICICIBANK": {
@@ -769,6 +818,13 @@
   "checked": "2026-12-03",
   "source": "web search"
  },
+ "NEULANDLAB": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹450 Cr −12.5%, PAT ₹52 Cr −47% YoY",
+  "checked": "2026-12-04",
+  "source": "web search"
+ },
  "NHPC": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -802,6 +858,13 @@
   "verdict": "In-line",
   "text": "Rev ₹1,736 Cr −6%, PAT ₹762 Cr ~flat YoY",
   "checked": "2026-12-02",
+  "source": "web search"
+ },
+ "PETRONET": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹7,200 Cr, PAT ₹1,235 Cr +51–53% YoY",
+  "checked": "2026-12-04",
   "source": "web search"
  },
  "PHOENIXLTD": {
@@ -865,6 +928,13 @@
   "verdict": "In-line",
   "text": "Rev ₹543 Cr +22%, PAT ₹82 Cr +9% YoY",
   "checked": "2026-12-03",
+  "source": "web search"
+ },
+ "RBLBANK": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "NII ₹2,131 Cr +37%, PAT ₹482 Cr +170% YoY",
+  "checked": "2026-12-04",
   "source": "web search"
  },
  "RECLTD": {
@@ -951,11 +1021,25 @@
   "checked": "2026-12-03",
   "source": "web search"
  },
+ "STARHEALTH": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "GWP +19%, normalised PAT ₹390 Cr +70% YoY",
+  "checked": "2026-12-04",
+  "source": "web search"
+ },
  "SYRMA": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
   "text": "Rev ₹2,000 Cr +73%, PAT ₹117 Cr +83% YoY",
   "checked": "2026-12-03",
+  "source": "web search"
+ },
+ "TATACHEM": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹4,177 Cr +8%, net loss ₹50 Cr vs ₹219 Cr profit YoY",
+  "checked": "2026-12-04",
   "source": "web search"
  },
  "THOMASCOOK": {

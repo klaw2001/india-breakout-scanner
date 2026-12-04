@@ -5,13 +5,13 @@
   "short": "Swing",
   "session_date": "2026-12-03",
   "session_label": "3 Dec 2026 (Thu)",
-  "generated_at": "2026-12-03T15:55:18Z",
-  "generated_ist": "03 Dec 2026 21:25 IST",
+  "generated_at": "2026-12-04T21:31:07Z",
+  "generated_ist": "05 Dec 2026 03:01 IST",
   "universe": "nifty500",
   "universe_size": 501,
   "indices": 12,
-  "scanned": 509,
-  "stale": 2,
+  "scanned": 511,
+  "stale": 0,
   "illiquid": 0,
   "nodata": 2,
   "errors": 0,
@@ -19,9 +19,9 @@
   "counts": {
    "above": 65,
    "on": 9,
-   "near1": 29,
+   "near1": 30,
    "near2": 17,
-   "far": 368,
+   "far": 369,
    "extended": 21
   },
   "vol_confirmed_above": 34,
@@ -47,9 +47,7 @@
   "log": [
    "universe nifty500: 501 symbols",
    "yahoo: 511 of 513 tickers returned data",
-   "bhavcopy 2026-12-03: 2998 rows from nsearchives.nseindia.com",
-   "stale BIRET.NS: last bar 2026-12-02 00:00:00",
-   "stale EMBASSY.NS: last bar 2026-12-02 00:00:00"
+   "bhavcopy 2026-12-03: 2998 rows from nsearchives.nseindia.com"
   ]
  },
  "rows": [
@@ -1270,6 +1268,34 @@
    "ticker": "EMAMILTD.NS",
    "index": false,
    "deliv": 57.71
+  },
+  {
+   "close": 420.77,
+   "level": 424.98,
+   "diff": -0.99,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-11-09",
+   "atr": 5.66,
+   "inv": 414.56,
+   "target": 445.82,
+   "vol_ratio": 0.26,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 453.99,
+    "above": false
+   },
+   "m": {
+    "level": 454.85,
+    "above": false
+   },
+   "symbol": "EMBASSY",
+   "name": "EMBASSY OFFICE PARKS REIT",
+   "code": "NSE:EMBASSY",
+   "ticker": "EMBASSY.NS",
+   "index": false
   },
   {
    "close": 375.95,

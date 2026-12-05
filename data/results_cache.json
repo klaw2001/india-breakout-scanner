@@ -111,6 +111,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "AKUMS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,342 Cr +32%, PAT ₹115 Cr +168% YoY",
+  "checked": "2026-12-05",
+  "source": "web search"
+ },
  "ALGOQUANT": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -167,6 +174,13 @@
   "checked": "2026-11-27",
   "source": "web search"
  },
+ "ARFIN": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹283 Cr +121%, PAT ₹6.0 Cr +144% YoY",
+  "checked": "2026-12-05",
+  "source": "web search"
+ },
  "ARIS": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -200,6 +214,13 @@
   "verdict": "Good",
   "text": "Rev ₹10,263 Cr +23.9%, PAT +32.5% YoY",
   "checked": "2026-11-28",
+  "source": "web search"
+ },
+ "AVTNPL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹217 Cr +36%, PAT ₹31 Cr +132% YoY",
+  "checked": "2026-12-05",
   "source": "web search"
  },
  "AXISBANK": {
@@ -412,11 +433,25 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "DALMIASUG": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,061 Cr +7%, PAT ₹71 Cr +203% YoY (standalone)",
+  "checked": "2026-12-05",
+  "source": "web search"
+ },
  "DATAPATTNS": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
   "text": "Rev ₹133 Cr -57%, PAT ₹22 Cr -56% YoY",
   "checked": "2026-12-01",
+  "source": "web search"
+ },
+ "DBOL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev +24%, PAT ₹29 Cr vs ₹16 Cr loss, back to profit YoY",
+  "checked": "2026-12-05",
   "source": "web search"
  },
  "DEEPAKFERT": {
@@ -454,6 +489,20 @@
   "checked": "2026-12-01",
   "source": "web search"
  },
+ "DSSL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹551 Cr +56%, PAT ₹30 Cr +31% YoY",
+  "checked": "2026-12-05",
+  "source": "web search"
+ },
+ "DYNAMATECH": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹453 Cr +15%, PAT ₹22 Cr +579% YoY",
+  "checked": "2026-12-05",
+  "source": "web search"
+ },
  "ECLERX": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -482,6 +531,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "EMCURE": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹2,820 Cr +24%, PAT ₹325 Cr +29% YoY",
+  "checked": "2026-12-05",
+  "source": "web search"
+ },
  "ENRIN": {
   "quarter": "Q2 FY27",
   "verdict": "NA",
@@ -496,11 +552,25 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "FINEORG": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹729 Cr +22%, PAT ₹152 Cr +40% YoY",
+  "checked": "2026-12-05",
+  "source": "web search"
+ },
  "FLUOROCHEM": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
   "text": "Rev +45%, PAT ₹240 Cr +34% YoY",
   "checked": "2026-12-04",
+  "source": "web search"
+ },
+ "FREDUN": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹268 Cr +84%, PAT ₹19 Cr +97% YoY",
+  "checked": "2026-12-05",
   "source": "web search"
  },
  "GAIL": {
@@ -515,6 +585,13 @@
   "verdict": "Good",
   "text": "Rev ₹1,824 Cr +47%, PAT ₹1,269 Cr +118% (incl. ₹308 Cr asset-sale gains) YoY",
   "checked": "2026-12-01",
+  "source": "web search"
+ },
+ "GHCLTEXTIL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹446 Cr +32%, PAT ₹36 Cr +124% YoY (standalone)",
+  "checked": "2026-12-05",
   "source": "web search"
  },
  "GLAND": {
@@ -558,6 +635,13 @@
   "text": "Rev ₹288 Cr +22%, PAT ₹23 Cr +35% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "HAL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹7,613 Cr +15%, PAT ₹1,936 Cr +16% YoY",
+  "checked": "2026-12-05",
+  "source": "web search"
  },
  "HDFCBANK": {
   "quarter": "Q2 FY27",

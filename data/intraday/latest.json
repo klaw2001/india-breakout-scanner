@@ -5,8 +5,8 @@
   "short": "Intraday",
   "session_date": "2026-12-04",
   "session_label": "4 Dec 2026 (Fri)",
-  "generated_at": "2026-12-04T10:39:35Z",
-  "generated_ist": "04 Dec 2026 16:09 IST",
+  "generated_at": "2026-12-06T22:43:39Z",
+  "generated_ist": "07 Dec 2026 04:13 IST",
   "universe": "fo",
   "universe_size": 218,
   "indices": 3,
@@ -25,7 +25,7 @@
    "extended": 5
   },
   "vol_confirmed_above": 10,
-  "bhavcopy": false,
+  "bhavcopy": true,
   "params": {
    "bands": [
     1.0,
@@ -48,67 +48,64 @@
   "log": [
    "universe fo: 218 symbols",
    "yahoo: 221 of 221 tickers returned data",
-   "bhavcopy 2026-12-04: nsearchives.nseindia.com HTTP 404",
-   "bhavcopy 2026-12-04: nsearchives.nseindia.com HTTP 404",
-   "bhavcopy 2026-12-04: archives.nseindia.com HTTP 404",
-   "bhavcopy 2026-12-04: archives.nseindia.com HTTP 404"
+   "bhavcopy 2026-12-04: 2995 rows from nsearchives.nseindia.com"
   ],
   "global": [
    {
     "ticker": "^GSPC",
     "label": "S&P 500",
-    "close": 7405.98,
-    "chg": 0.06,
-    "date": "2026-12-03"
+    "close": 7297.07,
+    "chg": -1.47,
+    "date": "2026-12-04"
    },
    {
     "ticker": "^IXIC",
     "label": "Nasdaq Composite",
-    "close": 24773.02,
-    "chg": 0.34,
-    "date": "2026-12-03"
+    "close": 24186.78,
+    "chg": -2.37,
+    "date": "2026-12-04"
    },
    {
     "ticker": "^DJI",
     "label": "Dow Jones",
-    "close": 51156.87,
-    "chg": -0.2,
-    "date": "2026-12-03"
+    "close": 50760.79,
+    "chg": -0.77,
+    "date": "2026-12-04"
    },
    {
     "ticker": "INDA",
     "label": "iShares MSCI India ETF (US-listed)",
-    "close": 52.52,
-    "chg": -0.53,
-    "date": "2026-12-03"
+    "close": 52.59,
+    "chg": 0.13,
+    "date": "2026-12-04"
    },
    {
     "ticker": "^VIX",
     "label": "US VIX",
-    "close": 20.59,
-    "chg": 11.54,
+    "close": 21.67,
+    "chg": 17.39,
     "date": "2026-12-04"
    },
    {
     "ticker": "INR=X",
     "label": "USD/INR",
-    "close": 92.97,
-    "chg": -0.02,
-    "date": "2026-12-04"
+    "close": 92.96,
+    "chg": 0.77,
+    "date": "2026-12-06"
    },
    {
     "ticker": "BZ=F",
     "label": "Brent crude",
-    "close": 90.81,
-    "chg": -2.29,
+    "close": 91.63,
+    "chg": -1.41,
     "date": "2026-12-04"
    },
    {
     "ticker": "^TNX",
     "label": "US 10Y yield (%)",
-    "close": 5.08,
-    "chg": 0.0,
-    "date": "2026-12-03"
+    "close": 5.02,
+    "chg": -1.06,
+    "date": "2026-12-04"
    }
   ]
  },
@@ -143,6 +140,7 @@
    "code": "NSE:ABB",
    "ticker": "ABB.NS",
    "index": false,
+   "deliv": 48.69,
    "v15_avg": 9416,
    "v15_trigger": 14124
   },
@@ -176,6 +174,7 @@
    "code": "NSE:ACUTAAS",
    "ticker": "ACUTAAS.NS",
    "index": false,
+   "deliv": 38.9,
    "v15_avg": 16803,
    "v15_trigger": 25204
   },
@@ -209,6 +208,7 @@
    "code": "NSE:ADANIPORTS",
    "ticker": "ADANIPORTS.NS",
    "index": false,
+   "deliv": 52.44,
    "v15_avg": 106889,
    "v15_trigger": 160334
   },
@@ -242,6 +242,7 @@
    "code": "NSE:ABCAPITAL",
    "ticker": "ABCAPITAL.NS",
    "index": false,
+   "deliv": 31.15,
    "v15_avg": 133253,
    "v15_trigger": 199880
   },
@@ -275,6 +276,7 @@
    "code": "NSE:ANANDRATHI",
    "ticker": "ANANDRATHI.NS",
    "index": false,
+   "deliv": 49.79,
    "v15_avg": 9912,
    "v15_trigger": 14868
   },
@@ -308,6 +310,7 @@
    "code": "NSE:ANGELONE",
    "ticker": "ANGELONE.NS",
    "index": false,
+   "deliv": 40.12,
    "v15_avg": 466882,
    "v15_trigger": 700322
   },
@@ -341,6 +344,7 @@
    "code": "NSE:APOLLOHOSP",
    "ticker": "APOLLOHOSP.NS",
    "index": false,
+   "deliv": 51.54,
    "v15_avg": 20474,
    "v15_trigger": 30711
   },
@@ -374,6 +378,7 @@
    "code": "NSE:AUROPHARMA",
    "ticker": "AUROPHARMA.NS",
    "index": false,
+   "deliv": 52.81,
    "v15_avg": 53493,
    "v15_trigger": 80239
   },
@@ -407,6 +412,7 @@
    "code": "NSE:DMART",
    "ticker": "DMART.NS",
    "index": false,
+   "deliv": 43.16,
    "v15_avg": 16733,
    "v15_trigger": 25100
   },
@@ -440,6 +446,7 @@
    "code": "NSE:AXISBANK",
    "ticker": "AXISBANK.NS",
    "index": false,
+   "deliv": 49.24,
    "v15_avg": 363880,
    "v15_trigger": 545821
   },
@@ -501,6 +508,7 @@
    "code": "NSE:BANKBARODA",
    "ticker": "BANKBARODA.NS",
    "index": false,
+   "deliv": 42.99,
    "v15_avg": 548073,
    "v15_trigger": 822109
   },
@@ -534,6 +542,7 @@
    "code": "NSE:BANKINDIA",
    "ticker": "BANKINDIA.NS",
    "index": false,
+   "deliv": 31.64,
    "v15_avg": 510148,
    "v15_trigger": 765222
   },
@@ -567,6 +576,7 @@
    "code": "NSE:MAHABANK",
    "ticker": "MAHABANK.NS",
    "index": false,
+   "deliv": 48.58,
    "v15_avg": 818702,
    "v15_trigger": 1228053
   },
@@ -600,6 +610,7 @@
    "code": "NSE:BDL",
    "ticker": "BDL.NS",
    "index": false,
+   "deliv": 24.11,
    "v15_avg": 51037,
    "v15_trigger": 76556
   },
@@ -633,6 +644,7 @@
    "code": "NSE:BEL",
    "ticker": "BEL.NS",
    "index": false,
+   "deliv": 48.96,
    "v15_avg": 479180,
    "v15_trigger": 718771
   },
@@ -666,6 +678,7 @@
    "code": "NSE:BIOCON",
    "ticker": "BIOCON.NS",
    "index": false,
+   "deliv": 40.31,
    "v15_avg": 107547,
    "v15_trigger": 161320
   },
@@ -699,6 +712,7 @@
    "code": "NSE:BOSCHLTD",
    "ticker": "BOSCHLTD.NS",
    "index": false,
+   "deliv": 45.6,
    "v15_avg": 1977,
    "v15_trigger": 2965
   },
@@ -732,6 +746,7 @@
    "code": "NSE:BSE",
    "ticker": "BSE.NS",
    "index": false,
+   "deliv": 40.2,
    "v15_avg": 131598,
    "v15_trigger": 197397
   },
@@ -765,6 +780,7 @@
    "code": "NSE:CIPLA",
    "ticker": "CIPLA.NS",
    "index": false,
+   "deliv": 59.05,
    "v15_avg": 87147,
    "v15_trigger": 130721
   },
@@ -798,6 +814,7 @@
    "code": "NSE:DELHIVERY",
    "ticker": "DELHIVERY.NS",
    "index": false,
+   "deliv": 57.81,
    "v15_avg": 95315,
    "v15_trigger": 142972
   },
@@ -831,6 +848,7 @@
    "code": "NSE:DRREDDY",
    "ticker": "DRREDDY.NS",
    "index": false,
+   "deliv": 50.09,
    "v15_avg": 77869,
    "v15_trigger": 116804
   },
@@ -864,6 +882,7 @@
    "code": "NSE:FORTIS",
    "ticker": "FORTIS.NS",
    "index": false,
+   "deliv": 33.48,
    "v15_avg": 75456,
    "v15_trigger": 113184
   },
@@ -897,6 +916,7 @@
    "code": "NSE:GAIL",
    "ticker": "GAIL.NS",
    "index": false,
+   "deliv": 58.28,
    "v15_avg": 458452,
    "v15_trigger": 687678
   },
@@ -930,6 +950,7 @@
    "code": "NSE:HDFCBANK",
    "ticker": "HDFCBANK.NS",
    "index": false,
+   "deliv": 49.71,
    "v15_avg": 1562031,
    "v15_trigger": 2343047
   },
@@ -963,6 +984,7 @@
    "code": "NSE:HINDUNILVR",
    "ticker": "HINDUNILVR.NS",
    "index": false,
+   "deliv": 51.31,
    "v15_avg": 105641,
    "v15_trigger": 158462
   },
@@ -996,6 +1018,7 @@
    "code": "NSE:ICICIBANK",
    "ticker": "ICICIBANK.NS",
    "index": false,
+   "deliv": 52.67,
    "v15_avg": 610539,
    "v15_trigger": 915809
   },
@@ -1029,6 +1052,7 @@
    "code": "NSE:IOC",
    "ticker": "IOC.NS",
    "index": false,
+   "deliv": 51.52,
    "v15_avg": 422080,
    "v15_trigger": 633120
   },
@@ -1062,6 +1086,7 @@
    "code": "NSE:NAUKRI",
    "ticker": "NAUKRI.NS",
    "index": false,
+   "deliv": 49.62,
    "v15_avg": 45276,
    "v15_trigger": 67914
   },
@@ -1095,6 +1120,7 @@
    "code": "NSE:INFY",
    "ticker": "INFY.NS",
    "index": false,
+   "deliv": 52.59,
    "v15_avg": 445048,
    "v15_trigger": 667572
   },
@@ -1128,6 +1154,7 @@
    "code": "NSE:KOTAKBANK",
    "ticker": "KOTAKBANK.NS",
    "index": false,
+   "deliv": 55.07,
    "v15_avg": 671870,
    "v15_trigger": 1007805
   },
@@ -1161,6 +1188,7 @@
    "code": "NSE:LAURUSLABS",
    "ticker": "LAURUSLABS.NS",
    "index": false,
+   "deliv": 49.27,
    "v15_avg": 74206,
    "v15_trigger": 111309
   },
@@ -1194,6 +1222,7 @@
    "code": "NSE:MANKIND",
    "ticker": "MANKIND.NS",
    "index": false,
+   "deliv": 50.54,
    "v15_avg": 18084,
    "v15_trigger": 27126
   },
@@ -1227,6 +1256,7 @@
    "code": "NSE:MARICO",
    "ticker": "MARICO.NS",
    "index": false,
+   "deliv": 67.56,
    "v15_avg": 89341,
    "v15_trigger": 134011
   },
@@ -1260,6 +1290,7 @@
    "code": "NSE:MAXHEALTH",
    "ticker": "MAXHEALTH.NS",
    "index": false,
+   "deliv": 49.33,
    "v15_avg": 131040,
    "v15_trigger": 196560
   },
@@ -1293,6 +1324,7 @@
    "code": "NSE:MOTILALOFS",
    "ticker": "MOTILALOFS.NS",
    "index": false,
+   "deliv": 29.15,
    "v15_avg": 45070,
    "v15_trigger": 67605
   },
@@ -1326,6 +1358,7 @@
    "code": "NSE:MCX",
    "ticker": "MCX.NS",
    "index": false,
+   "deliv": 32.49,
    "v15_avg": 97619,
    "v15_trigger": 146429
   },
@@ -1337,12 +1370,12 @@
    "days": 0,
    "kind": "overhead",
    "level_date": "2026-11-30",
-   "atr": 375.38,
+   "atr": 375.4,
    "inv": 25104.8,
    "trigger": 26150.55,
-   "pdh": 25802.35,
-   "stop": 25962.86,
-   "target": 26525.93,
+   "pdh": 25802.65,
+   "stop": 25962.85,
+   "target": 26525.95,
    "w": {
     "level": 26341.2,
     "above": false
@@ -1399,7 +1432,7 @@
    "pdh": 223.25,
    "stop": 224.64,
    "target": 229.32,
-   "vol_ratio": 0.45,
+   "vol_ratio": 0.46,
    "vol_on": "last bar",
    "vol_ok": false,
    "w": {
@@ -1415,6 +1448,7 @@
    "code": "NSE:ONGC",
    "ticker": "ONGC.NS",
    "index": false,
+   "deliv": 44.56,
    "v15_avg": 483427,
    "v15_trigger": 725141
   },
@@ -1448,6 +1482,7 @@
    "code": "NSE:POLICYBZR",
    "ticker": "POLICYBZR.NS",
    "index": false,
+   "deliv": 40.37,
    "v15_avg": 179175,
    "v15_trigger": 268762
   },
@@ -1481,6 +1516,7 @@
    "code": "NSE:PETRONET",
    "ticker": "PETRONET.NS",
    "index": false,
+   "deliv": 60.45,
    "v15_avg": 120271,
    "v15_trigger": 180406
   },
@@ -1514,6 +1550,7 @@
    "code": "NSE:RBLBANK",
    "ticker": "RBLBANK.NS",
    "index": false,
+   "deliv": 33.8,
    "v15_avg": 174778,
    "v15_trigger": 262167
   },
@@ -1547,6 +1584,7 @@
    "code": "NSE:ENRIN",
    "ticker": "ENRIN.NS",
    "index": false,
+   "deliv": 38.36,
    "v15_avg": 38534,
    "v15_trigger": 57802
   },
@@ -1580,6 +1618,7 @@
    "code": "NSE:SONACOMS",
    "ticker": "SONACOMS.NS",
    "index": false,
+   "deliv": 50.49,
    "v15_avg": 91900,
    "v15_trigger": 137850
   },
@@ -1613,6 +1652,7 @@
    "code": "NSE:SRF",
    "ticker": "SRF.NS",
    "index": false,
+   "deliv": 47.81,
    "v15_avg": 11247,
    "v15_trigger": 16870
   },
@@ -1646,6 +1686,7 @@
    "code": "NSE:TRENT",
    "ticker": "TRENT.NS",
    "index": false,
+   "deliv": 48.01,
    "v15_avg": 43935,
    "v15_trigger": 65902
   },
@@ -1679,6 +1720,7 @@
    "code": "NSE:UNOMINDA",
    "ticker": "UNOMINDA.NS",
    "index": false,
+   "deliv": 39.48,
    "v15_avg": 36591,
    "v15_trigger": 54886
   },
@@ -1712,6 +1754,7 @@
    "code": "NSE:VBL",
    "ticker": "VBL.NS",
    "index": false,
+   "deliv": 49.79,
    "v15_avg": 159961,
    "v15_trigger": 239942
   },
@@ -1745,6 +1788,7 @@
    "code": "NSE:WIPRO",
    "ticker": "WIPRO.NS",
    "index": false,
+   "deliv": 58.15,
    "v15_avg": 478394,
    "v15_trigger": 717592
   }

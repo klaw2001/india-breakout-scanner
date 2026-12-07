@@ -5,8 +5,8 @@
   "short": "Intraday",
   "session_date": "2026-12-04",
   "session_label": "4 Dec 2026 (Fri)",
-  "generated_at": "2026-12-07T02:30:08Z",
-  "generated_ist": "07 Dec 2026 08:00 IST",
+  "generated_at": "2026-12-07T22:43:25Z",
+  "generated_ist": "08 Dec 2026 04:13 IST",
   "universe": "fo",
   "universe_size": 218,
   "indices": 3,
@@ -54,58 +54,58 @@
    {
     "ticker": "^GSPC",
     "label": "S&P 500",
-    "close": 7297.07,
-    "chg": -1.47,
-    "date": "2026-12-04"
+    "close": 7222.54,
+    "chg": -1.02,
+    "date": "2026-12-07"
    },
    {
     "ticker": "^IXIC",
     "label": "Nasdaq Composite",
-    "close": 24186.78,
-    "chg": -2.37,
-    "date": "2026-12-04"
+    "close": 23826.04,
+    "chg": -1.49,
+    "date": "2026-12-07"
    },
    {
     "ticker": "^DJI",
     "label": "Dow Jones",
-    "close": 50760.79,
-    "chg": -0.77,
-    "date": "2026-12-04"
+    "close": 50420.61,
+    "chg": -0.67,
+    "date": "2026-12-07"
    },
    {
     "ticker": "INDA",
     "label": "iShares MSCI India ETF (US-listed)",
-    "close": 52.59,
-    "chg": 0.13,
-    "date": "2026-12-04"
+    "close": 52.98,
+    "chg": 0.74,
+    "date": "2026-12-07"
    },
    {
     "ticker": "^VIX",
     "label": "US VIX",
-    "close": 21.67,
-    "chg": 17.39,
-    "date": "2026-12-04"
+    "close": 23.26,
+    "chg": 7.34,
+    "date": "2026-12-07"
    },
    {
     "ticker": "INR=X",
     "label": "USD/INR",
-    "close": 92.96,
-    "chg": 0.77,
+    "close": 92.71,
+    "chg": 0.5,
     "date": "2026-12-07"
    },
    {
     "ticker": "BZ=F",
     "label": "Brent crude",
-    "close": 92.94,
-    "chg": 1.43,
-    "date": "2026-12-06"
+    "close": 89.44,
+    "chg": -2.39,
+    "date": "2026-12-07"
    },
    {
     "ticker": "^TNX",
     "label": "US 10Y yield (%)",
-    "close": 5.02,
-    "chg": -1.06,
-    "date": "2026-12-04"
+    "close": 5.0,
+    "chg": -0.36,
+    "date": "2026-12-07"
    }
   ]
  },
@@ -141,8 +141,8 @@
    "ticker": "ABB.NS",
    "index": false,
    "deliv": 48.69,
-   "v15_avg": 9416,
-   "v15_trigger": 14124
+   "v15_avg": 9463,
+   "v15_trigger": 14194
   },
   {
    "close": 4179.9,
@@ -175,8 +175,8 @@
    "ticker": "ACUTAAS.NS",
    "index": false,
    "deliv": 38.9,
-   "v15_avg": 16803,
-   "v15_trigger": 25205
+   "v15_avg": 17903,
+   "v15_trigger": 26855
   },
   {
    "close": 1917.0,
@@ -209,8 +209,8 @@
    "ticker": "ADANIPORTS.NS",
    "index": false,
    "deliv": 52.44,
-   "v15_avg": 106891,
-   "v15_trigger": 160337
+   "v15_avg": 102953,
+   "v15_trigger": 154429
   },
   {
    "close": 421.0,
@@ -243,8 +243,8 @@
    "ticker": "ABCAPITAL.NS",
    "index": false,
    "deliv": 31.15,
-   "v15_avg": 133254,
-   "v15_trigger": 199881
+   "v15_avg": 133127,
+   "v15_trigger": 199690
   },
   {
    "close": 2436.0,
@@ -277,8 +277,8 @@
    "ticker": "ANANDRATHI.NS",
    "index": false,
    "deliv": 49.79,
-   "v15_avg": 9912,
-   "v15_trigger": 14868
+   "v15_avg": 10231,
+   "v15_trigger": 15346
   },
   {
    "close": 389.45,
@@ -311,8 +311,8 @@
    "ticker": "ANGELONE.NS",
    "index": false,
    "deliv": 40.12,
-   "v15_avg": 466889,
-   "v15_trigger": 700333
+   "v15_avg": 463935,
+   "v15_trigger": 695903
   },
   {
    "close": 9281.0,
@@ -345,8 +345,8 @@
    "ticker": "APOLLOHOSP.NS",
    "index": false,
    "deliv": 51.54,
-   "v15_avg": 20474,
-   "v15_trigger": 30711
+   "v15_avg": 15804,
+   "v15_trigger": 23706
   },
   {
    "close": 1901.6,
@@ -379,8 +379,8 @@
    "ticker": "AUROPHARMA.NS",
    "index": false,
    "deliv": 52.81,
-   "v15_avg": 53494,
-   "v15_trigger": 80241
+   "v15_avg": 52835,
+   "v15_trigger": 79252
   },
   {
    "close": 3579.8,
@@ -413,8 +413,8 @@
    "ticker": "DMART.NS",
    "index": false,
    "deliv": 43.16,
-   "v15_avg": 16733,
-   "v15_trigger": 25100
+   "v15_avg": 16741,
+   "v15_trigger": 25112
   },
   {
    "close": 1443.0,
@@ -447,8 +447,8 @@
    "ticker": "AXISBANK.NS",
    "index": false,
    "deliv": 49.24,
-   "v15_avg": 363884,
-   "v15_trigger": 545826
+   "v15_avg": 294993,
+   "v15_trigger": 442489
   },
   {
    "close": 64118.75,
@@ -509,8 +509,8 @@
    "ticker": "BANKBARODA.NS",
    "index": false,
    "deliv": 42.99,
-   "v15_avg": 548087,
-   "v15_trigger": 822130
+   "v15_avg": 489753,
+   "v15_trigger": 734629
   },
   {
    "close": 168.59,
@@ -543,8 +543,8 @@
    "ticker": "BANKINDIA.NS",
    "index": false,
    "deliv": 31.64,
-   "v15_avg": 510158,
-   "v15_trigger": 765238
+   "v15_avg": 552158,
+   "v15_trigger": 828238
   },
   {
    "close": 99.99,
@@ -577,8 +577,8 @@
    "ticker": "MAHABANK.NS",
    "index": false,
    "deliv": 48.58,
-   "v15_avg": 818751,
-   "v15_trigger": 1228127
+   "v15_avg": 778529,
+   "v15_trigger": 1167794
   },
   {
    "close": 1130.7,
@@ -611,8 +611,8 @@
    "ticker": "BDL.NS",
    "index": false,
    "deliv": 24.11,
-   "v15_avg": 51040,
-   "v15_trigger": 76561
+   "v15_avg": 50826,
+   "v15_trigger": 76239
   },
   {
    "close": 420.55,
@@ -645,8 +645,8 @@
    "ticker": "BEL.NS",
    "index": false,
    "deliv": 48.96,
-   "v15_avg": 479180,
-   "v15_trigger": 718771
+   "v15_avg": 483277,
+   "v15_trigger": 724916
   },
   {
    "close": 377.0,
@@ -679,8 +679,8 @@
    "ticker": "BIOCON.NS",
    "index": false,
    "deliv": 40.31,
-   "v15_avg": 107547,
-   "v15_trigger": 161320
+   "v15_avg": 114526,
+   "v15_trigger": 171789
   },
   {
    "close": 53995.0,
@@ -713,8 +713,8 @@
    "ticker": "BOSCHLTD.NS",
    "index": false,
    "deliv": 45.6,
-   "v15_avg": 1977,
-   "v15_trigger": 2965
+   "v15_avg": 2287,
+   "v15_trigger": 3430
   },
   {
    "close": 4121.4,
@@ -747,8 +747,8 @@
    "ticker": "BSE.NS",
    "index": false,
    "deliv": 40.2,
-   "v15_avg": 131603,
-   "v15_trigger": 197404
+   "v15_avg": 126026,
+   "v15_trigger": 189039
   },
   {
    "close": 1470.0,
@@ -781,8 +781,8 @@
    "ticker": "CIPLA.NS",
    "index": false,
    "deliv": 59.05,
-   "v15_avg": 87147,
-   "v15_trigger": 130721
+   "v15_avg": 91296,
+   "v15_trigger": 136944
   },
   {
    "close": 459.75,
@@ -815,8 +815,8 @@
    "ticker": "DELHIVERY.NS",
    "index": false,
    "deliv": 57.81,
-   "v15_avg": 95315,
-   "v15_trigger": 142972
+   "v15_avg": 95378,
+   "v15_trigger": 143067
   },
   {
    "close": 1383.6,
@@ -849,8 +849,8 @@
    "ticker": "DRREDDY.NS",
    "index": false,
    "deliv": 50.09,
-   "v15_avg": 77873,
-   "v15_trigger": 116809
+   "v15_avg": 94917,
+   "v15_trigger": 142376
   },
   {
    "close": 860.5,
@@ -883,8 +883,8 @@
    "ticker": "FORTIS.NS",
    "index": false,
    "deliv": 33.48,
-   "v15_avg": 75457,
-   "v15_trigger": 113185
+   "v15_avg": 72645,
+   "v15_trigger": 108967
   },
   {
    "close": 192.28,
@@ -917,8 +917,8 @@
    "ticker": "GAIL.NS",
    "index": false,
    "deliv": 58.28,
-   "v15_avg": 458452,
-   "v15_trigger": 687678
+   "v15_avg": 499052,
+   "v15_trigger": 748578
   },
   {
    "close": 862.1,
@@ -951,8 +951,8 @@
    "ticker": "HDFCBANK.NS",
    "index": false,
    "deliv": 49.71,
-   "v15_avg": 1562031,
-   "v15_trigger": 2343047
+   "v15_avg": 1357802,
+   "v15_trigger": 2036703
   },
   {
    "close": 2207.0,
@@ -985,8 +985,8 @@
    "ticker": "HINDUNILVR.NS",
    "index": false,
    "deliv": 51.31,
-   "v15_avg": 105641,
-   "v15_trigger": 158462
+   "v15_avg": 109823,
+   "v15_trigger": 164734
   },
   {
    "close": 1663.0,
@@ -1019,8 +1019,8 @@
    "ticker": "ICICIBANK.NS",
    "index": false,
    "deliv": 52.67,
-   "v15_avg": 610542,
-   "v15_trigger": 915812
+   "v15_avg": 568429,
+   "v15_trigger": 852643
   },
   {
    "close": 144.31,
@@ -1053,8 +1053,8 @@
    "ticker": "IOC.NS",
    "index": false,
    "deliv": 51.52,
-   "v15_avg": 422127,
-   "v15_trigger": 633190
+   "v15_avg": 413974,
+   "v15_trigger": 620962
   },
   {
    "close": 1207.4,
@@ -1087,8 +1087,8 @@
    "ticker": "NAUKRI.NS",
    "index": false,
    "deliv": 49.62,
-   "v15_avg": 45276,
-   "v15_trigger": 67914
+   "v15_avg": 44335,
+   "v15_trigger": 66502
   },
   {
    "close": 1171.3,
@@ -1121,8 +1121,8 @@
    "ticker": "INFY.NS",
    "index": false,
    "deliv": 52.59,
-   "v15_avg": 445058,
-   "v15_trigger": 667588
+   "v15_avg": 445280,
+   "v15_trigger": 667921
   },
   {
    "close": 529.95,
@@ -1155,8 +1155,8 @@
    "ticker": "KOTAKBANK.NS",
    "index": false,
    "deliv": 55.07,
-   "v15_avg": 671874,
-   "v15_trigger": 1007811
+   "v15_avg": 660415,
+   "v15_trigger": 990623
   },
   {
    "close": 2592.0,
@@ -1189,8 +1189,8 @@
    "ticker": "LAURUSLABS.NS",
    "index": false,
    "deliv": 49.27,
-   "v15_avg": 74208,
-   "v15_trigger": 111312
+   "v15_avg": 86527,
+   "v15_trigger": 129790
   },
   {
    "close": 2750.0,
@@ -1223,8 +1223,8 @@
    "ticker": "MANKIND.NS",
    "index": false,
    "deliv": 50.54,
-   "v15_avg": 18084,
-   "v15_trigger": 27127
+   "v15_avg": 17028,
+   "v15_trigger": 25542
   },
   {
    "close": 929.75,
@@ -1257,8 +1257,8 @@
    "ticker": "MARICO.NS",
    "index": false,
    "deliv": 67.56,
-   "v15_avg": 89341,
-   "v15_trigger": 134011
+   "v15_avg": 88112,
+   "v15_trigger": 132168
   },
   {
    "close": 1087.8,
@@ -1291,8 +1291,8 @@
    "ticker": "MAXHEALTH.NS",
    "index": false,
    "deliv": 49.33,
-   "v15_avg": 131041,
-   "v15_trigger": 196561
+   "v15_avg": 103928,
+   "v15_trigger": 155892
   },
   {
    "close": 1240.7,
@@ -1325,8 +1325,8 @@
    "ticker": "MOTILALOFS.NS",
    "index": false,
    "deliv": 29.15,
-   "v15_avg": 45072,
-   "v15_trigger": 67607
+   "v15_avg": 44940,
+   "v15_trigger": 67410
   },
   {
    "close": 4112.3,
@@ -1359,8 +1359,8 @@
    "ticker": "MCX.NS",
    "index": false,
    "deliv": 32.49,
-   "v15_avg": 97619,
-   "v15_trigger": 146429
+   "v15_avg": 93722,
+   "v15_trigger": 140583
   },
   {
    "close": 25698.9,
@@ -1449,8 +1449,8 @@
    "ticker": "ONGC.NS",
    "index": false,
    "deliv": 44.56,
-   "v15_avg": 483470,
-   "v15_trigger": 725204
+   "v15_avg": 455322,
+   "v15_trigger": 682983
   },
   {
    "close": 1206.9,
@@ -1483,8 +1483,8 @@
    "ticker": "POLICYBZR.NS",
    "index": false,
    "deliv": 40.37,
-   "v15_avg": 179176,
-   "v15_trigger": 268764
+   "v15_avg": 170958,
+   "v15_trigger": 256437
   },
   {
    "close": 345.0,
@@ -1517,8 +1517,8 @@
    "ticker": "PETRONET.NS",
    "index": false,
    "deliv": 60.45,
-   "v15_avg": 120271,
-   "v15_trigger": 180406
+   "v15_avg": 126585,
+   "v15_trigger": 189877
   },
   {
    "close": 408.9,
@@ -1551,8 +1551,8 @@
    "ticker": "RBLBANK.NS",
    "index": false,
    "deliv": 33.8,
-   "v15_avg": 174783,
-   "v15_trigger": 262175
+   "v15_avg": 181476,
+   "v15_trigger": 272214
   },
   {
    "close": 3359.8,
@@ -1585,8 +1585,8 @@
    "ticker": "ENRIN.NS",
    "index": false,
    "deliv": 38.36,
-   "v15_avg": 38535,
-   "v15_trigger": 57803
+   "v15_avg": 37820,
+   "v15_trigger": 56730
   },
   {
    "close": 958.5,
@@ -1619,8 +1619,8 @@
    "ticker": "SONACOMS.NS",
    "index": false,
    "deliv": 50.49,
-   "v15_avg": 91902,
-   "v15_trigger": 137853
+   "v15_avg": 96407,
+   "v15_trigger": 144611
   },
   {
    "close": 2602.9,
@@ -1653,8 +1653,8 @@
    "ticker": "SRF.NS",
    "index": false,
    "deliv": 47.81,
-   "v15_avg": 11247,
-   "v15_trigger": 16871
+   "v15_avg": 11400,
+   "v15_trigger": 17100
   },
   {
    "close": 3354.3,
@@ -1687,8 +1687,8 @@
    "ticker": "TRENT.NS",
    "index": false,
    "deliv": 48.01,
-   "v15_avg": 43935,
-   "v15_trigger": 65902
+   "v15_avg": 41012,
+   "v15_trigger": 61518
   },
   {
    "close": 1409.0,
@@ -1721,8 +1721,8 @@
    "ticker": "UNOMINDA.NS",
    "index": false,
    "deliv": 39.48,
-   "v15_avg": 36591,
-   "v15_trigger": 54887
+   "v15_avg": 35103,
+   "v15_trigger": 52654
   },
   {
    "close": 432.9,
@@ -1755,8 +1755,8 @@
    "ticker": "VBL.NS",
    "index": false,
    "deliv": 49.79,
-   "v15_avg": 159963,
-   "v15_trigger": 239945
+   "v15_avg": 157426,
+   "v15_trigger": 236140
   },
   {
    "close": 195.49,
@@ -1789,8 +1789,8 @@
    "ticker": "WIPRO.NS",
    "index": false,
    "deliv": 58.15,
-   "v15_avg": 478401,
-   "v15_trigger": 717602
+   "v15_avg": 497323,
+   "v15_trigger": 745984
   }
  ]
 }

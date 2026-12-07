@@ -265,6 +265,13 @@
   "checked": "2026-11-28",
   "source": "web search"
  },
+ "BBOX": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,936 Cr +22%, PAT ₹73 Cr +31% YoY",
+  "checked": "2026-12-07",
+  "source": "web search"
+ },
  "BDL": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -601,6 +608,13 @@
   "checked": "2026-12-05",
   "source": "web search"
  },
+ "FSL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹2,826 Cr +22%, PAT ₹233 Cr +30% YoY",
+  "checked": "2026-12-07",
+  "source": "web search"
+ },
  "GAIL": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -620,6 +634,13 @@
   "verdict": "Good",
   "text": "Rev ₹446 Cr +32%, PAT ₹36 Cr +124% YoY (standalone)",
   "checked": "2026-12-05",
+  "source": "web search"
+ },
+ "GILLETTE": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹846 Cr +4%, PAT ₹159 Cr +11% YoY",
+  "checked": "2026-12-07",
   "source": "web search"
  },
  "GLAND": {
@@ -669,6 +690,13 @@
   "verdict": "Good",
   "text": "Rev ₹7,613 Cr +15%, PAT ₹1,936 Cr +16% YoY",
   "checked": "2026-12-05",
+  "source": "web search"
+ },
+ "HCLTECH": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹35,620 Cr +11.5%, PAT ₹5,132 Cr +21% YoY",
+  "checked": "2026-12-07",
   "source": "web search"
  },
  "HDFCBANK": {
@@ -837,6 +865,13 @@
   "verdict": "Good",
   "text": "Total income ₹4,585 Cr, PAT ₹1,013 Cr +28% YoY",
   "checked": "2026-12-02",
+  "source": "web search"
+ },
+ "LTM": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹11,808 Cr +13.6%, PAT ₹1,398 Cr +1% YoY",
+  "checked": "2026-12-07",
   "source": "web search"
  },
  "LTTS": {
@@ -1112,6 +1147,20 @@
   "checked": "2026-12-02",
   "source": "web search"
  },
+ "SAGILITY": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹2,032 Cr +22.5%, PAT ₹284 Cr +13% YoY",
+  "checked": "2026-12-07",
+  "source": "web search"
+ },
+ "SAILIFE": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹659 Cr +23%, PAT ₹98 Cr +17% YoY",
+  "checked": "2026-12-07",
+  "source": "web search"
+ },
  "SANSERA": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1175,6 +1224,20 @@
   "checked": "2026-12-04",
   "source": "web search"
  },
+ "SWANCORP": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,046 Cr -8%, PAT ₹507 Cr vs ₹3.8 Cr loss (Swan Defence tax write-back) YoY",
+  "checked": "2026-12-07",
+  "source": "web search"
+ },
+ "SYNGENE": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹833 Cr, PAT ₹32 Cr vs ₹67 Cr, -52% YoY",
+  "checked": "2026-12-07",
+  "source": "web search"
+ },
  "SYRMA": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1187,6 +1250,27 @@
   "verdict": "Bad",
   "text": "Rev ₹4,177 Cr +8%, net loss ₹50 Cr vs ₹219 Cr profit YoY",
   "checked": "2026-12-04",
+  "source": "web search"
+ },
+ "TATAELXSI": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev +15%, PAT ₹170 Cr +10% YoY",
+  "checked": "2026-12-07",
+  "source": "web search"
+ },
+ "TATAINVEST": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "PAT ₹116 Cr vs ₹148 Cr, -22% YoY",
+  "checked": "2026-12-07",
+  "source": "web search"
+ },
+ "TCS": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹73,188 Cr +11.2%, PAT ₹13,884 Cr +14.98% YoY",
+  "checked": "2026-12-07",
   "source": "web search"
  },
  "THOMASCOOK": {

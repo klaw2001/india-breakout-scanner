@@ -129,6 +129,41 @@ def _bhavcopy_once(d: date, log: list):
     return None
 
 
+# NSE's own names (in its daily index file) for the codes in config.SECTOR_INDICES
+NSE_INDEX_NAMES = {
+    "NIFTY": "Nifty 50", "BANKNIFTY": "Nifty Bank", "FINNIFTY": "Nifty Financial Services",
+    "CNXIT": "Nifty IT", "CNXFMCG": "Nifty FMCG", "CNXAUTO": "Nifty Auto", "CNXPHARMA": "Nifty Pharma",
+    "CNXMETAL": "Nifty Metal", "CNXREALTY": "Nifty Realty", "CNXENERGY": "Nifty Energy",
+    "CNXPSUBANK": "Nifty PSU Bank", "CNXINFRA": "Nifty Infrastructure",
+}
+
+
+def index_closes(d: date, log: list) -> dict:
+    """NSE daily index file for date d -> {lower-case index name: [open, high, low, close]}; {} on failure."""
+    ds = d.strftime("%d%m%Y")
+    cols = ["Open Index Value", "High Index Value", "Low Index Value", "Closing Index Value"]
+    s = requests.Session()
+    s.headers.update(UA)
+    for host in ("nsearchives.nseindia.com", "archives.nseindia.com"):
+        try:
+            r = s.get(f"https://{host}/content/indices/ind_close_all_{ds}.csv", timeout=30)
+            if r.status_code != 200 or b"Index Name" not in r.content[:300]:
+                log.append(f"index file {d}: {host} HTTP {r.status_code}")
+                continue
+            df = pd.read_csv(io.StringIO(r.text), dtype=str)
+            df.columns = [c.strip() for c in df.columns]
+            out = {}
+            for _, row in df.iterrows():
+                vals = [pd.to_numeric(str(row.get(c, "")).replace(",", "").strip(), errors="coerce") for c in cols]
+                if all(v == v and v > 0 for v in vals):
+                    out[str(row["Index Name"]).strip().lower()] = [float(v) for v in vals]
+            log.append(f"index file {d}: {len(out)} indices from {host}")
+            return out
+        except Exception as e:  # noqa: BLE001
+            log.append(f"index file {d}: {host} {e.__class__.__name__}")
+    return {}
+
+
 def avg_15m_volume(tickers, log, asof=None):
     """Average volume per 15-minute candle over the last ~10 sessions (excluding the 09:15 open candle)."""
     frames = download(tickers, period="1mo" if asof else "10d", interval="15m", batch=50, log=log, min_rows=20)

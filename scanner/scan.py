@@ -115,6 +115,32 @@ def official_bar(df, bhav, sym, session):
     return df, None
 
 
+def newer_session(session, log):
+    """Overnight, Yahoo can drop the latest NSE daily bar for every ticker (the 02:30-04:30 IST runs of
+    1, 4 and 8 Dec 2026 all came back a session behind). Return the first weekday after `session`, up to
+    the last closed session, for which NSE has published a bhavcopy, with that bhavcopy; else (None, None)."""
+    now = datetime.now(IST)
+    last = now.date() if now.hour >= 18 else now.date() - timedelta(days=1)
+    d = session + timedelta(days=1)
+    while d <= last:
+        if d.weekday() < 5:
+            b = prices.bhavcopy(d, log)
+            if b is not None:
+                return d, b
+        d += timedelta(days=1)
+    return None, None
+
+
+def index_bar(df, idx_bars, code, session):
+    """Append the session bar for an index from NSE's index file when Yahoo is missing it."""
+    row = idx_bars.get(prices.NSE_INDEX_NAMES.get(code.split(":")[1], "").lower())
+    ts = pd.Timestamp(session)
+    if row is None or df.index[-1].normalize() >= ts:
+        return df
+    add = pd.DataFrame([row + [0.0]], columns=["Open", "High", "Low", "Close", "Volume"], index=[ts])
+    return pd.concat([df, add])
+
+
 def session_label(d):
     return d.strftime("%-d %b %Y (%a)")
 
@@ -142,9 +168,18 @@ def run(name, asof=None):
     else:
         session = pd.Series([f.index[-1] for f in frames.values()]).mode()[0].date()
 
+    bhav, idx_bars = None, {}
+    if not asof:
+        newer, bhav = newer_session(session, log)
+        if newer:
+            log.append(f"yahoo last bar {session} but NSE has published {newer}: scanning {newer}")
+            session = newer
+            idx_bars = prices.index_closes(session, log)
+
     now = datetime.now(IST)
     after_close_today = session == now.date() and 15 <= now.hour < 22
-    bhav = prices.bhavcopy(session, log, wait=after_close_today and name != "intraday")
+    if bhav is None:
+        bhav = prices.bhavcopy(session, log, wait=after_close_today and name != "intraday")
 
     rows, counts = [], {k: 0 for k in ("above", "on", "near1", "near2", "far", "extended")}
     stale = illiquid = nodata = errors = filled = 0
@@ -160,6 +195,8 @@ def run(name, asof=None):
             df, how = official_bar(df, bhav, tick[t][0], session)
             if how == "filled":
                 filled += 1
+        if is_index and idx_bars:
+            df = index_bar(df, idx_bars, idx[t][0], session)
         if df.index[-1].date() != session:
             stale += 1
             if stale <= 5:

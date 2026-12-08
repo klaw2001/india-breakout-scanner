@@ -54,6 +54,15 @@ This creates `~/grok-venv`, adds the cron line `*/5 * * * * ~/grok-paper/grok/ru
 web app as the `grok-web` service on port 8090, and runs a smoke test. It prints the dashboard link
 (`http://<server-ip>:8090`). If the link doesn't open, allow TCP 8090 in your VPS provider's firewall.
 
+### Your own domain with HTTPS (optional)
+With an A record for the subdomain pointing at the server and ports 80/443 open:
+```bash
+bash ~/grok-paper/grok/setup_domain.sh ai-trader.shringar.co.in you@example.com
+```
+It adds an nginx site (installing nginx if nothing is on port 80; other nginx sites are left alone), gets a free
+Let's Encrypt certificate that renews itself, and makes the app listen on 127.0.0.1 only, so from then on the
+dashboard is at `https://ai-trader.shringar.co.in` and the bare `:8090` address stops working.
+
 ## Useful commands (on the server)
 ```bash
 tail -f ~/grok-logs/$(TZ=IST-5:30 date +%F).log                 # today's activity

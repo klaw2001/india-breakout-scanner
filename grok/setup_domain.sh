@@ -17,7 +17,7 @@ MYIP=$(curl -fsS -m 5 https://api.ipify.org || true)
 DNSIP=$(getent ahostsv4 "$DOMAIN" | awk 'NR==1 {print $1}' || true)
 echo "    this server: ${MYIP:-unknown}   $DOMAIN -> ${DNSIP:-not found}"
 if [ -z "$DNSIP" ]; then
-  echo "    $DOMAIN doesn't resolve yet. Add an A record: name 'ai-trader' (or the subdomain), value ${MYIP:-<this server's IP>}, then wait a few minutes."; exit 1
+  echo "    $DOMAIN doesn't resolve yet. Add an A record: name 'ai-trader' (or the subdomain), value ${MYIP:-the IP of this server}, then wait a few minutes."; exit 1
 fi
 if [ -n "$MYIP" ] && [ "$DNSIP" != "$MYIP" ]; then
   echo "    $DOMAIN points to $DNSIP, not to this server ($MYIP). Change the A record to $MYIP and run this again."; exit 1

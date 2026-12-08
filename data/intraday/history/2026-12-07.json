@@ -5,8 +5,8 @@
   "short": "Intraday",
   "session_date": "2026-12-07",
   "session_label": "7 Dec 2026 (Mon)",
-  "generated_at": "2026-12-08T22:43:52Z",
-  "generated_ist": "09 Dec 2026 04:13 IST",
+  "generated_at": "2026-12-08T23:15:17Z",
+  "generated_ist": "09 Dec 2026 04:45 IST",
   "universe": "fo",
   "universe_size": 218,
   "indices": 3,
@@ -96,8 +96,8 @@
    {
     "ticker": "BZ=F",
     "label": "Brent crude",
-    "close": 90.72,
-    "chg": 0.92,
+    "close": 90.67,
+    "chg": 0.87,
     "date": "2026-12-08"
    },
    {

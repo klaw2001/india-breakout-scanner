@@ -139,6 +139,13 @@
   "checked": "2026-11-28",
   "source": "web search"
  },
+ "AMBER": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹2,627 Cr +60%, net loss ₹66 Cr vs ₹32 Cr loss YoY",
+  "checked": "2026-12-08",
+  "source": "web search"
+ },
  "ANANDRATHI": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -207,6 +214,13 @@
   "verdict": "Good",
   "text": "Rev +36.9%, PAT ₹167 Cr vs ₹56.6 Cr (+195%) YoY",
   "checked": "2026-11-28",
+  "source": "web search"
+ },
+ "ATHERENERG": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,464 Cr +63%, PAT ₹1.3 Cr vs ₹154 Cr loss YoY",
+  "checked": "2026-12-08",
   "source": "web search"
  },
  "AUBANK": {
@@ -426,6 +440,13 @@
   "checked": "2026-11-30",
   "source": "web search"
  },
+ "CPPLUS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,746 Cr +90%, PAT ₹186 Cr +165% YoY",
+  "checked": "2026-12-08",
+  "source": "web search"
+ },
  "CRAFTSMAN": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -601,6 +622,13 @@
   "checked": "2026-12-07",
   "source": "web search"
  },
+ "FRACTAL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹957 Cr +20%, PAT ₹79 Cr +139% YoY",
+  "checked": "2026-12-08",
+  "source": "web search"
+ },
  "FREDUN": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -720,6 +748,13 @@
   "checked": "2026-12-04",
   "source": "web search"
  },
+ "HSCL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,691 Cr +58%, PAT ₹231 Cr +31% YoY",
+  "checked": "2026-12-08",
+  "source": "web search"
+ },
  "ICICIBANK": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -733,6 +768,13 @@
   "text": "Rev ₹91 Cr +124%; PAT ₹6.5 Cr vs −₹19.6 Cr loss",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "IGIL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹398 Cr +31%, PAT ₹186 Cr +43% YoY",
+  "checked": "2026-12-08",
+  "source": "web search"
  },
  "INDHOTEL": {
   "quarter": "Q2 FY27",
@@ -1189,6 +1231,13 @@
   "checked": "2026-12-03",
   "source": "web search"
  },
+ "SIGNATURE": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹820 Cr +148%, PAT ₹67 Cr vs ₹47 Cr loss YoY",
+  "checked": "2026-12-08",
+  "source": "web search"
+ },
  "SOBHA": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -1273,6 +1322,20 @@
   "checked": "2026-12-07",
   "source": "web search"
  },
+ "TECHM": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹16,180 Cr +16%, PAT ₹1,586 Cr +33% YoY",
+  "checked": "2026-12-08",
+  "source": "web search"
+ },
+ "TENNIND": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,718 Cr +34%, PAT ₹173 Cr +15.1% YoY",
+  "checked": "2026-12-08",
+  "source": "web search"
+ },
  "THOMASCOOK": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -1286,6 +1349,13 @@
   "text": "Rev ₹793 Cr −1%, PAT ₹63 Cr +70% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "TITAN": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹20,337 Cr +24%, PAT ₹2,393 Cr +114% (₹1,722 Cr +54% ex one-off gain) YoY",
+  "checked": "2026-12-08",
+  "source": "web search"
  },
  "TORNTPHARM": {
   "quarter": "Q2 FY27",
@@ -1315,6 +1385,13 @@
   "checked": "2026-12-07",
   "source": "web search"
  },
+ "URBANCO": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹537 Cr +41%, net loss ₹182 Cr vs ₹59 Cr loss YoY",
+  "checked": "2026-12-08",
+  "source": "web search"
+ },
  "VBL": {
   "quarter": "Q2 FY27",
   "verdict": "In-line",
@@ -1327,6 +1404,13 @@
   "verdict": "Bad",
   "text": "Rev ₹24,753 Cr +9.1%, PAT ₹3,201 Cr -1.9% YoY",
   "checked": "2026-12-07",
+  "source": "web search"
+ },
+ "ZENSARTECH": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹1,585 Cr +12%, PAT ₹190 Cr +4% YoY",
+  "checked": "2026-12-08",
   "source": "web search"
  },
  "ZETWERK": {

@@ -5,21 +5,21 @@
   "short": "Swing",
   "session_date": "2026-12-07",
   "session_label": "7 Dec 2026 (Mon)",
-  "generated_at": "2026-12-07T14:23:02Z",
-  "generated_ist": "07 Dec 2026 19:53 IST",
+  "generated_at": "2026-12-08T03:00:44Z",
+  "generated_ist": "08 Dec 2026 08:30 IST",
   "universe": "nifty500",
   "universe_size": 501,
   "indices": 12,
-  "scanned": 509,
-  "stale": 2,
+  "scanned": 510,
+  "stale": 1,
   "illiquid": 0,
   "nodata": 2,
   "errors": 0,
-  "filled_from_bhavcopy": 0,
+  "filled_from_bhavcopy": 188,
   "counts": {
    "above": 68,
    "on": 5,
-   "near1": 35,
+   "near1": 36,
    "near2": 24,
    "far": 359,
    "extended": 18
@@ -48,8 +48,7 @@
    "universe nifty500: 501 symbols",
    "yahoo: 511 of 513 tickers returned data",
    "bhavcopy 2026-12-07: 3013 rows from nsearchives.nseindia.com",
-   "stale BIRET.NS: last bar 2026-12-04 00:00:00",
-   "stale EMBASSY.NS: last bar 2026-12-04 00:00:00"
+   "stale BIRET.NS: last bar 2026-12-04 00:00:00"
   ]
  },
  "rows": [
@@ -1326,6 +1325,34 @@
    "deliv": 63.63
   },
   {
+   "close": 423.09,
+   "level": 424.98,
+   "diff": -0.44,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-11-09",
+   "atr": 5.22,
+   "inv": 414.56,
+   "target": 445.82,
+   "vol_ratio": 0.38,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 454.85,
+    "above": false
+   },
+   "m": {
+    "level": 454.85,
+    "above": false
+   },
+   "symbol": "EMBASSY",
+   "name": "EMBASSY OFFICE PARKS REIT",
+   "code": "NSE:EMBASSY",
+   "ticker": "EMBASSY.NS",
+   "index": false
+  },
+  {
    "close": 379.0,
    "level": 382.0,
    "diff": -0.79,
@@ -2528,7 +2555,7 @@
    "index": true
   },
   {
-   "close": 34443.95,
+   "close": 34444.0,
    "level": 33616.2,
    "diff": 2.46,
    "group": "above",

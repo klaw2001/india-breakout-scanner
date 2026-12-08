@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grokbot Paper Trading</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1b1f24; --muted:#6b7380; --line:#e4e7ec; --up:#0f8a4b; --down:#c62828;
+          --accent:#1f4fd1; --warn:#b26a00; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         background:var(--bg); color:var(--ink); }
+  header { padding:16px 20px 8px; display:flex; flex-wrap:wrap; align-items:baseline; gap:8px 16px; }
+  header h1 { font-size:20px; margin:0; }
+  header .sub { color:var(--muted); font-size:13px; }
+  main { padding:0 20px 40px; max-width:1280px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(340px, 1fr)); gap:14px; margin:8px 0 18px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  .card h2 { font-size:16px; margin:0 0 2px; display:flex; align-items:center; gap:8px; }
+  .card .desc { color:var(--muted); font-size:12px; margin-bottom:10px; }
+  .kpis { display:grid; grid-template-columns:repeat(3, 1fr); gap:10px 12px; }
+  .kpi .v { font-size:18px; font-weight:600; font-variant-numeric:tabular-nums; }
+  .kpi .l { color:var(--muted); font-size:12px; }
+  .pill { font-size:11px; font-weight:600; padding:2px 8px; border-radius:20px; background:#eef1f5; color:var(--muted); }
+  .pill.live { background:#e3f4ea; color:var(--up); } .pill.paused { background:#fff1dc; color:var(--warn); }
+  .pill.closed { background:#eef1f5; color:#454c57; }
+  .row { display:flex; justify-content:space-between; align-items:center; margin-top:12px; gap:10px; flex-wrap:wrap; }
+  .meta { color:var(--muted); font-size:12px; }
+  button { font:inherit; font-size:13px; border:1px solid var(--line); background:#fff; border-radius:7px; padding:5px 12px;
+           cursor:pointer; }
+  button:hover { border-color:#c5cad3; }
+  button.pause { color:var(--warn); } button.resume { color:var(--up); }
+  .tabs { display:flex; gap:6px; margin:4px 0 12px; border-bottom:1px solid var(--line); }
+  .tab { border:0; border-bottom:2px solid transparent; border-radius:0; background:none; padding:8px 12px; color:var(--muted); font-weight:600; }
+  .tab.on { color:var(--ink); border-bottom-color:var(--accent); }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px; margin-bottom:14px; }
+  section h3 { font-size:14px; margin:0; padding:12px 14px; border-bottom:1px solid var(--line); display:flex; gap:8px; align-items:baseline; }
+  section h3 small { color:var(--muted); font-weight:400; }
+  .scroll { overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+  th, td { text-align:right; padding:7px 12px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  th { color:var(--muted); font-weight:600; font-size:12px; background:#fafbfc; }
+  th:first-child, td:first-child, td.l, th.l { text-align:left; }
+  tr:last-child td { border-bottom:0; }
+  td .n { color:var(--muted); font-size:12px; }
+  .up { color:var(--up); } .down { color:var(--down); } .muted { color:var(--muted); }
+  .empty { padding:14px; color:var(--muted); }
+  .tag { font-size:11px; padding:1px 7px; border-radius:10px; background:#eef1f5; color:#454c57; }
+  .tag.holding { background:#e3f4ea; color:var(--up); } .tag.sold { background:#e8eefc; color:var(--accent); }
+  .tag.excluded { background:#f4f4f4; color:#8a919c; }
+  .log div { padding:6px 14px; border-bottom:1px solid var(--line); font-size:13px; }
+  .log div:last-child { border-bottom:0; } .log b { font-variant-numeric:tabular-nums; color:var(--muted); font-weight:600; margin-right:8px; }
+  .rules { color:var(--muted); font-size:12px; padding:0 2px 12px; }
+  details summary { cursor:pointer; padding:12px 14px; font-weight:600; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Grokbot Paper Trading</h1>
+  <span class="sub">Paper money only · intraday · two setups, ₹10 lakh each</span>
+  <span class="sub" id="clock"></span>
+</header>
+<main>
+  <div class="cards" id="cards"></div>
+  <div class="rules" id="rules"></div>
+  <div class="tabs" id="tabs"></div>
+  <div id="detail"></div>
+</main>
+<script>
+const R = n => n == null || isNaN(n) ? "—" : "₹" + Number(n).toLocaleString("en-IN", {maximumFractionDigits: 0});
+const P = n => n == null || isNaN(n) ? "—" : Number(n).toLocaleString("en-IN", {minimumFractionDigits: 2, maximumFractionDigits: 2});
+const PC = n => n == null || isNaN(n) ? "—" : (n > 0 ? "+" : "") + Number(n).toFixed(2) + "%";
+const cls = n => n > 0 ? "up" : n < 0 ? "down" : "";
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const GROUP = {above: "Above BO", on: "On BO", near1: "≤1.5% below", near2: "1.5–2% below"};
+let DATA = null, TAB = localStorageGet("tab") || "night";
+
+function localStorageGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+function localStorageSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+
+function statusOf(b) {
+  const t = b.today;
+  if (b.paused && t && t.status === "open") return ["Paused (no new buys)", "paused"];
+  if (!t) return ["No report yet", ""];
+  if (!b.is_today) return ["Last session " + t.date, "closed"];
+  return ({open: [t.processed_until ? "Trading · to " + t.processed_until : "Report loaded · waiting for " + b.first_entry, "live"],
+           closed: ["Day closed", "closed"], "no-session": ["No session (holiday?)", "closed"],
+           "no-report": ["No report today", "closed"]})[t.status] || [t.status, ""];
+}
+
+function card(b) {
+  const t = b.today, s = b.summary || {}, [st, sc] = statusOf(b);
+  const live = t && b.is_today;
+  const dayPnl = live ? (t.realized + t.unrealized) : null;
+  return `<div class="card">
+    <h2>${esc(b.label)} <span class="pill ${sc}">${esc(st)}</span></h2>
+    <div class="desc">${esc(b.report)} · buys from ${b.first_entry} · sells by 15:15</div>
+    <div class="kpis">
+      <div class="kpi"><div class="v ${cls(dayPnl)}">${R(dayPnl)}</div><div class="l">Today P&L${live && t.unrealized ? " (incl. open " + R(t.unrealized) + ")" : ""}</div></div>
+      <div class="kpi"><div class="v">${live ? t.open.length : 0} / 10</div><div class="l">Open positions</div></div>
+      <div class="kpi"><div class="v">${live ? t.closed.length : 0}</div><div class="l">Trades closed today</div></div>
+      <div class="kpi"><div class="v ${cls(s.net)}">${R(s.net ?? 0)}</div><div class="l">Net since start (after charges)</div></div>
+      <div class="kpi"><div class="v">${s.win_rate != null ? s.win_rate + "%" : "—"}</div><div class="l">Win rate · ${s.trades || 0} trades / ${s.days || 0} days</div></div>
+      <div class="kpi"><div class="v">${R(s.equity ?? 1000000)}</div><div class="l">Equity (₹10L start)</div></div>
+    </div>
+    <div class="row">
+      <span class="meta">${t && t.report && t.report.as_of ? "Report " + esc(t.report.as_of) + " · " + (t.report.stocks || 0) + " stocks" : "Waiting for Grokbot's report"}${t && t.updated ? " · updated " + t.updated : ""}</span>
+      <button class="${b.paused ? "resume" : "pause"}" onclick="pause('${b.book}', ${!b.paused})">${b.paused ? "Resume buying" : "Pause new buys"}</button>
+    </div>
+  </div>`;
+}
+
+function table(cols, rows, empty) {
+  if (!rows.length) return `<div class="empty">${empty}</div>`;
+  return `<div class="scroll"><table><thead><tr>${cols.map(c => `<th class="${c[2] || ""}">${c[0]}</th>`).join("")}</tr></thead>
+    <tbody>${rows.map(r => `<tr>${cols.map(c => `<td class="${c[2] || ""}">${c[1](r)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+
+function detail(b) {
+  const t = b.today, s = b.summary || {};
+  if (!t) return `<section><div class="empty">No watchlist yet for ${esc(b.label)}. It appears here once the scheduled task has read Grokbot's ${esc(b.report)}.</div></section>`;
+  const tradeable = t.watch.filter(w => w.status !== "excluded").length;
+  const name = r => `<b>${esc(r.symbol)}</b> <span class="n">${esc(r.name || "")}</span>`;
+  return `
+  <section><h3>Open positions <small>${t.open.length} of 10 slots · ₹1 lakh each</small></h3>
+    ${table([["Stock", name, "l"], ["Bought", r => r.entry_time], ["Qty", r => r.qty], ["Buy", r => P(r.entry)],
+             ["Last", r => P(r.ltp) + ` <span class="n">${r.ltp_time || ""}</span>`],
+             ["Stop", r => P(r.stop) + ` <span class="n">${esc(r.stop_rule)}</span>`], ["Target", r => P(r.target)],
+             ["P&L", r => `<span class="${cls(r.unrealized)}">${R(r.unrealized)}</span>`], ["%", r => `<span class="${cls(r.pct)}">${PC(r.pct)}</span>`]],
+            t.open, "No open positions.")}
+  </section>
+  <section><h3>Closed today <small>${t.date} · net ${R(t.realized)}</small></h3>
+    ${table([["Stock", name, "l"], ["In", r => r.entry_time], ["Out", r => r.exit_time], ["Qty", r => r.qty], ["Buy", r => P(r.entry)],
+             ["Sell", r => P(r.exit)], ["Why", r => esc(r.reason), "l"], ["Charges", r => R(r.charges)],
+             ["Net", r => `<span class="${cls(r.net)}">${R(r.net)}</span>`], ["%", r => `<span class="${cls(r.pct)}">${PC(r.pct)}</span>`]],
+            t.closed.slice().reverse(), "No trades closed yet today.")}
+  </section>
+  <section><h3>Watchlist <small>${t.watch.length} stocks in the report · ${tradeable} tradeable (Good results, room to target)</small></h3>
+    ${table([["Stock", name, "l"], ["Group", r => GROUP[r.group] || r.group, "l"], ["Result", r => esc(r.result), "l"],
+             ["Last", r => P(r.last) + (r.last_time ? ` <span class="n">${r.last_time}</span>` : "")], ["Breakout", r => P(r.breakout)],
+             ["Target", r => P(r.target)], ["Invalidation", r => P(r.invalidation)],
+             ["Status", r => `<span class="tag ${r.status}">${r.status}</span> <span class="n">${esc(r.note)}</span>`, "l"]],
+            t.watch, "Empty watchlist.")}
+  </section>
+  <section><h3>Day by day <small>${s.days || 0} sessions · charges paid ${R(s.charges)} · max drawdown ${s.max_drawdown_pct ?? 0}%</small></h3>
+    ${table([["Date", r => r.date, "l"], ["Trades", r => r.trades], ["Winners", r => r.wins],
+             ["Net", r => `<span class="${cls(r.net)}">${R(r.net)}</span>`], ["Equity", r => R(r.equity)]],
+            (s.daily || []).slice().reverse(), "No finished sessions yet.")}
+  </section>
+  <section><details id="ev-${b.book}"><summary>Activity today (${t.events.length}) and skipped signals (${t.skipped.length})</summary>
+    <div class="log">${t.events.map(e => `<div><b>${e.time}</b>${esc(e.text)}</div>`).join("") || '<div class="muted">Nothing yet.</div>'}</div>
+    ${table([["Time", r => r.time, "l"], ["Stock", r => esc(r.symbol), "l"], ["Skipped because", r => esc(r.reason), "l"]],
+            t.skipped.slice().reverse(), "No skipped signals.")}
+  </details></section>
+  <section><details id="tr-${b.book}"><summary>All recent trades (${b.recent.length})</summary>
+    ${table([["Date", r => r.date, "l"], ["Stock", r => esc(r.symbol), "l"], ["In", r => r.entry_time], ["Out", r => r.exit_time],
+             ["Buy", r => P(+r.entry)], ["Sell", r => P(+r.exit)], ["Why", r => esc(r.reason), "l"],
+             ["Net", r => `<span class="${cls(+r.net)}">${R(+r.net)}</span>`]], b.recent, "No trades yet.")}
+  </details></section>`;
+}
+
+function render() {
+  if (!DATA) return;
+  document.getElementById("clock").textContent = "India time " + DATA.now + (DATA.trading_day ? "" : " · market closed today");
+  document.getElementById("cards").innerHTML = DATA.books.map(card).join("");
+  const r = DATA.rules;
+  document.getElementById("rules").textContent =
+    `Rules: only 🟢 Good results · buy when a 5-min candle closes above the breakout (max ${r.max_chase * 100}% above, target ≥ ${r.min_target_upside * 100}% away) · ` +
+    `stop = breakout if bought ≥ ${r.stop_at_breakout_if_above * 100}% above it, else invalidation, max ${r.max_stop * 100}% · ` +
+    `${r.slots} slots × ${R(r.position_size)} · no buys after ${r.last_entry} · all sold at ${r.square_off} · Zerodha charges + ${r.slippage * 100}% slippage`;
+  document.getElementById("tabs").innerHTML = DATA.books.map(b =>
+    `<button class="tab ${b.book === TAB ? "on" : ""}" onclick="setTab('${b.book}')">${esc(b.label)}</button>`).join("");
+  const b = DATA.books.find(x => x.book === TAB) || DATA.books[0];
+  const opened = new Set([...document.querySelectorAll("details[open]")].map(d => d.id));
+  document.getElementById("detail").innerHTML = detail(b);
+  opened.forEach(id => { const d = document.getElementById(id); if (d) d.open = true; });
+}
+
+function setTab(t) { TAB = t; localStorageSet("tab", t); render(); }
+
+async function load() {
+  try { DATA = await (await fetch("api/state", {cache: "no-store"})).json(); render(); }
+  catch (e) { document.getElementById("clock").textContent = "Could not reach the server: " + e; }
+}
+
+async function pause(book, paused) {
+  await fetch("api/pause", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({book, paused})});
+  load();
+}
+
+load();
+setInterval(load, 30000);
+</script>
+</body>
+</html>

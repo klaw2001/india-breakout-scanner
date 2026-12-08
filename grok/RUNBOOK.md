@@ -1,0 +1,54 @@
+# Runbook for the scheduled tasks: Grokbot report → watchlist
+
+Two Claude scheduled tasks use this. `BOOK=night` runs at ~04:25 IST (Setup A, trades from 09:20).
+`BOOK=day` runs at ~10:27 IST (Setup B, trades from 10:45). Each one only turns Grokbot's emailed PDF
+into `grok/watchlists/<today>_<BOOK>.json` and pushes it. The VPS picks the file up on its next 5-minute
+run and does the trading. Keep it lean: don't explore or change code. **On success, send nothing.**
+
+Work in the repo root (`/home/claude/india-breakout-scanner`). TODAY = today's date in India (YYYY-MM-DD).
+
+## 0. Trading day?
+`python3 -m grok.config`. If it prints `NO TRADING`, stop and send nothing.
+
+## 1. Find the email (Gmail search_threads, default view)
+- night: `from:shravan@rosewood.ae subject:"India Breakout Scan" -subject:Intraday newer_than:4d`
+- day:   `from:shravan@rosewood.ae subject:"India Breakout Scan" subject:Intraday newer_than:1d`
+
+Take the **newest** thread. From it note the message id, the `date` field, and the date in the subject.
+For day: the subject date must be TODAY. For night: it must be the last trading day before TODAY
+(the parser checks this too).
+
+**Not there yet?**
+- night: search again every 10 minutes (`sleep 600`), at most 3 more times.
+- day: search again every 5 minutes (`sleep 300`) until 11:15 IST.
+
+Still nothing: send ONE message with SendUserMessage, e.g. "Setup A: Grokbot's night report hadn't
+arrived by 05:05 IST, so Setup A won't trade today." (Setup B: "...by 11:15 IST..."). Then stop.
+
+## 2. Download the PDF
+Call Gmail `download_gmail_attachment` with that message id and the filename:
+- night: `India_Breakout_Scan_<REPORT-DATE>.pdf` (REPORT-DATE = the date in the subject, YYYY-MM-DD)
+- day:   `India_Breakout_Scan_<TODAY>_intraday.pdf`
+
+If the tool says it can't identify the attachment, it lists them with numbers: call it again with the
+`attachmentIndex` of the PDF. The result says where the file was saved (`.../mcp-Gmail-blob-....pdf`). Copy it:
+
+```bash
+mkdir -p grok/reports && cp "<saved path>" grok/reports/<TODAY>_<BOOK>.pdf
+```
+
+## 3. Parse
+```bash
+python3 -m grok.parse_report --book <BOOK> --pdf grok/reports/<TODAY>_<BOOK>.pdf --received "<email date field>"
+```
+It prints one `OK ...` line. If it exits with an error, send ONE short message with its first error
+line (e.g. "Setup B: today's Grokbot report couldn't be read: group above: heading says 26 rows, parsed 25"),
+then stop. Do not edit the PDF, the parser or the JSON by hand.
+
+## 4. Commit and push
+```bash
+git add grok/reports/<TODAY>_<BOOK>.pdf grok/watchlists/<TODAY>_<BOOK>.json
+git commit -q -m "grok: <BOOK> watchlist <TODAY>"
+for i in 1 2 3; do git pull --rebase -q && git -c push.negotiate=true push -q && break; sleep 5; done
+```
+If the push still fails, send ONE short message saying so. Otherwise you are done (send nothing).

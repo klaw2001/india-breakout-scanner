@@ -26,13 +26,25 @@ MONTHS = {m: i for i, m in enumerate(
 NUM = r"[\d,]+\.\d+"
 ROW = re.compile(
     rf"^\s*(?P<name>\S.*?)\s{{2,}}(?P<price>{NUM})\s+(?P<bo>{NUM})\s+(?P<vs>[+\-−]?\d+\.\d+)%\s+"
-    rf"(?P<inv>{NUM}|[—–-]|n/a)\s+(?P<tgt>{NUM}|[—–-]|n/a)\s+W\s+(?P<w>above|below|not marked)\s*(?P<rest>.*)$")
+    rf"(?P<inv>{NUM}|[—–-]|n/a)\s+(?P<tgt>{NUM}|[—–-]|n/a)\s+W\s+(?P<w>above|below|on|not marked)\s*(?P<rest>.*)$")
 SYMBOL = re.compile(r"\b(NSE|BSE):([A-Z0-9][A-Z0-9&\-_.]*)")
-HEADING = re.compile(r"^\s*([1-4])\.\s+(.+?)\s*\((\d+)\)\s*$")
-GROUP_BY_NUMBER = {"1": "above", "2": "on", "3": "near1", "4": "near2"}
+HEADING = re.compile(r"^\s*(\d+[a-z]?)\.\s+(.+?)(?:\s*\((\d+)\))?\s*$")
+# Groups are recognised by their heading text, not their number (Grokbot renumbered them on 9 Dec 2026).
+# Any other numbered section ("1. Summary", "6. Best trading opportunities", "6a. ...") ends the stock tables.
+GROUP_TEXT = [("above", re.compile(r"above the daily breakout", re.I)),
+              ("on", re.compile(r"\bon the daily breakout", re.I)),
+              ("near1", re.compile(r"within 1\.5% below", re.I)),
+              ("near2", re.compile(r"1\.5\s*[–-]\s*2% below", re.I))]
+
+
+def group_of(heading: str):
+    for g, rx in GROUP_TEXT:
+        if rx.search(heading):
+            return g
+    return None
 VERDICT = re.compile(r"(Good|In-line|Bad|n/a)\b(.*)$")
 PAREN = re.compile(rf"\(({NUM})\)")
-M_LEVEL = re.compile(r"\bM\s+(above|below|not marked)")
+M_LEVEL = re.compile(r"\bM\s+(above|below|on|not marked)")
 
 
 def pdf_text(pdf: Path) -> str:
@@ -50,7 +62,7 @@ def num(s):
 
 
 def parse_header(text: str) -> dict:
-    head = "\n".join(text.splitlines()[:4])
+    head = "\n".join(text.splitlines()[:8])
     kind = "intraday" if re.search(r"\bINTRADAY\b", head) else "daily"
     m = re.search(r"(\d{1,2}) (\w{3}) (\d{4}) \(\w{3}\)(?: (\d{2}:\d{2}) IST)?", head)
     if not m:
@@ -69,11 +81,12 @@ def parse_rows(text: str):
 
     for ln in lines:
         h = HEADING.match(ln)
-        if h and ("breakout" in h.group(2) or "below" in h.group(2)):
+        if h and not ROW.match(ln):
             finish()
             cur = None
-            group = GROUP_BY_NUMBER[h.group(1)]
-            counts[group] = int(h.group(3))
+            group = group_of(h.group(2)) if h.group(3) is not None else None
+            if group:
+                counts[group] = int(h.group(3))
             continue
         if group is None:
             continue

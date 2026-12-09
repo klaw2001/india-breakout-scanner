@@ -251,6 +251,13 @@
   "checked": "2026-11-27",
   "source": "web search"
  },
+ "AZAD": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹191 Cr +31%, PAT ₹31 Cr -5% YoY",
+  "checked": "2026-12-09",
+  "source": "web search"
+ },
  "BAJAJHLDNG": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -503,6 +510,13 @@
   "checked": "2026-12-01",
   "source": "web search"
  },
+ "DEEPAKNTR": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹3,076 Cr +62%, PAT ₹398 Cr +235% YoY",
+  "checked": "2026-12-09",
+  "source": "web search"
+ },
  "DELHIVERY": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -599,6 +613,13 @@
   "verdict": "Good",
   "text": "Rev ₹2,820 Cr +24%, PAT ₹325 Cr +29% YoY",
   "checked": "2026-12-05",
+  "source": "web search"
+ },
+ "ENGINERSIN": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹824 Cr -11%, PAT ₹197 Cr +136% YoY",
+  "checked": "2026-12-09",
   "source": "web search"
  },
  "ENRIN": {
@@ -720,6 +741,13 @@
   "checked": "2026-12-04",
   "source": "web search"
  },
+ "GRSE": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Standalone: Rev ₹1,827 Cr +9%, PAT ₹172 Cr +12% YoY",
+  "checked": "2026-12-09",
+  "source": "web search"
+ },
  "GUFICBIO": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -747,6 +775,13 @@
   "text": "Rev ₹95,132 Cr +9%, PAT ₹21,537 Cr +6% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "HEXT": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Q3 CY26: Rev ₹3,933 Cr +13%, PAT ₹429 Cr +16% YoY",
+  "checked": "2026-12-09",
+  "source": "web search"
  },
  "HINDALCO": {
   "quarter": "Q2 FY27",
@@ -916,6 +951,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "KPITTECH": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹1,691 Cr +6.5%, PAT ₹121 Cr -29% YoY",
+  "checked": "2026-12-09",
+  "source": "web search"
+ },
  "LALPATHLAB": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1048,6 +1090,13 @@
   "text": "Rev ₹3,042 Cr +64%, PAT ₹1,081 Cr +198% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "NATCOPHARM": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹967 Cr -29%, PAT ₹203 Cr -61% YoY",
+  "checked": "2026-12-09",
+  "source": "web search"
  },
  "NATIONALUM": {
   "quarter": "Q2 FY27",
@@ -1224,6 +1273,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "PWL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,242 Cr +18%, PAT ₹144 Cr +106% YoY",
+  "checked": "2026-12-09",
+  "source": "web search"
+ },
  "RAINBOW": {
   "quarter": "Q2 FY27",
   "verdict": "In-line",
@@ -1299,6 +1355,13 @@
   "verdict": "Good",
   "text": "Jul–Sep: Rev +27%, PAT ₹349 Cr +21% YoY",
   "checked": "2026-12-02",
+  "source": "web search"
+ },
+ "SCHNEIDER": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Standalone: Rev ₹779 Cr +20%, PAT ₹30 Cr -43% YoY",
+  "checked": "2026-12-09",
   "source": "web search"
  },
  "SIEMENS": {
@@ -1448,6 +1511,13 @@
   "checked": "2026-12-03",
   "source": "web search"
  },
+ "TRIDENT": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Total income ₹1,737 Cr, PAT ₹176 Cr +93% YoY",
+  "checked": "2026-12-09",
+  "source": "web search"
+ },
  "TVSMOTOR": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1490,11 +1560,25 @@
   "checked": "2026-12-07",
   "source": "web search"
  },
+ "YESBANK": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "AT1 ruling hit unbooked; NII ₹2,822 Cr +23%, PAT ₹1,080 Cr +65% YoY",
+  "checked": "2026-12-09",
+  "source": "web search"
+ },
  "ZENSARTECH": {
   "quarter": "Q2 FY27",
   "verdict": "In-line",
   "text": "Rev ₹1,585 Cr +12%, PAT ₹190 Cr +4% YoY",
   "checked": "2026-12-08",
+  "source": "web search"
+ },
+ "ZENTEC": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹345 Cr +99%, PAT ₹90 Cr +51% YoY",
+  "checked": "2026-12-09",
   "source": "web search"
  },
  "ZETWERK": {

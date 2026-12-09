@@ -1,0 +1,11 @@
+date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time,exit,reason,gross,charges,net,pct
+2026-12-09,night,MACPOWER,Macpower CNC,above,11:10,2598.9,38,2468.95,cap 5%,3646.0,15:15,2628.68,square-off,1131.64,82.57,1049.07,1.15
+2026-12-09,night,MARINE,Marine Electricals,above,11:10,460.98,216,449.7,breakout,645.35,15:15,463.12,square-off,462.24,82.66,379.58,0.46
+2026-12-09,night,ATHERENERG,Ather Energy,above,11:10,1997.8,50,1897.91,cap 5%,2439.1,15:15,2012.09,square-off,714.5,82.85,631.65,0.72
+2026-12-09,night,FORCEMOT,Force Motors,above,11:10,23451.72,4,22279.13,cap 5%,27795.0,15:15,24062.96,square-off,2444.96,81.19,2363.77,2.61
+2026-12-09,night,AETHER,Aether Industries,above,11:10,1978.49,50,1879.56,cap 5%,2297.5,15:15,1956.82,square-off,-1083.5,81.99,-1165.49,-1.1
+2026-12-09,night,INDHOTEL,Indian Hotels,near1,11:10,926.26,107,879.95,cap 5%,1064.3,15:15,919.04,square-off,-772.54,82.14,-854.68,-0.78
+2026-12-09,night,CAMPUS,Campus Activewear,above,11:10,207.76,481,197.38,cap 5%,236.11,15:15,208.9,square-off,548.34,82.81,465.53,0.55
+2026-12-09,night,GULFOILLUB,Gulf Oil Lubricants,above,11:10,1098.65,91,1055.1,invalidation,1148.5,15:15,1106.95,square-off,755.3,82.89,672.41,0.76
+2026-12-09,night,PNB,Punjab National Bank,near2,11:20,152.74,654,145.1,cap 5%,185.61,15:15,152.92,square-off,117.72,82.68,35.04,0.12
+2026-12-09,night,LALPATHLAB,Dr. Lal PathLabs,near1,11:20,2041.32,48,1939.25,cap 5%,2318.6,15:15,2043.98,square-off,127.68,82.0,45.68,0.13

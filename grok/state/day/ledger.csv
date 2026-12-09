@@ -1,0 +1,11 @@
+date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time,exit,reason,gross,charges,net,pct
+2026-12-09,day,MARINE,Marine Electricals,above,11:50,459.93,217,449.7,breakout,645.35,15:15,463.12,square-off,692.23,82.81,609.42,0.69
+2026-12-09,day,IDEAFORGE,ideaForge,above,11:50,915.01,109,869.26,cap 5%,1119.3,15:15,904.3,square-off,-1167.39,82.25,-1249.64,-1.17
+2026-12-09,day,ATHERENERG,Ather Energy,above,11:50,2000.6,49,1958.0,breakout,2439.1,15:15,2012.09,square-off,563.01,82.14,480.87,0.57
+2026-12-09,day,PNB,Punjab National Bank,on,11:50,152.82,654,145.18,cap 5%,185.61,15:15,152.92,square-off,65.4,82.68,-17.28,0.07
+2026-12-09,day,MOTILALOFS,Motilal Oswal,on,11:50,1262.93,79,1199.78,cap 5%,1519.5,15:15,1272.36,square-off,744.97,82.81,662.16,0.75
+2026-12-09,day,FORCEMOT,Force Motors,above,11:50,23421.7,4,22250.62,cap 5%,27795.0,15:15,24062.96,square-off,2565.04,81.18,2483.86,2.74
+2026-12-09,day,AETHER,Aether Industries,above,11:50,1973.79,50,1875.1,cap 5%,2297.5,15:15,1956.82,square-off,-848.5,81.97,-930.47,-0.86
+2026-12-09,day,NYKAA,Nykaa,above,11:50,376.69,265,366.7,breakout,436.6,15:15,380.96,square-off,1131.55,82.94,1048.61,1.13
+2026-12-09,day,INDHOTEL,Indian Hotels,above,11:50,925.81,108,879.52,cap 5%,1064.3,15:15,919.04,square-off,-731.16,82.47,-813.63,-0.73
+2026-12-09,day,CAMPUS,Campus Activewear,above,11:50,207.95,480,197.56,cap 5%,236.11,15:15,208.9,square-off,456.0,82.75,373.25,0.46

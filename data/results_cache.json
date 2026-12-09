@@ -440,6 +440,13 @@
   "checked": "2026-11-30",
   "source": "web search"
  },
+ "COROMANDEL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev +6%, EBITDA ₹944 Cr -18%, PAT -34% YoY (raw-material costs)",
+  "checked": "2026-12-09",
+  "source": "web search"
+ },
  "CPPLUS": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -508,6 +515,13 @@
   "verdict": "Good",
   "text": "Total income ₹3,770 Cr, PAT ₹1,127 Cr +64% YoY",
   "checked": "2026-11-30",
+  "source": "web search"
+ },
+ "DIXON": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹21,794 Cr +47%, PAT ₹411 Cr -45% YoY",
+  "checked": "2026-12-09",
   "source": "web search"
  },
  "DLF": {
@@ -748,6 +762,13 @@
   "checked": "2026-12-04",
   "source": "web search"
  },
+ "HINDZINC": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹15,093 Cr (record), PAT ₹6,412 Cr +142% YoY",
+  "checked": "2026-12-09",
+  "source": "web search"
+ },
  "HSCL": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -860,6 +881,13 @@
   "checked": "2026-12-02",
   "source": "web search"
  },
+ "JSWSTEEL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Record output; PAT ₹5,359 Cr vs ₹1,623 Cr, over 3x YoY",
+  "checked": "2026-12-09",
+  "source": "web search"
+ },
  "JYOTICNC": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -873,6 +901,13 @@
   "text": "Rev ₹1,468 Cr +24%, PAT ₹191 Cr +43% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "KEI": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹3,777 Cr +38.5%, PAT ₹262 Cr +29% YoY",
+  "checked": "2026-12-09",
+  "source": "web search"
  },
  "KOTAKBANK": {
   "quarter": "Q2 FY27",
@@ -907,6 +942,13 @@
   "verdict": "Good",
   "text": "Total income ₹4,585 Cr, PAT ₹1,013 Cr +28% YoY",
   "checked": "2026-12-02",
+  "source": "web search"
+ },
+ "LT": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹78,750 Cr +16%, PAT ₹5,202 Cr +33% YoY",
+  "checked": "2026-12-09",
   "source": "web search"
  },
  "LTM": {
@@ -1007,6 +1049,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "NATIONALUM": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹5,380 Cr +26%, PAT ₹1,835 Cr +28% YoY",
+  "checked": "2026-12-09",
+  "source": "web search"
+ },
  "NAUKRI": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1077,6 +1126,20 @@
   "checked": "2026-12-07",
   "source": "web search"
  },
+ "PAGEIND": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev +11.5%, PAT ₹202 Cr +4% YoY",
+  "checked": "2026-12-09",
+  "source": "web search"
+ },
+ "PERSISTENT": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev $487.6M +20% (₹ +30%), PAT ₹351 Cr -25% YoY",
+  "checked": "2026-12-09",
+  "source": "web search"
+ },
  "PETRONET": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1098,6 +1161,13 @@
   "checked": "2026-12-07",
   "source": "web search"
  },
+ "POLYCAB": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹9,899 Cr +53%, PAT ₹990 Cr +43% YoY",
+  "checked": "2026-12-09",
+  "source": "web search"
+ },
  "POWERGRID": {
   "quarter": "Q2 FY27",
   "verdict": "In-line",
@@ -1117,6 +1187,13 @@
   "verdict": "Good",
   "text": "Rev ₹2,617 Cr +28%, PAT ₹5 Cr vs ₹99 Cr loss YoY",
   "checked": "2026-12-03",
+  "source": "web search"
+ },
+ "PREMIERENE": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹2,656 Cr +38%, PAT ₹462 Cr +31% YoY",
+  "checked": "2026-12-09",
   "source": "web search"
  },
  "PRESTIGE": {
@@ -1397,6 +1474,13 @@
   "verdict": "In-line",
   "text": "Jul-Sep 2026 (Q3 CY26): Rev +33.2%, PAT ₹831 Cr +13.5% YoY",
   "checked": "2026-12-07",
+  "source": "web search"
+ },
+ "VOLTAS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev +15%, PAT ₹47.7 Cr +51% YoY (low base)",
+  "checked": "2026-12-09",
   "source": "web search"
  },
  "WIPRO": {

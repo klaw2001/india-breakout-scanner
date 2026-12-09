@@ -1,0 +1,33 @@
+name: Grok paper audit
+
+# Independent rule check of the live trades shown on the dashboard (reads https://ai-trader.shringar.co.in/api/state).
+on:
+  workflow_dispatch:
+    inputs:
+      book:
+        description: "night (Setup A) or day (Setup B)"
+        required: true
+        default: night
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-scan.txt
+      - run: pip install -r requirements-scan.txt
+      - name: Audit
+        env:
+          BOOK: ${{ github.event.inputs.book }}
+        run: |
+          case "$BOOK" in night|day) ;; *) echo "book must be night or day"; exit 1;; esac
+          python -m grok.audit --book "$BOOK" 2>&1 | tee audit.txt
+          { echo '```'; cat audit.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

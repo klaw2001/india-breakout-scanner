@@ -11,8 +11,13 @@ Work in the repo root (`/home/claude/india-breakout-scanner`). TODAY = today's d
 `python3 -m grok.config`. If it prints `NO TRADING`, stop and send nothing.
 
 ## 1. Find the email (Gmail search_threads, default view)
-- night: `from:shravan@rosewood.ae subject:"India Breakout Scan" -subject:Intraday newer_than:4d`
-- day:   `from:shravan@rosewood.ae subject:"India Breakout Scan" subject:Intraday newer_than:1d`
+- night: `from:shravan@rosewood.ae subject:"Breakout Scan" -subject:Intraday -subject:Live newer_than:4d`
+- day:   `from:shravan@rosewood.ae subject:"Breakout Scan" {subject:Intraday subject:Live} newer_than:1d`
+
+Grokbot changes its wording now and then (the day report was "(Intraday)" until 8 Dec, "(Live prices)" from
+9 Dec). If nothing matches, search `from:shravan@rosewood.ae subject:"Breakout Scan" newer_than:2d` and tell
+them apart by the subject: the **day** report has a clock time ("11:03 IST") and says Intraday/Live; the
+**night** report has only a date.
 
 Take the **newest** thread. From it note the message id, the `date` field, and the date in the subject.
 For day: the subject date must be TODAY. For night: it must be the last trading day before TODAY
@@ -26,12 +31,9 @@ Still nothing: send ONE message with SendUserMessage, e.g. "Setup A: Grokbot's n
 arrived by 05:05 IST, so Setup A won't trade today." (Setup B: "...by 11:15 IST..."). Then stop.
 
 ## 2. Download the PDF
-Call Gmail `download_gmail_attachment` with that message id and the filename:
-- night: `India_Breakout_Scan_<REPORT-DATE>.pdf` (REPORT-DATE = the date in the subject, YYYY-MM-DD)
-- day:   `India_Breakout_Scan_<TODAY>_intraday.pdf`
-
-If the tool says it can't identify the attachment, it lists them with numbers: call it again with the
-`attachmentIndex` of the PDF. The result says where the file was saved (`.../mcp-Gmail-blob-....pdf`). Copy it:
+Call Gmail `download_gmail_attachment` with **only the message id** (the PDF is the email's only attachment;
+its file name changes, e.g. `India_Breakout_Scan_2026-12-08.pdf`, `India_Breakout_Scan_2026-12-09_live_1103.pdf`).
+If the tool lists several attachments instead, call it again with the `attachmentIndex` of the PDF. The result says where the file was saved (`.../mcp-Gmail-blob-....pdf`). Copy it:
 
 ```bash
 mkdir -p grok/reports && cp "<saved path>" grok/reports/<TODAY>_<BOOK>.pdf
@@ -41,7 +43,8 @@ mkdir -p grok/reports && cp "<saved path>" grok/reports/<TODAY>_<BOOK>.pdf
 ```bash
 python3 -m grok.parse_report --book <BOOK> --pdf grok/reports/<TODAY>_<BOOK>.pdf --received "<email date field>"
 ```
-It prints one `OK ...` line. If it exits with an error, send ONE short message with its first error
+It prints one `OK ...` line. The parser reads both of Grokbot's layouts so far (table rows, and bullet rows
+from 9 Dec 2026). If it exits with an error, send ONE short message with its first error
 line (e.g. "Setup B: today's Grokbot report couldn't be read: group above: heading says 26 rows, parsed 25"),
 then stop. Do not edit the PDF, the parser or the JSON by hand.
 

@@ -188,6 +188,13 @@
   "checked": "2026-11-27",
   "source": "web search"
  },
+ "APOLLOTYRE": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹7,968 Cr +17%, PAT ₹292 Cr +13% YoY",
+  "checked": "2026-12-10",
+  "source": "web search"
+ },
  "ARFIN": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -391,6 +398,20 @@
   "checked": "2026-11-30",
   "source": "web search"
  },
+ "CCL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,211 Cr +7%, PAT ₹130 Cr +29% YoY",
+  "checked": "2026-12-10",
+  "source": "web search"
+ },
+ "CEATLTD": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹4,762 Cr +26%, PAT ₹112 Cr -40% YoY",
+  "checked": "2026-12-10",
+  "source": "web search"
+ },
  "CENTRALBK": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -445,6 +466,13 @@
   "verdict": "Bad",
   "text": "Rev ₹477 Cr -14%, PAT -96.5% YoY",
   "checked": "2026-11-30",
+  "source": "web search"
+ },
+ "CONCORDBIO": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹309 Cr +25%, PAT ₹70 Cr +10% YoY",
+  "checked": "2026-12-10",
   "source": "web search"
  },
  "COROMANDEL": {
@@ -601,6 +629,13 @@
   "checked": "2026-12-01",
   "source": "web search"
  },
+ "ELGIEQUIP": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹1,134 Cr +17%, PAT ₹128 Cr +6% YoY",
+  "checked": "2026-12-10",
+  "source": "web search"
+ },
  "EMAMILTD": {
   "quarter": "Q2 FY27",
   "verdict": "In-line",
@@ -720,6 +755,13 @@
   "checked": "2026-12-01",
   "source": "web search"
  },
+ "GRANULES": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,560 Cr +20%, PAT ₹182 Cr +39% YoY",
+  "checked": "2026-12-10",
+  "source": "web search"
+ },
  "GRAPHITE": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -781,6 +823,13 @@
   "verdict": "Good",
   "text": "Q3 CY26: Rev ₹3,933 Cr +13%, PAT ₹429 Cr +16% YoY",
   "checked": "2026-12-09",
+  "source": "web search"
+ },
+ "HFCL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹2,542 Cr +144%, PAT ₹394 Cr +448% YoY",
+  "checked": "2026-12-10",
   "source": "web search"
  },
  "HINDALCO": {
@@ -937,6 +986,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "KEC": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹5,468 Cr -10%, PAT ₹30 Cr -81% YoY",
+  "checked": "2026-12-10",
+  "source": "web search"
+ },
  "KEI": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -956,6 +1012,13 @@
   "verdict": "Bad",
   "text": "Rev ₹1,691 Cr +6.5%, PAT ₹121 Cr -29% YoY",
   "checked": "2026-12-09",
+  "source": "web search"
+ },
+ "KPRMILL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,940 Cr +19%, PAT ₹345 Cr +58% YoY",
+  "checked": "2026-12-10",
   "source": "web search"
  },
  "LALPATHLAB": {
@@ -1131,6 +1194,13 @@
   "verdict": "Bad",
   "text": "Rev ₹450 Cr −12.5%, PAT ₹52 Cr −47% YoY",
   "checked": "2026-12-04",
+  "source": "web search"
+ },
+ "NH": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹2,844 Cr +73% (UK acq.), PAT ₹301 Cr +17% YoY",
+  "checked": "2026-12-10",
   "source": "web search"
  },
  "NHPC": {
@@ -1525,6 +1595,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "UBL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹4,622 Cr +24%, PAT ₹136 Cr +192% YoY",
+  "checked": "2026-12-10",
+  "source": "web search"
+ },
  "UNOMINDA": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1587,5 +1664,12 @@
   "text": "Rev ₹4,599 Cr +18%; net loss widened to ₹88 Cr from ₹62 Cr YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "ZYDUSLIFE": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹7,910 Cr +29%, PAT ₹925 Cr -27% YoY",
+  "checked": "2026-12-10",
+  "source": "web search"
  }
 }

@@ -1273,6 +1273,20 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "PIDILITIND": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹4,298 Cr +20.9%, PAT ₹626 Cr +7.2% YoY",
+  "checked": "2026-12-11",
+  "source": "web search"
+ },
+ "PNB": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "NII ₹11,803 Cr +11%, PAT ₹5,898 Cr +15% YoY (consol)",
+  "checked": "2026-12-11",
+  "source": "web search"
+ },
  "POLICYBZR": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1488,6 +1502,13 @@
   "verdict": "Good",
   "text": "Rev ₹1,046 Cr -8%, PAT ₹507 Cr vs ₹3.8 Cr loss (Swan Defence tax write-back) YoY",
   "checked": "2026-12-07",
+  "source": "web search"
+ },
+ "SWIGGY": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹7,571 Cr +36%, loss ₹922 Cr vs ₹1,092 Cr loss YoY",
+  "checked": "2026-12-11",
   "source": "web search"
  },
  "SYNGENE": {

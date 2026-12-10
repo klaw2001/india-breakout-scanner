@@ -9,3 +9,13 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-09,night,GULFOILLUB,Gulf Oil Lubricants,above,11:10,1098.65,91,1055.1,invalidation,1148.5,15:15,1106.95,square-off,755.3,82.89,672.41,0.76
 2026-12-09,night,PNB,Punjab National Bank,near2,11:20,152.74,654,145.1,cap 5%,185.61,15:15,152.92,square-off,117.72,82.68,35.04,0.12
 2026-12-09,night,LALPATHLAB,Dr. Lal PathLabs,near1,11:20,2041.32,48,1939.25,cap 5%,2318.6,15:15,2043.98,square-off,127.68,82.0,45.68,0.13
+2026-12-10,night,MARINE,Marine Electricals,above,09:55,459.03,217,449.7,breakout,645.35,15:15,462.37,square-off,724.78,82.75,642.03,0.73
+2026-12-10,night,MACPOWER,Macpower CNC,above,09:55,2609.2,38,2478.74,cap 5%,3646.0,15:15,2560.32,square-off,-1857.44,81.85,-1939.29,-1.87
+2026-12-10,night,ASTRAMICRO,Astra Microwave,near1,09:55,1807.9,55,1717.51,cap 5%,2506.4,15:15,1798.1,square-off,-539.0,82.33,-621.33,-0.54
+2026-12-10,night,IDEAFORGE,ideaForge,on,09:55,910.51,109,864.98,cap 5%,1119.3,15:15,883.56,square-off,-2937.55,81.57,-3019.12,-2.96
+2026-12-10,night,AFFLE,Affle,on,09:55,1636.12,61,1554.31,cap 5%,1984.7,15:15,1586.91,square-off,-3001.81,81.75,-3083.56,-3.01
+2026-12-10,night,PNB,Punjab National Bank,above,09:55,153.09,653,145.43,cap 5%,185.61,15:15,151.57,square-off,-992.56,82.38,-1074.94,-0.99
+2026-12-10,night,MOTILALOFS,Motilal Oswal,above,09:55,1271.24,78,1207.67,cap 5%,1519.5,15:15,1280.26,square-off,703.56,82.58,620.98,0.71
+2026-12-10,night,AETHER,Aether Industries,above,09:55,1955.38,51,1857.61,cap 5%,2297.5,15:15,1926.44,square-off,-1475.94,82.16,-1558.1,-1.48
+2026-12-10,night,GVT&D,GE Vernova T&D,on,09:55,4402.3,22,4182.19,cap 5%,5126.5,15:15,4312.84,square-off,-1968.12,81.0,-2049.12,-2.03
+2026-12-10,night,INDHOTEL,Indian Hotels,above,09:55,915.41,109,869.64,cap 5%,1064.3,15:15,906.3,square-off,-992.99,82.32,-1075.31,-1.0

@@ -9,3 +9,13 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-09,day,NYKAA,Nykaa,above,11:50,376.69,265,366.7,breakout,436.6,15:15,380.96,square-off,1131.55,82.94,1048.61,1.13
 2026-12-09,day,INDHOTEL,Indian Hotels,above,11:50,925.81,108,879.52,cap 5%,1064.3,15:15,919.04,square-off,-731.16,82.47,-813.63,-0.73
 2026-12-09,day,CAMPUS,Campus Activewear,above,11:50,207.95,480,197.56,cap 5%,236.11,15:15,208.9,square-off,456.0,82.75,373.25,0.46
+2026-12-10,day,MARINE,Marine Electricals,above,10:45,457.53,218,434.65,cap 5%,645.35,15:15,462.37,square-off,1055.12,82.89,972.23,1.06
+2026-12-10,day,ASTRAMICRO,Astra Microwave,above,10:45,1797.0,55,1707.15,cap 5%,2506.4,15:15,1798.1,square-off,60.5,82.29,-21.79,0.06
+2026-12-10,day,MACPOWER,Macpower CNC,above,10:45,2615.41,38,2484.64,cap 5%,3646.0,15:15,2560.32,square-off,-2093.42,81.86,-2175.28,-2.11
+2026-12-10,day,IDEAFORGE,ideaForge,above,10:45,901.45,110,856.38,cap 5%,1119.3,15:15,883.56,square-off,-1967.9,81.82,-2049.72,-1.98
+2026-12-10,day,AFFLE,Affle,on,10:45,1629.31,61,1547.85,cap 5%,1984.7,15:15,1586.91,square-off,-2586.4,81.72,-2668.12,-2.6
+2026-12-10,day,PNB,Punjab National Bank,on,10:45,153.46,651,145.78,cap 5%,185.61,15:15,151.57,square-off,-1230.39,82.29,-1312.68,-1.23
+2026-12-10,day,MOTILALOFS,Motilal Oswal,above,10:45,1272.64,78,1209.0,cap 5%,1519.5,15:15,1280.26,square-off,594.36,82.59,511.77,0.6
+2026-12-10,day,GVT&D,GE Vernova T&D,above,10:45,4376.99,22,4158.14,cap 5%,5126.5,15:15,4312.84,square-off,-1411.3,80.96,-1492.26,-1.47
+2026-12-10,day,CRAFTSMAN,Craftsman Automation,above,10:45,12728.36,7,12091.94,cap 5%,14793.0,15:15,12722.64,square-off,-40.04,78.8,-118.84,-0.04
+2026-12-10,day,CAMPUS,Campus Activewear,above,10:45,206.6,484,196.27,cap 5%,236.11,15:15,206.13,square-off,-227.48,82.61,-310.09,-0.23

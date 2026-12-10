@@ -26,7 +26,9 @@ MONTHS = {m: i for i, m in enumerate(
 NUM = r"[\d,]+\.\d+"
 ROW = re.compile(
     rf"^\s*(?P<name>\S.*?)\s{{2,}}(?P<price>{NUM})\s+(?P<bo>{NUM})\s+(?P<vs>[+\-−]?\d+\.\d+)%\s+"
-    rf"(?P<inv>{NUM}|[—–-]|n/a)\s+(?P<tgt>{NUM}|[—–-]|n/a)\s+W\s+(?P<w>above|below|on|not marked)\s*(?P<rest>.*)$")
+    rf"(?P<inv>{NUM}|[—–-]|n/a)\s+(?P<tgt>{NUM}|[—–-]|n/a)\s+(?:W\s+)?(?P<w>above|below|on|not marked)"
+    # 10 Dec 2026 report: separate "Weekly breakout" and "Monthly breakout" columns without the W / M prefix
+    rf"(?:\s+(?:M\s+)?(?P<m>above|below|on|not marked)\b)?\s*(?P<rest>.*)$")
 SYMBOL = re.compile(r"\b(NSE|BSE):([A-Z0-9][A-Z0-9&\-_.]*)")
 HEADING = re.compile(r"^\s*(\d+[a-z]?)\.\s+(.+?)(?:\s*\((\d+)\))?(?:,\s*A to Z)?\s*$")
 # Groups are recognised by their heading text, not their number (Grokbot renumbered them on 9 Dec 2026).
@@ -159,7 +161,7 @@ def parse_rows(text: str):
             cur = dict(name=r.group("name").strip(), group=group,
                        ref_price=num(r.group("price")), breakout=num(r.group("bo")), vs_pct=num(r.group("vs")),
                        invalidation=num(r.group("inv")), target=num(r.group("tgt")),
-                       weekly=r.group("w"), monthly=None,
+                       weekly=r.group("w"), monthly=r.group("m"),
                        result=(v.group(1) if v else "n/a"), result_note=(v.group(2).strip() if v else ""),
                        symbol=None, exchange=None, _w_level=None, _left=[])
             continue

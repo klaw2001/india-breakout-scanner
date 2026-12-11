@@ -5,8 +5,8 @@
   "short": "Intraday",
   "session_date": "2026-12-09",
   "session_label": "9 Dec 2026 (Wed)",
-  "generated_at": "2026-12-11T00:46:32Z",
-  "generated_ist": "11 Dec 2026 06:16 IST",
+  "generated_at": "2026-12-11T01:16:14Z",
+  "generated_ist": "11 Dec 2026 06:46 IST",
   "universe": "fo",
   "universe_size": 218,
   "indices": 3,
@@ -75,9 +75,9 @@
    {
     "ticker": "INDA",
     "label": "iShares MSCI India ETF (US-listed)",
-    "close": 52.45,
-    "chg": -1.21,
-    "date": "2026-12-10"
+    "close": 53.09,
+    "chg": -0.26,
+    "date": "2026-12-09"
    },
    {
     "ticker": "^VIX",
@@ -96,8 +96,8 @@
    {
     "ticker": "BZ=F",
     "label": "Brent crude",
-    "close": 89.15,
-    "chg": -0.61,
+    "close": 89.22,
+    "chg": -0.54,
     "date": "2026-12-10"
    },
    {

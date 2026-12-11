@@ -454,6 +454,13 @@
   "checked": "2026-12-01",
   "source": "web search"
  },
+ "COCHINSHIP": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹1,249 Cr +11.7%, PAT ₹54 Cr -50% YoY",
+  "checked": "2026-12-11",
+  "source": "web search"
+ },
  "COFORGE": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -985,6 +992,13 @@
   "text": "Rev ₹1,468 Cr +24%, PAT ₹191 Cr +43% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "KALYANKJIL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹10,323 Cr +31.4%, PAT ₹427 Cr +64% YoY (incl ₹73 Cr one-off gain)",
+  "checked": "2026-12-11",
+  "source": "web search"
  },
  "KEC": {
   "quarter": "Q2 FY27",

@@ -223,6 +223,20 @@
   "checked": "2026-11-28",
   "source": "web search"
  },
+ "ASIANPAINT": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹9,977 Cr +17%, PAT ₹1,068 Cr +7.5% YoY",
+  "checked": "2026-12-11",
+  "source": "web search"
+ },
+ "ASTERDM": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹2,829 Cr +19%, PAT ₹262 Cr; normalised PAT ₹281 Cr +34% YoY",
+  "checked": "2026-12-11",
+  "source": "web search"
+ },
  "ATHERENERG": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -454,6 +468,13 @@
   "checked": "2026-12-01",
   "source": "web search"
  },
+ "COALINDIA": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹44,179 Cr +21%, PAT ₹6,547 Cr +57% YoY",
+  "checked": "2026-12-11",
+  "source": "web search"
+ },
  "COCHINSHIP": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -657,6 +678,13 @@
   "checked": "2026-12-05",
   "source": "web search"
  },
+ "ENDURANCE": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹4,786 Cr +34%, PAT ₹274 Cr +21% YoY",
+  "checked": "2026-12-11",
+  "source": "web search"
+ },
  "ENGINERSIN": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -783,6 +811,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "GRAVITA": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹1,427 Cr +38%, PAT ₹102 Cr +6% YoY",
+  "checked": "2026-12-11",
+  "source": "web search"
+ },
  "GROWW": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -844,6 +879,13 @@
   "verdict": "Good",
   "text": "Rev ₹91,708 Cr +39%, PAT ₹7,533 Cr +59% YoY",
   "checked": "2026-12-03",
+  "source": "web search"
+ },
+ "HINDPETRO": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹1,39,114 Cr +26%, PAT ₹3,625 Cr -6% YoY",
+  "checked": "2026-12-11",
   "source": "web search"
  },
  "HINDUNILVR": {
@@ -1161,6 +1203,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "MINDACORP": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹2,189 Cr +43%, PAT ₹143 Cr +69% YoY",
+  "checked": "2026-12-11",
+  "source": "web search"
+ },
  "MOTILALOFS": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1462,6 +1511,13 @@
   "checked": "2026-12-09",
   "source": "web search"
  },
+ "SHRIPISTON": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹1,648 Cr +62% (acquisitions), PAT ₹162 Cr +14% YoY",
+  "checked": "2026-12-11",
+  "source": "web search"
+ },
  "SIEMENS": {
   "quarter": "Q2 FY27",
   "verdict": "In-line",
@@ -1558,6 +1614,13 @@
   "verdict": "Bad",
   "text": "PAT ₹116 Cr vs ₹148 Cr, -22% YoY",
   "checked": "2026-12-07",
+  "source": "web search"
+ },
+ "TATAPOWER": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹19,636 Cr +26%, PAT ₹1,652 Cr +33% (owners ₹1,366 Cr +49%) YoY",
+  "checked": "2026-12-11",
   "source": "web search"
  },
  "TCS": {
@@ -1663,6 +1726,13 @@
   "verdict": "Good",
   "text": "Rev +15%, PAT ₹47.7 Cr +51% YoY (low base)",
   "checked": "2026-12-09",
+  "source": "web search"
+ },
+ "WHIRLPOOL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹1,873 Cr +14%, PAT ₹25 Cr -40% YoY",
+  "checked": "2026-12-11",
   "source": "web search"
  },
  "WIPRO": {

@@ -19,3 +19,13 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-10,night,AETHER,Aether Industries,above,09:55,1955.38,51,1857.61,cap 5%,2297.5,15:15,1926.44,square-off,-1475.94,82.16,-1558.1,-1.48
 2026-12-10,night,GVT&D,GE Vernova T&D,on,09:55,4402.3,22,4182.19,cap 5%,5126.5,15:15,4312.84,square-off,-1968.12,81.0,-2049.12,-2.03
 2026-12-10,night,INDHOTEL,Indian Hotels,above,09:55,915.41,109,869.64,cap 5%,1064.3,15:15,906.3,square-off,-992.99,82.32,-1075.31,-1.0
+2026-12-11,night,MARINE,Marine Electricals,above,09:20,457.88,218,434.98,cap 5%,645.35,15:15,461.27,square-off,739.02,82.83,656.19,0.74
+2026-12-11,night,IDEAFORGE,ideaForge,near2,09:20,902.25,110,857.14,cap 5%,1119.3,15:15,923.04,square-off,2286.9,83.07,2203.83,2.3
+2026-12-11,night,MOTILALOFS,Motilal Oswal,above,09:20,1260.83,79,1197.79,cap 5%,1519.5,15:15,1290.85,square-off,2371.58,83.22,2288.36,2.38
+2026-12-11,night,LTTS,L&T Technology Services,above,09:20,4462.23,22,4347.4,breakout,5331.7,15:15,4448.47,square-off,-302.72,81.94,-384.66,-0.31
+2026-12-11,night,NYKAA,Nykaa,above,09:20,370.74,269,352.2,cap 5%,436.6,15:15,373.96,square-off,866.18,82.83,783.35,0.87
+2026-12-11,night,INDHOTEL,Indian Hotels,near1,09:20,914.81,109,869.07,cap 5%,1064.3,15:15,920.14,square-off,580.97,82.75,498.22,0.58
+2026-12-11,night,CRAFTSMAN,Craftsman Automation,above,09:20,12734.36,7,12097.65,cap 5%,14793.0,15:15,13552.22,square-off,5725.02,80.47,5644.55,6.42
+2026-12-11,night,BANKBARODA,Bank of Baroda,on,09:20,294.7,339,279.96,cap 5%,331.55,15:15,297.2,square-off,847.5,82.89,764.61,0.85
+2026-12-11,night,GULFOILLUB,Gulf Oil Lubricants,on,09:20,1094.45,91,1055.1,invalidation,1148.5,15:15,1113.34,square-off,1718.99,83.03,1635.96,1.73
+2026-12-11,night,CAMPUS,Campus Activewear,on,09:30,205.44,486,195.17,cap 5%,236.11,15:15,205.74,square-off,145.8,82.67,63.13,0.15

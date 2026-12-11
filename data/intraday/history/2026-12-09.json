@@ -5,8 +5,8 @@
   "short": "Intraday",
   "session_date": "2026-12-09",
   "session_label": "9 Dec 2026 (Wed)",
-  "generated_at": "2026-12-11T00:16:31Z",
-  "generated_ist": "11 Dec 2026 05:46 IST",
+  "generated_at": "2026-12-11T00:46:32Z",
+  "generated_ist": "11 Dec 2026 06:16 IST",
   "universe": "fo",
   "universe_size": 218,
   "indices": 3,
@@ -89,15 +89,15 @@
    {
     "ticker": "INR=X",
     "label": "USD/INR",
-    "close": 92.5,
-    "chg": -0.05,
-    "date": "2026-12-10"
+    "close": 92.66,
+    "chg": 0.17,
+    "date": "2026-12-11"
    },
    {
     "ticker": "BZ=F",
     "label": "Brent crude",
-    "close": 89.31,
-    "chg": -0.43,
+    "close": 89.15,
+    "chg": -0.61,
     "date": "2026-12-10"
    },
    {

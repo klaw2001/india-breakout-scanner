@@ -5,8 +5,8 @@
   "short": "Swing",
   "session_date": "2026-12-11",
   "session_label": "11 Dec 2026 (Fri)",
-  "generated_at": "2026-12-11T14:23:35Z",
-  "generated_ist": "11 Dec 2026 19:53 IST",
+  "generated_at": "2026-12-12T06:36:15Z",
+  "generated_ist": "12 Dec 2026 12:06 IST",
   "universe": "nifty500",
   "universe_size": 501,
   "indices": 12,
@@ -15,7 +15,7 @@
   "illiquid": 0,
   "nodata": 2,
   "errors": 0,
-  "filled_from_bhavcopy": 0,
+  "filled_from_bhavcopy": 497,
   "counts": {
    "above": 58,
    "on": 7,
@@ -2010,7 +2010,7 @@
    "index": true
   },
   {
-   "close": 34191.6,
+   "close": 34191.65,
    "level": 33616.2,
    "diff": 1.71,
    "group": "above",

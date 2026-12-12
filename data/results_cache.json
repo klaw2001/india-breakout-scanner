@@ -6,6 +6,20 @@
   "checked": "2026-11-27",
   "source": "web search"
  },
+ "63MOONS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "PAT ₹12 Cr vs loss ₹28 Cr, back to profit YoY",
+  "checked": "2026-12-12",
+  "source": "web search"
+ },
+ "AARTIDRUGS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹826 Cr +27%, PAT ₹83 Cr +83% YoY",
+  "checked": "2026-12-12",
+  "source": "web search"
+ },
  "AARTIPHARM": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -53,6 +67,13 @@
   "verdict": "Good",
   "text": "Rev ₹886 Cr +19%, PAT ₹164 Cr +82% YoY (incl. ₹50 Cr one-off gain)",
   "checked": "2026-11-27",
+  "source": "web search"
+ },
+ "ACI": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹297 Cr +28%, PAT ₹31 Cr +8% YoY",
+  "checked": "2026-12-12",
   "source": "web search"
  },
  "ACMESOLAR": {
@@ -370,6 +391,13 @@
   "checked": "2026-12-03",
   "source": "web search"
  },
+ "BLISSGVS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹313 Cr +28%, PAT ₹53 Cr +87% YoY",
+  "checked": "2026-12-12",
+  "source": "web search"
+ },
  "BLS": {
   "quarter": "Q2 FY27",
   "verdict": "In-line",
@@ -410,6 +438,13 @@
   "verdict": "Good",
   "text": "Rev +34%, PAT ₹808 Cr +45% YoY",
   "checked": "2026-11-30",
+  "source": "web search"
+ },
+ "CARRARO": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹697 Cr +19%, PAT ₹35 Cr +11% YoY",
+  "checked": "2026-12-12",
   "source": "web search"
  },
  "CCL": {
@@ -459,6 +494,13 @@
   "verdict": "Bad",
   "text": "Rev ₹7,404 Cr -2%, PAT ₹852 Cr -37% YoY",
   "checked": "2026-11-27",
+  "source": "web search"
+ },
+ "CMLL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹519 Cr +127%, net loss ₹7.5 Cr vs loss ₹14.2 Cr YoY",
+  "checked": "2026-12-12",
   "source": "web search"
  },
  "CMPDI": {
@@ -559,6 +601,13 @@
   "checked": "2026-12-05",
   "source": "web search"
  },
+ "DCW": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹663 Cr +23%, PAT ₹10.4 Cr -25% YoY (standalone)",
+  "checked": "2026-12-12",
+  "source": "web search"
+ },
  "DEEPAKFERT": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -578,6 +627,20 @@
   "verdict": "Good",
   "text": "Rev ₹3,066 Cr +20%, PAT ₹41 Cr vs ₹50 Cr loss YoY",
   "checked": "2026-12-03",
+  "source": "web search"
+ },
+ "DHOOTTRANS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹1,827 Cr +61%, PAT ₹118 Cr -0.3% YoY",
+  "checked": "2026-12-12",
+  "source": "web search"
+ },
+ "DIACABS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,032 Cr +135%, PAT ₹108 Cr +289% YoY",
+  "checked": "2026-12-12",
   "source": "web search"
  },
  "DIVISLAB": {
@@ -706,6 +769,20 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "FAZE3Q": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹265 Cr +28%, PAT ₹15.5 Cr vs loss ₹5.2 Cr YoY",
+  "checked": "2026-12-12",
+  "source": "web search"
+ },
+ "FILATEX": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹1,304 Cr +21%, PAT ₹52 Cr +10% YoY",
+  "checked": "2026-12-12",
+  "source": "web search"
+ },
  "FINEORG": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -718,6 +795,13 @@
   "verdict": "Good",
   "text": "Rev +45%, PAT ₹240 Cr +34% YoY",
   "checked": "2026-12-04",
+  "source": "web search"
+ },
+ "FORCEMOT": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹2,925 Cr +41%, PAT ₹294 Cr -16% YoY (base had one-off tax gain)",
+  "checked": "2026-12-12",
   "source": "web search"
  },
  "FORTIS": {

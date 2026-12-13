@@ -300,11 +300,32 @@
   "checked": "2026-12-09",
   "source": "web search"
  },
+ "BAJAJ-AUTO": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹25,126 Cr +60%, PAT ₹3,436 Cr +62% YoY",
+  "checked": "2026-12-14",
+  "source": "web search"
+ },
+ "BAJAJFINSV": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Total income ₹43,416 Cr +17%, PAT ₹5,952 Cr +25% (to owners ₹2,758 Cr +23%) YoY",
+  "checked": "2026-12-14",
+  "source": "web search"
+ },
  "BAJAJHLDNG": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
   "text": "Consol PAT ₹1,993 Cr +28% (standalone PAT ₹1,404 Cr) YoY",
   "checked": "2026-11-27",
+  "source": "web search"
+ },
+ "BAJFINANCE": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "NII ₹13,335 Cr +24%, PAT ₹6,367 Cr +29% YoY",
+  "checked": "2026-12-14",
   "source": "web search"
  },
  "BALRAMCHIN": {
@@ -417,6 +438,13 @@
   "verdict": "Good",
   "text": "Rev ₹7,655 Cr +28.2%, PAT +19% YoY",
   "checked": "2026-11-30",
+  "source": "web search"
+ },
+ "BPCL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹1,57,818 Cr +30%, PAT ₹4,863 Cr -21% YoY",
+  "checked": "2026-12-14",
   "source": "web search"
  },
  "BPLPHARMA": {
@@ -944,6 +972,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "HEROMOTOCO": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹14,971 Cr +23%, PAT ₹1,861 Cr +41% (incl. ₹397 Cr one-off gain) YoY",
+  "checked": "2026-12-14",
+  "source": "web search"
+ },
  "HEXT": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1215,6 +1250,13 @@
   "verdict": "Bad",
   "text": "Rev +14%, PAT ₹1,155 Cr −22% YoY",
   "checked": "2026-12-02",
+  "source": "web search"
+ },
+ "M&M": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹57,553 Cr +25%, PAT ₹4,588 Cr +25% YoY",
+  "checked": "2026-12-14",
   "source": "web search"
  },
  "MAHABANK": {
@@ -1581,6 +1623,13 @@
   "checked": "2026-12-02",
   "source": "web search"
  },
+ "SBIN": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "NII ₹49,143 Cr +15% (standalone), PAT ₹25,361 Cr +20% (incl. SBI MF stake-sale gain) YoY",
+  "checked": "2026-12-14",
+  "source": "web search"
+ },
  "SCHAEFFLER": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1651,6 +1700,13 @@
   "checked": "2026-12-04",
   "source": "web search"
  },
+ "SUNPHARMA": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹16,199 Cr +12%, PAT ₹1,989 Cr -36% (₹1,269 Cr one-off loss) YoY",
+  "checked": "2026-12-14",
+  "source": "web search"
+ },
  "SWANCORP": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1684,6 +1740,13 @@
   "verdict": "Bad",
   "text": "Rev ₹4,177 Cr +8%, net loss ₹50 Cr vs ₹219 Cr profit YoY",
   "checked": "2026-12-04",
+  "source": "web search"
+ },
+ "TATACONSUM": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹5,661 Cr +14%, PAT ₹470 Cr +16% YoY",
+  "checked": "2026-12-14",
   "source": "web search"
  },
  "TATAELXSI": {

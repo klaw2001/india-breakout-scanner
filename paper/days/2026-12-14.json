@@ -1,0 +1,1220 @@
+{
+ "date": "2026-12-14",
+ "watchlist_session": "2026-12-11",
+ "capital": 500000,
+ "rules": {
+  "risk_per_trade": 2500,
+  "max_open": 5,
+  "leverage": 5.0
+ },
+ "status": "closed",
+ "processed_until": "15:15",
+ "watchlist": [
+  {
+   "symbol": "360ONE",
+   "name": "360 ONE WAM",
+   "ticker": "360ONE.NS",
+   "group": "above",
+   "trigger": 1273.0,
+   "stop": 1256.01,
+   "target": 1306.97,
+   "atr": 33.97,
+   "v15_avg": 29338,
+   "v15_trigger": 44007,
+   "prev_close": 1260.0
+  },
+  {
+   "symbol": "ACUTAAS",
+   "name": "Acutaas Chemicals",
+   "ticker": "ACUTAAS.NS",
+   "group": "above",
+   "trigger": 4299.0,
+   "stop": 4234.53,
+   "target": 4427.95,
+   "atr": 128.95,
+   "v15_avg": 15300,
+   "v15_trigger": 22949,
+   "prev_close": 4250.0
+  },
+  {
+   "symbol": "ANANDRATHI",
+   "name": "Anand Rathi Wealth",
+   "ticker": "ANANDRATHI.NS",
+   "group": "near2",
+   "trigger": 2478.4,
+   "stop": 2462.3,
+   "target": 2510.59,
+   "atr": 32.19,
+   "v15_avg": 7969,
+   "v15_trigger": 11954,
+   "prev_close": 2440.0
+  },
+  {
+   "symbol": "APOLLOHOSP",
+   "name": "Apollo Hospitals Enterprise",
+   "ticker": "APOLLOHOSP.NS",
+   "group": "near1",
+   "trigger": 9410.0,
+   "stop": 9327.66,
+   "target": 9574.68,
+   "atr": 164.68,
+   "v15_avg": 13066,
+   "v15_trigger": 19599,
+   "prev_close": 9360.0
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "name": "Asian Paints",
+   "ticker": "ASIANPAINT.NS",
+   "group": "near1",
+   "trigger": 2633.5,
+   "stop": 2604.68,
+   "target": 2691.14,
+   "atr": 57.64,
+   "v15_avg": 36422,
+   "v15_trigger": 54633,
+   "prev_close": 2616.6
+  },
+  {
+   "symbol": "ATHERENERG",
+   "name": "Ather Energy",
+   "ticker": "ATHERENERG.NS",
+   "group": "on",
+   "trigger": 2021.5,
+   "stop": 1989.42,
+   "target": 2085.65,
+   "atr": 64.15,
+   "v15_avg": 53473,
+   "v15_trigger": 80209,
+   "prev_close": 2022.0
+  },
+  {
+   "symbol": "AXISBANK",
+   "name": "Axis Bank",
+   "ticker": "AXISBANK.NS",
+   "group": "above",
+   "trigger": 1470.0,
+   "stop": 1451.27,
+   "target": 1507.45,
+   "atr": 37.45,
+   "v15_avg": 264321,
+   "v15_trigger": 396481,
+   "prev_close": 1467.5
+  },
+  {
+   "symbol": "BAJAJ-AUTO",
+   "name": "Bajaj Auto",
+   "ticker": "BAJAJ-AUTO.NS",
+   "group": "above",
+   "trigger": 10491.0,
+   "stop": 10353.61,
+   "target": 10765.79,
+   "atr": 274.79,
+   "v15_avg": 17420,
+   "v15_trigger": 26129,
+   "prev_close": 10450.0
+  },
+  {
+   "symbol": "BAJFINANCE",
+   "name": "Bajaj Finance",
+   "ticker": "BAJFINANCE.NS",
+   "group": "near2",
+   "trigger": 1112.9,
+   "stop": 1097.89,
+   "target": 1142.93,
+   "atr": 30.02,
+   "v15_avg": 279904,
+   "v15_trigger": 419857,
+   "prev_close": 1096.0
+  },
+  {
+   "symbol": "BAJAJFINSV",
+   "name": "Bajaj Finserv",
+   "ticker": "BAJAJFINSV.NS",
+   "group": "above",
+   "trigger": 1881.0,
+   "stop": 1854.45,
+   "target": 1934.1,
+   "atr": 53.1,
+   "v15_avg": 48700,
+   "v15_trigger": 73049,
+   "prev_close": 1865.0
+  },
+  {
+   "symbol": "BDL",
+   "name": "Bharat Dynamics",
+   "ticker": "BDL.NS",
+   "group": "on",
+   "trigger": 1141.8,
+   "stop": 1125.25,
+   "target": 1174.9,
+   "atr": 33.1,
+   "v15_avg": 62566,
+   "v15_trigger": 93850,
+   "prev_close": 1142.8
+  },
+  {
+   "symbol": "BEL",
+   "name": "Bharat Electronics",
+   "ticker": "BEL.NS",
+   "group": "near2",
+   "trigger": 428.8,
+   "stop": 423.89,
+   "target": 438.61,
+   "atr": 9.81,
+   "v15_avg": 545001,
+   "v15_trigger": 817501,
+   "prev_close": 421.0
+  },
+  {
+   "symbol": "BPCL",
+   "name": "Bharat Petroleum Corporation",
+   "ticker": "BPCL.NS",
+   "group": "above",
+   "trigger": 306.75,
+   "stop": 303.21,
+   "target": 313.84,
+   "atr": 7.09,
+   "v15_avg": 199562,
+   "v15_trigger": 299344,
+   "prev_close": 305.0
+  },
+  {
+   "symbol": "BIOCON",
+   "name": "Biocon",
+   "ticker": "BIOCON.NS",
+   "group": "above",
+   "trigger": 409.5,
+   "stop": 404.24,
+   "target": 420.02,
+   "atr": 10.52,
+   "v15_avg": 167148,
+   "v15_trigger": 250722,
+   "prev_close": 406.8
+  },
+  {
+   "symbol": "BRITANNIA",
+   "name": "Britannia Industries",
+   "ticker": "BRITANNIA.NS",
+   "group": "near2",
+   "trigger": 5019.5,
+   "stop": 4953.93,
+   "target": 5150.64,
+   "atr": 131.14,
+   "v15_avg": 16588,
+   "v15_trigger": 24882,
+   "prev_close": 4959.0
+  },
+  {
+   "symbol": "BSE",
+   "name": "BSE",
+   "ticker": "BSE.NS",
+   "group": "near2",
+   "trigger": 4164.8,
+   "stop": 4103.15,
+   "target": 4288.09,
+   "atr": 123.29,
+   "v15_avg": 112568,
+   "v15_trigger": 168852,
+   "prev_close": 4085.0
+  },
+  {
+   "symbol": "CIPLA",
+   "name": "Cipla",
+   "ticker": "CIPLA.NS",
+   "group": "near2",
+   "trigger": 1518.5,
+   "stop": 1502.71,
+   "target": 1550.08,
+   "atr": 31.58,
+   "v15_avg": 88107,
+   "v15_trigger": 132161,
+   "prev_close": 1496.0
+  },
+  {
+   "symbol": "COALINDIA",
+   "name": "Coal India",
+   "ticker": "COALINDIA.NS",
+   "group": "near2",
+   "trigger": 397.3,
+   "stop": 394.2,
+   "target": 403.5,
+   "atr": 6.2,
+   "v15_avg": 352399,
+   "v15_trigger": 528598,
+   "prev_close": 389.55
+  },
+  {
+   "symbol": "DELHIVERY",
+   "name": "Delhivery",
+   "ticker": "DELHIVERY.NS",
+   "group": "near1",
+   "trigger": 470.8,
+   "stop": 465.13,
+   "target": 482.14,
+   "atr": 11.34,
+   "v15_avg": 66232,
+   "v15_trigger": 99348,
+   "prev_close": 467.0
+  },
+  {
+   "symbol": "DLF",
+   "name": "DLF",
+   "ticker": "DLF.NS",
+   "group": "near2",
+   "trigger": 809.3,
+   "stop": 800.14,
+   "target": 827.62,
+   "atr": 18.32,
+   "v15_avg": 88953,
+   "v15_trigger": 133429,
+   "prev_close": 798.8
+  },
+  {
+   "symbol": "EICHERMOT",
+   "name": "Eicher Motors",
+   "ticker": "EICHERMOT.NS",
+   "group": "above",
+   "trigger": 8400.0,
+   "stop": 8314.77,
+   "target": 8570.46,
+   "atr": 170.46,
+   "v15_avg": 21109,
+   "v15_trigger": 31664,
+   "prev_close": 8301.0
+  },
+  {
+   "symbol": "FORCEMOT",
+   "name": "FORCE MOTORS",
+   "ticker": "FORCEMOT.NS",
+   "group": "near1",
+   "trigger": 24675.0,
+   "stop": 24207.0,
+   "target": 25611.0,
+   "atr": 936.0,
+   "v15_avg": 6175,
+   "v15_trigger": 9263,
+   "prev_close": 24620.0
+  },
+  {
+   "symbol": "NYKAA",
+   "name": "FSN E-Commerce Ventures",
+   "ticker": "NYKAA.NS",
+   "group": "above",
+   "trigger": 376.5,
+   "stop": 371.46,
+   "target": 386.59,
+   "atr": 10.09,
+   "v15_avg": 235282,
+   "v15_trigger": 352924,
+   "prev_close": 376.5
+  },
+  {
+   "symbol": "HDFCBANK",
+   "name": "HDFC Bank",
+   "ticker": "HDFCBANK.NS",
+   "group": "near1",
+   "trigger": 875.0,
+   "stop": 864.88,
+   "target": 895.24,
+   "atr": 20.24,
+   "v15_avg": 1019085,
+   "v15_trigger": 1528627,
+   "prev_close": 867.65
+  },
+  {
+   "symbol": "HEROMOTOCO",
+   "name": "Hero MotoCorp",
+   "ticker": "HEROMOTOCO.NS",
+   "group": "near2",
+   "trigger": 5599.0,
+   "stop": 5516.82,
+   "target": 5763.36,
+   "atr": 164.36,
+   "v15_avg": 33137,
+   "v15_trigger": 49705,
+   "prev_close": 5502.5
+  },
+  {
+   "symbol": "HINDPETRO",
+   "name": "Hindustan Petroleum Corporation",
+   "ticker": "HINDPETRO.NS",
+   "group": "near2",
+   "trigger": 400.0,
+   "stop": 395.78,
+   "target": 408.44,
+   "atr": 8.44,
+   "v15_avg": 136832,
+   "v15_trigger": 205248,
+   "prev_close": 393.5
+  },
+  {
+   "symbol": "ICICIBANK",
+   "name": "ICICI Bank",
+   "ticker": "ICICIBANK.NS",
+   "group": "near1",
+   "trigger": 1681.6,
+   "stop": 1661.56,
+   "target": 1721.68,
+   "atr": 40.08,
+   "v15_avg": 501544,
+   "v15_trigger": 752316,
+   "prev_close": 1674.0
+  },
+  {
+   "symbol": "INDIGO",
+   "name": "InterGlobe Aviation",
+   "ticker": "INDIGO.NS",
+   "group": "above",
+   "trigger": 5820.0,
+   "stop": 5755.51,
+   "target": 5948.97,
+   "atr": 128.97,
+   "v15_avg": 26077,
+   "v15_trigger": 39116,
+   "prev_close": 5820.0
+  },
+  {
+   "symbol": "ITC",
+   "name": "ITC",
+   "ticker": "ITC.NS",
+   "group": "near1",
+   "trigger": 306.65,
+   "stop": 303.77,
+   "target": 312.41,
+   "atr": 5.76,
+   "v15_avg": 510981,
+   "v15_trigger": 766472,
+   "prev_close": 305.5
+  },
+  {
+   "symbol": "LT",
+   "name": "Larsen & Toubro",
+   "ticker": "LT.NS",
+   "group": "near1",
+   "trigger": 4200.0,
+   "stop": 4165.91,
+   "target": 4268.17,
+   "atr": 68.17,
+   "v15_avg": 65261,
+   "v15_trigger": 97891,
+   "prev_close": 4163.5
+  },
+  {
+   "symbol": "LAURUSLABS",
+   "name": "Laurus Labs",
+   "ticker": "LAURUSLABS.NS",
+   "group": "near2",
+   "trigger": 2776.6,
+   "stop": 2735.95,
+   "target": 2857.89,
+   "atr": 81.29,
+   "v15_avg": 78243,
+   "v15_trigger": 117364,
+   "prev_close": 2724.0
+  },
+  {
+   "symbol": "M&M",
+   "name": "Mahindra & Mahindra",
+   "ticker": "M&M.NS",
+   "group": "near2",
+   "trigger": 3516.6,
+   "stop": 3474.35,
+   "target": 3601.11,
+   "atr": 84.51,
+   "v15_avg": 71946,
+   "v15_trigger": 107919,
+   "prev_close": 3480.0
+  },
+  {
+   "symbol": "MANKIND",
+   "name": "Mankind Pharma",
+   "ticker": "MANKIND.NS",
+   "group": "near2",
+   "trigger": 2789.7,
+   "stop": 2764.14,
+   "target": 2840.83,
+   "atr": 51.13,
+   "v15_avg": 17748,
+   "v15_trigger": 26622,
+   "prev_close": 2744.4
+  },
+  {
+   "symbol": "MARICO",
+   "name": "Marico",
+   "ticker": "MARICO.NS",
+   "group": "above",
+   "trigger": 952.8,
+   "stop": 943.8,
+   "target": 970.81,
+   "atr": 18.01,
+   "v15_avg": 87263,
+   "v15_trigger": 130895,
+   "prev_close": 952.8
+  },
+  {
+   "symbol": "MARUTI",
+   "name": "Maruti Suzuki India",
+   "ticker": "MARUTI.NS",
+   "group": "near1",
+   "trigger": 13847.0,
+   "stop": 13702.61,
+   "target": 14135.79,
+   "atr": 288.79,
+   "v15_avg": 14903,
+   "v15_trigger": 22355,
+   "prev_close": 13750.0
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "name": "Motilal Oswal Financial Services",
+   "ticker": "MOTILALOFS.NS",
+   "group": "above",
+   "trigger": 1301.0,
+   "stop": 1280.68,
+   "target": 1341.63,
+   "atr": 40.63,
+   "v15_avg": 48814,
+   "v15_trigger": 73222,
+   "prev_close": 1295.4
+  },
+  {
+   "symbol": "MCX",
+   "name": "Multi Commodity Exchange of India",
+   "ticker": "MCX.NS",
+   "group": "above",
+   "trigger": 4109.9,
+   "stop": 4038.3,
+   "target": 4253.11,
+   "atr": 143.21,
+   "v15_avg": 72820,
+   "v15_trigger": 109230,
+   "prev_close": 4106.5
+  },
+  {
+   "symbol": "PAGEIND",
+   "name": "Page Industries",
+   "ticker": "PAGEIND.NS",
+   "group": "near2",
+   "trigger": 31970.0,
+   "stop": 31631.61,
+   "target": 32646.79,
+   "atr": 676.79,
+   "v15_avg": 1034,
+   "v15_trigger": 1551,
+   "prev_close": 31475.0
+  },
+  {
+   "symbol": "PERSISTENT",
+   "name": "Persistent Systems",
+   "ticker": "PERSISTENT.NS",
+   "group": "near2",
+   "trigger": 6441.5,
+   "stop": 6345.41,
+   "target": 6633.68,
+   "atr": 192.18,
+   "v15_avg": 16009,
+   "v15_trigger": 24014,
+   "prev_close": 6361.0
+  },
+  {
+   "symbol": "PETRONET",
+   "name": "Petronet LNG",
+   "ticker": "PETRONET.NS",
+   "group": "on",
+   "trigger": 345.0,
+   "stop": 341.16,
+   "target": 352.67,
+   "atr": 7.67,
+   "v15_avg": 131840,
+   "v15_trigger": 197759,
+   "prev_close": 345.0
+  },
+  {
+   "symbol": "PIDILITIND",
+   "name": "Pidilite Industries",
+   "ticker": "PIDILITIND.NS",
+   "group": "above",
+   "trigger": 1641.5,
+   "stop": 1622.28,
+   "target": 1679.94,
+   "atr": 38.44,
+   "v15_avg": 40819,
+   "v15_trigger": 61229,
+   "prev_close": 1638.0
+  },
+  {
+   "symbol": "RBLBANK",
+   "name": "RBL Bank",
+   "ticker": "RBLBANK.NS",
+   "group": "near1",
+   "trigger": 419.9,
+   "stop": 413.77,
+   "target": 432.16,
+   "atr": 12.26,
+   "v15_avg": 206703,
+   "v15_trigger": 310055,
+   "prev_close": 416.0
+  },
+  {
+   "symbol": "SONACOMS",
+   "name": "Sona BLW Precision Forgings",
+   "ticker": "SONACOMS.NS",
+   "group": "near2",
+   "trigger": 994.0,
+   "stop": 980.99,
+   "target": 1020.03,
+   "atr": 26.03,
+   "v15_avg": 71263,
+   "v15_trigger": 106895,
+   "prev_close": 982.6
+  },
+  {
+   "symbol": "SBIN",
+   "name": "State Bank of India",
+   "ticker": "SBIN.NS",
+   "group": "near1",
+   "trigger": 1144.6,
+   "stop": 1132.29,
+   "target": 1169.21,
+   "atr": 24.61,
+   "v15_avg": 382997,
+   "v15_trigger": 574496,
+   "prev_close": 1141.0
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "name": "Sun Pharmaceutical Industries",
+   "ticker": "SUNPHARMA.NS",
+   "group": "near2",
+   "trigger": 1947.8,
+   "stop": 1926.81,
+   "target": 1989.79,
+   "atr": 41.99,
+   "v15_avg": 80751,
+   "v15_trigger": 121126,
+   "prev_close": 1927.0
+  },
+  {
+   "symbol": "TCS",
+   "name": "Tata Consultancy Services",
+   "ticker": "TCS.NS",
+   "group": "above",
+   "trigger": 2692.9,
+   "stop": 2649.35,
+   "target": 2779.99,
+   "atr": 87.09,
+   "v15_avg": 140267,
+   "v15_trigger": 210400,
+   "prev_close": 2646.6
+  },
+  {
+   "symbol": "TATACONSUM",
+   "name": "TATA CONSUMER PRODUCTS",
+   "ticker": "TATACONSUM.NS",
+   "group": "near2",
+   "trigger": 1165.3,
+   "stop": 1150.79,
+   "target": 1194.33,
+   "atr": 29.03,
+   "v15_avg": 55565,
+   "v15_trigger": 83348,
+   "prev_close": 1146.1
+  },
+  {
+   "symbol": "TATAELXSI",
+   "name": "Tata Elxsi",
+   "ticker": "TATAELXSI.NS",
+   "group": "near2",
+   "trigger": 3967.9,
+   "stop": 3890.06,
+   "target": 4123.57,
+   "atr": 155.67,
+   "v15_avg": 34929,
+   "v15_trigger": 52393,
+   "prev_close": 3915.0
+  },
+  {
+   "symbol": "TATAPOWER",
+   "name": "Tata Power Company",
+   "ticker": "TATAPOWER.NS",
+   "group": "near2",
+   "trigger": 332.8,
+   "stop": 329.34,
+   "target": 339.72,
+   "atr": 6.93,
+   "v15_avg": 200426,
+   "v15_trigger": 300638,
+   "prev_close": 328.3
+  },
+  {
+   "symbol": "TECHM",
+   "name": "Tech Mahindra",
+   "ticker": "TECHM.NS",
+   "group": "above",
+   "trigger": 957.5,
+   "stop": 941.86,
+   "target": 988.79,
+   "atr": 31.29,
+   "v15_avg": 227485,
+   "v15_trigger": 341228,
+   "prev_close": 955.5
+  },
+  {
+   "symbol": "INDHOTEL",
+   "name": "The Indian Hotels Company",
+   "ticker": "INDHOTEL.NS",
+   "group": "on",
+   "trigger": 921.0,
+   "stop": 910.37,
+   "target": 942.27,
+   "atr": 21.27,
+   "v15_avg": 122403,
+   "v15_trigger": 183604,
+   "prev_close": 920.25
+  },
+  {
+   "symbol": "UNOMINDA",
+   "name": "UNO Minda",
+   "ticker": "UNOMINDA.NS",
+   "group": "near1",
+   "trigger": 1446.3,
+   "stop": 1426.77,
+   "target": 1485.36,
+   "atr": 39.06,
+   "v15_avg": 34028,
+   "v15_trigger": 51042,
+   "prev_close": 1436.0
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "name": "Zydus Lifesciences",
+   "ticker": "ZYDUSLIFE.NS",
+   "group": "above",
+   "trigger": 1263.5,
+   "stop": 1247.59,
+   "target": 1295.33,
+   "atr": 31.83,
+   "v15_avg": 49050,
+   "v15_trigger": 73575,
+   "prev_close": 1254.9
+  }
+ ],
+ "open": {},
+ "closed": [
+  {
+   "symbol": "UNOMINDA",
+   "name": "UNO Minda",
+   "ticker": "UNOMINDA.NS",
+   "entry_time": "09:30",
+   "entry": 1448.92,
+   "qty": 112,
+   "stop": 1426.77,
+   "target": 1485.36,
+   "trigger": 1446.3,
+   "risk_ps": 22.15,
+   "exit_time": "13:30",
+   "exit": 1426.06,
+   "reason": "stop",
+   "gross": -2560.32,
+   "charges": 103.66,
+   "net": -2663.98,
+   "r": -1.03
+  },
+  {
+   "symbol": "APOLLOHOSP",
+   "name": "Apollo Hospitals Enterprise",
+   "ticker": "APOLLOHOSP.NS",
+   "entry_time": "09:30",
+   "entry": 9442.72,
+   "qty": 21,
+   "stop": 9327.66,
+   "target": 9574.68,
+   "trigger": 9410.0,
+   "risk_ps": 115.06,
+   "exit_time": "15:15",
+   "exit": 9380.31,
+   "reason": "square-off",
+   "gross": -1310.61,
+   "charges": 116.72,
+   "net": -1427.33,
+   "r": -0.54
+  },
+  {
+   "symbol": "DELHIVERY",
+   "name": "Delhivery",
+   "ticker": "DELHIVERY.NS",
+   "entry_time": "10:00",
+   "entry": 472.89,
+   "qty": 322,
+   "stop": 465.13,
+   "target": 482.14,
+   "trigger": 470.8,
+   "risk_ps": 7.76,
+   "exit_time": "15:15",
+   "exit": 468.07,
+   "reason": "square-off",
+   "gross": -1552.04,
+   "charges": 100.42,
+   "net": -1652.46,
+   "r": -0.62
+  },
+  {
+   "symbol": "PIDILITIND",
+   "name": "Pidilite Industries",
+   "ticker": "PIDILITIND.NS",
+   "entry_time": "10:00",
+   "entry": 1645.82,
+   "qty": 106,
+   "stop": 1622.28,
+   "target": 1679.94,
+   "trigger": 1641.5,
+   "risk_ps": 23.54,
+   "exit_time": "15:15",
+   "exit": 1643.98,
+   "reason": "square-off",
+   "gross": -195.04,
+   "charges": 108.63,
+   "net": -303.67,
+   "r": -0.08
+  },
+  {
+   "symbol": "BAJAJ-AUTO",
+   "name": "Bajaj Auto",
+   "ticker": "BAJAJ-AUTO.NS",
+   "entry_time": "10:30",
+   "entry": 10532.26,
+   "qty": 13,
+   "stop": 10353.61,
+   "target": 10765.79,
+   "trigger": 10491.0,
+   "risk_ps": 178.65,
+   "exit_time": "15:15",
+   "exit": 10596.7,
+   "reason": "square-off",
+   "gross": 837.72,
+   "charges": 95.7,
+   "net": 742.02,
+   "r": 0.36
+  },
+  {
+   "symbol": "BIOCON",
+   "name": "Biocon",
+   "ticker": "BIOCON.NS",
+   "entry_time": "13:45",
+   "entry": 411.51,
+   "qty": 344,
+   "stop": 404.24,
+   "target": 420.02,
+   "trigger": 409.5,
+   "risk_ps": 7.27,
+   "exit_time": "15:15",
+   "exit": 409.75,
+   "reason": "square-off",
+   "gross": -605.44,
+   "charges": 96.92,
+   "net": -702.36,
+   "r": -0.24
+  }
+ ],
+ "skipped": [
+  {
+   "symbol": "ASIANPAINT",
+   "time": "09:30",
+   "reason": "volume: 74,071 < 109,266 needed"
+  },
+  {
+   "symbol": "FORCEMOT",
+   "time": "09:30",
+   "reason": "chase: closed 535.00 above trigger (> 0.5 ATR)"
+  },
+  {
+   "symbol": "SONACOMS",
+   "time": "09:30",
+   "reason": "reward: target less than 1R away"
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "time": "09:30",
+   "reason": "chase: closed 38.20 above trigger (> 0.5 ATR)"
+  },
+  {
+   "symbol": "360ONE",
+   "time": "09:45",
+   "reason": "volume: 38,022 < 44,007 needed"
+  },
+  {
+   "symbol": "ATHERENERG",
+   "time": "09:45",
+   "reason": "reward: target less than 1R away"
+  },
+  {
+   "symbol": "BAJAJFINSV",
+   "time": "09:45",
+   "reason": "volume: 49,635 < 73,049 needed"
+  },
+  {
+   "symbol": "PAGEIND",
+   "time": "09:45",
+   "reason": "reward: target less than 1R away"
+  },
+  {
+   "symbol": "PIDILITIND",
+   "time": "09:45",
+   "reason": "volume: 54,234 < 61,229 needed"
+  },
+  {
+   "symbol": "SONACOMS",
+   "time": "09:45",
+   "reason": "chase: closed 13.10 above trigger (> 0.5 ATR)"
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "time": "09:45",
+   "reason": "reward: target less than 1R away"
+  },
+  {
+   "symbol": "TECHM",
+   "time": "09:45",
+   "reason": "volume: 113,768 < 341,228 needed"
+  },
+  {
+   "symbol": "360ONE",
+   "time": "10:00",
+   "reason": "reward: target less than 1R away"
+  },
+  {
+   "symbol": "BIOCON",
+   "time": "10:00",
+   "reason": "volume: 185,362 < 250,722 needed"
+  },
+  {
+   "symbol": "NYKAA",
+   "time": "10:00",
+   "reason": "volume: 143,698 < 352,924 needed"
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "time": "10:00",
+   "reason": "reward: target less than 1R away"
+  },
+  {
+   "symbol": "ATHERENERG",
+   "time": "10:15",
+   "reason": "volume: 49,639 < 80,209 needed"
+  },
+  {
+   "symbol": "AXISBANK",
+   "time": "10:15",
+   "reason": "volume: 131,037 < 396,481 needed"
+  },
+  {
+   "symbol": "PAGEIND",
+   "time": "10:15",
+   "reason": "volume: 1,130 < 1,551 needed"
+  },
+  {
+   "symbol": "SONACOMS",
+   "time": "10:15",
+   "reason": "volume: 90,382 < 106,895 needed"
+  },
+  {
+   "symbol": "BAJAJFINSV",
+   "time": "10:30",
+   "reason": "reward: target less than 1R away"
+  },
+  {
+   "symbol": "SONACOMS",
+   "time": "10:30",
+   "reason": "slots: max open positions / trades reached"
+  },
+  {
+   "symbol": "FORCEMOT",
+   "time": "10:45",
+   "reason": "volume: 3,534 < 9,263 needed"
+  },
+  {
+   "symbol": "RBLBANK",
+   "time": "11:00",
+   "reason": "volume: 237,633 < 310,055 needed"
+  },
+  {
+   "symbol": "BIOCON",
+   "time": "11:15",
+   "reason": "reward: target less than 1R away"
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "time": "11:15",
+   "reason": "slots: max open positions / trades reached"
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "time": "11:30",
+   "reason": "volume: 61,816 < 121,126 needed"
+  },
+  {
+   "symbol": "MANKIND",
+   "time": "12:00",
+   "reason": "reward: target less than 1R away"
+  },
+  {
+   "symbol": "MANKIND",
+   "time": "12:15",
+   "reason": "volume: 26,132 < 26,622 needed"
+  },
+  {
+   "symbol": "M&M",
+   "time": "12:30",
+   "reason": "volume: 87,324 < 107,919 needed"
+  },
+  {
+   "symbol": "MANKIND",
+   "time": "12:45",
+   "reason": "chase: closed 28.30 above trigger (> 0.5 ATR)"
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "time": "12:45",
+   "reason": "volume: 47,422 < 73,222 needed"
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "time": "12:45",
+   "reason": "volume: 12,891 < 73,575 needed"
+  },
+  {
+   "symbol": "MCX",
+   "time": "13:00",
+   "reason": "volume: 60,124 < 109,230 needed"
+  },
+  {
+   "symbol": "MCX",
+   "time": "13:15",
+   "reason": "slots: max open positions / trades reached"
+  }
+ ],
+ "events": [
+  {
+   "time": "09:30",
+   "text": "\ud83d\udfe2 BUY APOLLOHOSP 21 @ \u20b99,442.72 (09:30 candle close) | stop \u20b99,327.66 \u00b7 target \u20b99,574.68 \u00b7 risk \u20b92,416.24"
+  },
+  {
+   "time": "09:30",
+   "text": "\ud83d\udfe2 BUY UNOMINDA 112 @ \u20b91,448.92 (09:30 candle close) | stop \u20b91,426.77 \u00b7 target \u20b91,485.36 \u00b7 risk \u20b92,481.25"
+  },
+  {
+   "time": "10:00",
+   "text": "\ud83d\udfe2 BUY DELHIVERY 322 @ \u20b9472.89 (10:00 candle close) | stop \u20b9465.13 \u00b7 target \u20b9482.14 \u00b7 risk \u20b92,497.53"
+  },
+  {
+   "time": "10:00",
+   "text": "\ud83d\udfe2 BUY PIDILITIND 106 @ \u20b91,645.82 (10:00 candle close) | stop \u20b91,622.28 \u00b7 target \u20b91,679.94 \u00b7 risk \u20b92,495.51"
+  },
+  {
+   "time": "10:30",
+   "text": "\ud83d\udfe2 BUY BAJAJ-AUTO 13 @ \u20b910,532.26 (10:30 candle close) | stop \u20b910,353.61 \u00b7 target \u20b910,765.79 \u00b7 risk \u20b92,322.50"
+  },
+  {
+   "time": "13:30",
+   "text": "\ud83d\udd34 EXIT UNOMINDA @ \u20b91,426.06 (stop, 13:30) | net \u20b9-2,663.98 \u00b7 -1.03R"
+  },
+  {
+   "time": "13:45",
+   "text": "\ud83d\udfe2 BUY BIOCON 344 @ \u20b9411.51 (13:45 candle close) | stop \u20b9404.24 \u00b7 target \u20b9420.02 \u00b7 risk \u20b92,499.38"
+  },
+  {
+   "time": "15:15",
+   "text": "\u23f9 EXIT APOLLOHOSP @ \u20b99,380.31 (square-off, 15:15) | net \u20b9-1,427.33 \u00b7 -0.54R"
+  },
+  {
+   "time": "15:15",
+   "text": "\u23f9 EXIT DELHIVERY @ \u20b9468.07 (square-off, 15:15) | net \u20b9-1,652.46 \u00b7 -0.62R"
+  },
+  {
+   "time": "15:15",
+   "text": "\u23f9 EXIT PIDILITIND @ \u20b91,643.98 (square-off, 15:15) | net \u20b9-303.67 \u00b7 -0.08R"
+  },
+  {
+   "time": "15:15",
+   "text": "\u23f9 EXIT BAJAJ-AUTO @ \u20b910,596.70 (square-off, 15:15) | net \u20b9742.02 \u00b7 0.36R"
+  },
+  {
+   "time": "15:15",
+   "text": "\u23f9 EXIT BIOCON @ \u20b9409.75 (square-off, 15:15) | net \u20b9-702.36 \u00b7 -0.24R"
+  }
+ ],
+ "whatif": [
+  {
+   "symbol": "ASIANPAINT",
+   "filter": "volume",
+   "signal_time": "09:30",
+   "entry": 2634.92,
+   "exit_time": "15:15",
+   "exit": 2610.89,
+   "exit_reason": "square-off",
+   "r": -0.79
+  },
+  {
+   "symbol": "FORCEMOT",
+   "filter": "chase",
+   "signal_time": "09:30",
+   "entry": 25222.6,
+   "exit_time": "09:45",
+   "exit": 25598.19,
+   "exit_reason": "target",
+   "r": 0.37
+  },
+  {
+   "symbol": "SONACOMS",
+   "filter": "reward",
+   "signal_time": "09:30",
+   "entry": 1006.35,
+   "exit_time": "12:45",
+   "exit": 980.5,
+   "exit_reason": "stop",
+   "r": -1.02
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "filter": "chase",
+   "signal_time": "09:30",
+   "entry": 1986.99,
+   "exit_time": "10:30",
+   "exit": 1988.8,
+   "exit_reason": "target",
+   "r": 0.03
+  },
+  {
+   "symbol": "360ONE",
+   "filter": "volume",
+   "signal_time": "09:45",
+   "entry": 1279.34,
+   "exit_time": "15:15",
+   "exit": 1282.36,
+   "exit_reason": "square-off",
+   "r": 0.13
+  },
+  {
+   "symbol": "ATHERENERG",
+   "filter": "reward",
+   "signal_time": "09:45",
+   "entry": 2038.02,
+   "exit_time": "15:15",
+   "exit": 2013.79,
+   "exit_reason": "square-off",
+   "r": -0.5
+  },
+  {
+   "symbol": "BAJAJFINSV",
+   "filter": "volume",
+   "signal_time": "09:45",
+   "entry": 1887.44,
+   "exit_time": "15:15",
+   "exit": 1885.86,
+   "exit_reason": "square-off",
+   "r": -0.05
+  },
+  {
+   "symbol": "PAGEIND",
+   "filter": "reward",
+   "signal_time": "09:45",
+   "entry": 32261.12,
+   "exit_time": "15:15",
+   "exit": 31615.79,
+   "exit_reason": "stop",
+   "r": -1.03
+  },
+  {
+   "symbol": "TECHM",
+   "filter": "volume",
+   "signal_time": "09:45",
+   "entry": 959.98,
+   "exit_time": "15:15",
+   "exit": 950.97,
+   "exit_reason": "square-off",
+   "r": -0.5
+  },
+  {
+   "symbol": "NYKAA",
+   "filter": "volume",
+   "signal_time": "10:00",
+   "entry": 377.44,
+   "exit_time": "14:15",
+   "exit": 371.27,
+   "exit_reason": "stop",
+   "r": -1.03
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "filter": "reward",
+   "signal_time": "10:00",
+   "entry": 1316.56,
+   "exit_time": "15:15",
+   "exit": 1307.45,
+   "exit_reason": "square-off",
+   "r": -0.25
+  },
+  {
+   "symbol": "AXISBANK",
+   "filter": "volume",
+   "signal_time": "10:15",
+   "entry": 1471.14,
+   "exit_time": "15:15",
+   "exit": 1458.67,
+   "exit_reason": "square-off",
+   "r": -0.63
+  },
+  {
+   "symbol": "RBLBANK",
+   "filter": "volume",
+   "signal_time": "11:00",
+   "entry": 421.31,
+   "exit_time": "15:15",
+   "exit": 415.79,
+   "exit_reason": "square-off",
+   "r": -0.73
+  },
+  {
+   "symbol": "MANKIND",
+   "filter": "reward",
+   "signal_time": "12:00",
+   "entry": 2803.6,
+   "exit_time": "15:15",
+   "exit": 2801.6,
+   "exit_reason": "square-off",
+   "r": -0.05
+  },
+  {
+   "symbol": "M&M",
+   "filter": "volume",
+   "signal_time": "12:30",
+   "entry": 3521.56,
+   "exit_time": "15:15",
+   "exit": 3512.94,
+   "exit_reason": "square-off",
+   "r": -0.18
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "filter": "volume",
+   "signal_time": "12:45",
+   "entry": 1264.53,
+   "exit_time": "15:15",
+   "exit": 1251.17,
+   "exit_reason": "square-off",
+   "r": -0.79
+  },
+  {
+   "symbol": "MCX",
+   "filter": "volume",
+   "signal_time": "13:00",
+   "entry": 4114.56,
+   "exit_time": "15:15",
+   "exit": 4112.94,
+   "exit_reason": "square-off",
+   "r": -0.02
+  }
+ ],
+ "breakouts_seen": 23
+}

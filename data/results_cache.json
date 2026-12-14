@@ -160,6 +160,13 @@
   "checked": "2026-11-28",
   "source": "web search"
  },
+ "ALKEM": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹4,552 Cr +13.8%, PAT ₹675 Cr -11.8% YoY",
+  "checked": "2026-12-15",
+  "source": "web search"
+ },
  "AMBER": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -923,6 +930,13 @@
   "checked": "2026-12-01",
   "source": "web search"
  },
+ "GODREJPROP": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹1,935 Cr +161%, PAT ₹154 Cr -62% YoY",
+  "checked": "2026-12-15",
+  "source": "web search"
+ },
  "GRANULES": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1063,6 +1077,13 @@
   "checked": "2026-12-08",
   "source": "web search"
  },
+ "HYUNDAI": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹20,696 Cr +18.5%, PAT ₹1,196 Cr -24% YoY",
+  "checked": "2026-12-15",
+  "source": "web search"
+ },
  "ICICIBANK": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1097,6 +1118,13 @@
   "text": "Net loss ₹1,879 Cr (vs −₹2,582 Cr); loss wider than estimates on fuel + ₹1,333 Cr forex hit",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "INDUSINDBK": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "NII ₹4,569 Cr +3.6%, PAT ₹1,242 Cr vs ₹437 Cr loss YoY",
+  "checked": "2026-12-15",
+  "source": "web search"
  },
  "INFY": {
   "quarter": "Q2 FY27",
@@ -1278,6 +1306,13 @@
   "verdict": "Good",
   "text": "Rev ₹78,750 Cr +16%, PAT ₹5,202 Cr +33% YoY",
   "checked": "2026-12-09",
+  "source": "web search"
+ },
+ "LTF": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "PAT ₹975 Cr +33%, loan book ₹1,36,635 Cr +28% YoY",
+  "checked": "2026-12-15",
   "source": "web search"
  },
  "LTM": {

@@ -279,6 +279,13 @@
   "checked": "2026-11-28",
   "source": "web search"
  },
+ "AVANTIFEED": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹1,753 Cr +9%, PAT ₹69 Cr -55% YoY",
+  "checked": "2026-12-14",
+  "source": "web search"
+ },
  "AVTNPL": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -468,6 +475,13 @@
   "checked": "2026-11-30",
   "source": "web search"
  },
+ "CAMS": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹414 Cr +10%, PAT ₹131 Cr +14% YoY",
+  "checked": "2026-12-14",
+  "source": "web search"
+ },
  "CARRARO": {
   "quarter": "Q2 FY27",
   "verdict": "In-line",
@@ -494,6 +508,13 @@
   "verdict": "Good",
   "text": "NII-led; PAT ₹1,469 Cr +21.1% YoY",
   "checked": "2026-11-28",
+  "source": "web search"
+ },
+ "CGCL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Consol PAT ₹408 Cr; standalone PAT ₹418 Cr +77% YoY",
+  "checked": "2026-12-14",
   "source": "web search"
  },
  "CHALET": {
@@ -965,12 +986,26 @@
   "checked": "2026-12-07",
   "source": "web search"
  },
+ "HDFCAMC": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Total income ₹1,241 Cr +10%, PAT ₹749 Cr +4% YoY",
+  "checked": "2026-12-14",
+  "source": "web search"
+ },
  "HDFCBANK": {
   "quarter": "Q2 FY27",
   "verdict": "In-line",
   "text": "Rev ₹95,132 Cr +9%, PAT ₹21,537 Cr +6% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "HDFCLIFE": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Income ₹21,727 Cr +15%, PAT ₹508 Cr +13% YoY",
+  "checked": "2026-12-14",
+  "source": "web search"
  },
  "HEROMOTOCO": {
   "quarter": "Q2 FY27",
@@ -1175,6 +1210,13 @@
   "checked": "2026-12-09",
   "source": "web search"
  },
+ "KFINTECH": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹402 Cr +30%, PAT ₹100 Cr +7.5% YoY",
+  "checked": "2026-12-14",
+  "source": "web search"
+ },
  "KOTAKBANK": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1208,6 +1250,13 @@
   "verdict": "Good",
   "text": "Rev ₹2,206 Cr +33%, PAT ₹441 Cr +126% YoY",
   "checked": "2026-12-02",
+  "source": "web search"
+ },
+ "LICI": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Premium income ₹1.47 lakh Cr +16%, PAT ₹12,076 Cr +20% YoY",
+  "checked": "2026-12-14",
   "source": "web search"
  },
  "LINDEINDIA": {
@@ -1315,6 +1364,13 @@
   "checked": "2026-12-02",
   "source": "web search"
  },
+ "MEDANTA": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,469 Cr +34%, PAT ₹219 Cr +38% YoY",
+  "checked": "2026-12-14",
+  "source": "web search"
+ },
  "MEESHO": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -1342,6 +1398,13 @@
   "text": "Rev ₹3,042 Cr +64%, PAT ₹1,081 Cr +198% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "MSUMI": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹4,054 Cr +47%, PAT ₹223 Cr +35% YoY",
+  "checked": "2026-12-14",
+  "source": "web search"
  },
  "NATCOPHARM": {
   "quarter": "Q2 FY27",
@@ -1439,6 +1502,13 @@
   "verdict": "In-line",
   "text": "Rev +11.5%, PAT ₹202 Cr +4% YoY",
   "checked": "2026-12-09",
+  "source": "web search"
+ },
+ "PARADEEP": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹7,364 Cr +7%, PAT ₹121 Cr -65% YoY",
+  "checked": "2026-12-14",
   "source": "web search"
  },
  "PERSISTENT": {
@@ -1742,6 +1812,13 @@
   "checked": "2026-12-04",
   "source": "web search"
  },
+ "TATACOMM": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹6,688 Cr +10%, PAT ₹341 Cr +86% YoY",
+  "checked": "2026-12-14",
+  "source": "web search"
+ },
  "TATACONSUM": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1817,6 +1894,13 @@
   "verdict": "Bad",
   "text": "Rev ₹4,979 Cr +51%, PAT ₹534 Cr -10% YoY",
   "checked": "2026-12-03",
+  "source": "web search"
+ },
+ "TORNTPOWER": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹9,801 Cr +24%, PAT ₹838 Cr +13% YoY",
+  "checked": "2026-12-14",
   "source": "web search"
  },
  "TRENT": {

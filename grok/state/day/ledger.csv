@@ -29,3 +29,13 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-11,day,CAMPUS,Campus Activewear,on,10:50,206.0,485,195.7,cap 5%,236.11,15:15,205.74,square-off,-126.1,82.61,-208.71,-0.13
 2026-12-11,day,MOTILALOFS,Motilal Oswal,on,11:15,1261.63,79,1198.55,cap 5%,1519.5,15:15,1290.85,square-off,2308.38,83.23,2225.15,2.32
 2026-12-11,day,BANKBARODA,Bank of Baroda,near1,12:50,294.6,339,279.87,cap 5%,331.55,15:15,297.2,square-off,881.4,82.89,798.51,0.88
+2026-12-14,day,INDOMIM,INDO-MIM,above,10:45,1470.43,68,1396.91,cap 5%,1840.8,15:15,1425.29,square-off,-3069.52,81.8,-3151.32,-3.07
+2026-12-14,day,LTTS,L&T Technology Services,above,10:45,4460.23,22,4347.4,breakout,5331.7,15:15,4385.21,square-off,-1650.44,81.54,-1731.98,-1.68
+2026-12-14,day,MOTILALOFS,Motilal Oswal,above,10:45,1290.34,77,1259.0,breakout,1519.5,15:15,1307.45,square-off,1317.47,82.83,1234.64,1.33
+2026-12-14,day,NYKAA,Nykaa,above,10:45,376.09,265,366.7,breakout,436.6,15:15,368.37,square-off,-2045.8,81.97,-2127.77,-2.05
+2026-12-14,day,CAMPUS,Campus Activewear,above,10:45,209.45,477,198.98,cap 5%,236.11,15:15,211.89,square-off,1163.88,82.98,1080.9,1.16
+2026-12-14,day,MARICO,Marico,on,10:45,946.17,105,915.2,invalidation,1058.05,15:15,935.48,square-off,-1122.45,82.13,-1204.58,-1.13
+2026-12-14,day,BANKBARODA,Bank of Baroda,above,10:45,298.25,335,283.34,cap 5%,331.55,15:15,292.6,square-off,-1892.75,82.11,-1974.86,-1.89
+2026-12-14,day,GULFOILLUB,Gulf Oil Lubricants,above,10:45,1111.96,89,1056.36,cap 5%,1148.5,15:15,1112.84,square-off,78.32,82.34,-4.02,0.08
+2026-12-14,day,INDHOTEL,Indian Hotels,on,13:15,913.71,109,868.02,cap 5%,1064.3,15:15,913.44,square-off,-29.43,82.53,-111.96,-0.03
+2026-12-14,day,MARINE,Marine Electricals,above,14:45,463.38,215,449.7,breakout,645.35,15:15,468.07,square-off,1008.35,82.84,925.51,1.01

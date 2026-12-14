@@ -115,6 +115,21 @@ def official_bar(df, bhav, sym, session):
     return df, None
 
 
+def newer_bhav_session(session, now_ist, log):
+    """Yahoo sometimes drops the latest NSE bar for every ticker at once (seen overnight). If NSE has
+    published a bhavcopy for a weekday after Yahoo's last bar, return (that day, its bhavcopy) so
+    official_bar can fill the bar; otherwise (session, None). Makes no requests when Yahoo is current."""
+    d = now_ist.date()
+    while d > session:
+        if d.weekday() < 5 and (d < now_ist.date() or now_ist.hour >= 18):
+            b = prices.bhavcopy(d, log)
+            if b is not None:
+                log.append(f"yahoo's latest NSE bar is {session}; session {d} taken from the NSE bhavcopy")
+                return d, b
+        d -= timedelta(days=1)
+    return session, None
+
+
 def session_label(d):
     return d.strftime("%-d %b %Y (%a)")
 
@@ -143,8 +158,12 @@ def run(name, asof=None):
         session = pd.Series([f.index[-1] for f in frames.values()]).mode()[0].date()
 
     now = datetime.now(IST)
-    after_close_today = session == now.date() and 15 <= now.hour < 22
-    bhav = prices.bhavcopy(session, log, wait=after_close_today and name != "intraday")
+    bhav = None
+    if not asof:
+        session, bhav = newer_bhav_session(session, now, log)
+    if bhav is None:
+        after_close_today = session == now.date() and 15 <= now.hour < 22
+        bhav = prices.bhavcopy(session, log, wait=after_close_today and name != "intraday")
 
     rows, counts = [], {k: 0 for k in ("above", "on", "near1", "near2", "far", "extended")}
     stale = illiquid = nodata = errors = filled = 0

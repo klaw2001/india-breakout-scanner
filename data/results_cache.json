@@ -622,6 +622,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "CUMMINSIND": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹3,301 Cr +4%, PAT ₹507 Cr -18.5% YoY",
+  "checked": "2026-12-16",
+  "source": "web search"
+ },
  "CYIENT": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -1455,6 +1462,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "MFSL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹11,601 Cr +18%, PAT ₹100 Cr vs ₹5.9 Cr YoY",
+  "checked": "2026-12-16",
+  "source": "web search"
+ },
  "MINDACORP": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1481,6 +1495,13 @@
   "verdict": "Good",
   "text": "Rev ₹4,054 Cr +47%, PAT ₹223 Cr +35% YoY",
   "checked": "2026-12-14",
+  "source": "web search"
+ },
+ "NAM-INDIA": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹796 Cr +21%, PAT ₹324 Cr -6% YoY",
+  "checked": "2026-12-16",
   "source": "web search"
  },
  "NATCOPHARM": {

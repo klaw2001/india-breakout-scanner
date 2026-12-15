@@ -39,3 +39,13 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-14,day,GULFOILLUB,Gulf Oil Lubricants,above,10:45,1111.96,89,1056.36,cap 5%,1148.5,15:15,1112.84,square-off,78.32,82.34,-4.02,0.08
 2026-12-14,day,INDHOTEL,Indian Hotels,on,13:15,913.71,109,868.02,cap 5%,1064.3,15:15,913.44,square-off,-29.43,82.53,-111.96,-0.03
 2026-12-14,day,MARINE,Marine Electricals,above,14:45,463.38,215,449.7,breakout,645.35,15:15,468.07,square-off,1008.35,82.84,925.51,1.01
+2026-12-15,day,MARINE,Marine Electricals,above,10:45,461.73,216,449.7,breakout,645.35,15:15,470.66,square-off,1928.88,83.14,1845.74,1.93
+2026-12-15,day,ATHERENERG,Ather Energy,above,10:45,2015.51,49,1958.0,breakout,2439.1,15:15,2052.77,square-off,1825.74,82.77,1742.97,1.85
+2026-12-15,day,LTTS,L&T Technology Services,above,10:45,4422.01,22,4200.91,cap 5%,5331.7,15:15,4466.37,square-off,975.92,82.0,893.92,1.0
+2026-12-15,day,NYKAA,Nykaa,above,10:45,370.99,269,352.44,cap 5%,436.6,15:15,375.41,square-off,1188.98,82.95,1106.03,1.19
+2026-12-15,day,MOTILALOFS,Motilal Oswal,above,10:45,1297.25,77,1259.0,breakout,1519.5,15:15,1306.45,square-off,708.4,82.85,625.55,0.71
+2026-12-15,day,CRAFTSMAN,Craftsman Automation,above,10:45,12912.45,7,12559.0,breakout,14793.0,15:15,12946.52,square-off,238.49,79.34,159.15,0.26
+2026-12-15,day,CAMPUS,Campus Activewear,above,10:45,207.02,483,196.67,cap 5%,236.11,15:15,206.0,square-off,-492.66,82.54,-575.2,-0.49
+2026-12-15,day,LALPATHLAB,Dr. Lal PathLabs,on,10:45,2060.03,48,1957.03,cap 5%,2318.6,15:15,2045.18,square-off,-712.8,82.08,-794.88,-0.72
+2026-12-15,day,MARICO,Marico,on,10:45,945.47,105,915.2,invalidation,1058.05,15:15,953.37,square-off,829.5,82.66,746.84,0.84
+2026-12-15,day,BANKBARODA,Bank of Baroda,above,10:45,297.3,336,282.43,cap 5%,331.55,15:15,297.2,square-off,-33.6,82.63,-116.23,-0.03

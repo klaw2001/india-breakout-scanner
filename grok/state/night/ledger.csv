@@ -40,3 +40,14 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-14,night,BHEL,BHEL,near1,09:20,439.82,227,417.83,cap 5%,498.55,15:15,427.09,square-off,-2889.71,81.79,-2971.5,-2.89
 2026-12-14,night,BANKBARODA,Bank of Baroda,above,09:20,297.5,336,282.62,cap 5%,331.55,15:15,292.6,square-off,-1646.4,82.19,-1728.59,-1.65
 2026-12-14,night,CAMPUS,Campus Activewear,above,14:10,209.41,477,198.94,cap 5%,236.11,15:15,211.89,square-off,1182.96,82.98,1099.98,1.18
+2026-12-15,night,CAMPUS,Campus Activewear,above,09:25,210.73,474,205.3,breakout,236.11,11:05,205.2,stop,-2621.22,81.89,-2703.11,-2.62
+2026-12-15,night,LTTS,L&T Technology Services,above,09:20,4415.11,22,4194.35,cap 5%,5331.7,15:15,4466.37,square-off,1127.72,81.99,1045.73,1.16
+2026-12-15,night,NYKAA,Nykaa,above,09:20,371.49,269,352.91,cap 5%,436.6,15:15,375.41,square-off,1054.48,82.96,971.52,1.06
+2026-12-15,night,INDHOTEL,Indian Hotels,above,09:20,914.56,109,868.83,cap 5%,1064.3,15:15,909.3,square-off,-573.34,82.41,-655.75,-0.58
+2026-12-15,night,MARICO,Marico,near1,09:20,946.07,105,915.2,invalidation,1058.05,15:15,953.37,square-off,766.5,82.67,683.83,0.77
+2026-12-15,night,BANKBARODA,Bank of Baroda,on,09:20,298.35,335,283.43,cap 5%,331.55,15:15,297.2,square-off,-385.25,82.55,-467.8,-0.39
+2026-12-15,night,GULFOILLUB,Gulf Oil Lubricants,above,09:20,1110.05,90,1055.1,invalidation,1148.5,15:15,1112.44,square-off,215.1,82.71,132.39,0.22
+2026-12-15,night,LALPATHLAB,Dr. Lal PathLabs,near2,09:30,2044.02,48,1941.82,cap 5%,2318.6,15:15,2045.18,square-off,55.68,82.03,-26.35,0.06
+2026-12-15,night,CRAFTSMAN,Craftsman Automation,above,09:45,12929.46,7,12559.0,breakout,14793.0,15:15,12946.52,square-off,119.42,79.35,40.07,0.13
+2026-12-15,night,MARINE,Marine Electricals,above,09:50,463.23,215,449.7,breakout,645.35,15:15,470.66,square-off,1597.45,83.0,1514.45,1.6
+2026-12-15,night,MOTILALOFS,Motilal Oswal,above,11:05,1289.54,77,1259.0,breakout,1519.5,15:15,1306.45,square-off,1302.07,82.81,1219.26,1.31

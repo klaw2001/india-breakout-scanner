@@ -1,23 +1,23 @@
 {
  "book": "day",
  "label": "Setup B · Day report",
- "updated": "2026-12-14 15:20 IST",
+ "updated": "2026-12-15 15:20 IST",
  "capital": 1000000,
- "equity": 992861.46,
- "net": -7138.54,
- "gross": -3846.78,
- "charges": 3291.76,
- "days": 4,
- "trades": 40,
- "wins": 20,
- "losses": 20,
- "win_rate": 50.0,
- "avg_win": 826.82,
- "avg_loss": -1183.75,
- "profit_factor": 0.7,
+ "equity": 998495.35,
+ "net": -1504.65,
+ "gross": 2610.07,
+ "charges": 4114.72,
+ "days": 5,
+ "trades": 50,
+ "wins": 27,
+ "losses": 23,
+ "win_rate": 54.0,
+ "avg_win": 876.17,
+ "avg_loss": -1093.97,
+ "profit_factor": 0.94,
  "max_drawdown_pct": -0.98,
  "by_reason": {
-  "square-off": 40
+  "square-off": 50
  },
  "daily": [
   {
@@ -47,6 +47,13 @@
    "wins": 3,
    "net": -7065.44,
    "equity": 992861.46
+  },
+  {
+   "date": "2026-12-15",
+   "trades": 10,
+   "wins": 7,
+   "net": 5633.89,
+   "equity": 998495.35
   }
  ]
 }

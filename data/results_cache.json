@@ -197,9 +197,9 @@
  },
  "ANURAS": {
   "quarter": "Q2 FY27",
-  "verdict": "NA",
-  "text": "PAT not found; Rev ₹821 Cr +11%, EBITDA +41% YoY",
-  "checked": "2026-11-30",
+  "verdict": "In-line",
+  "text": "Rev ₹806 Cr +10%, PAT ₹65 Cr +14% YoY",
+  "checked": "2026-12-15",
   "source": "web search"
  },
  "APARINDS": {
@@ -825,6 +825,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "FACT": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Standalone: Rev ₹1,464 Cr -10%, PAT ₹39 Cr +88% YoY",
+  "checked": "2026-12-15",
+  "source": "web search"
+ },
  "FAZE3Q": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -928,6 +935,13 @@
   "verdict": "Good",
   "text": "Rev ₹1,180 Cr +21%, PAT ₹335 Cr +31% YoY",
   "checked": "2026-12-01",
+  "source": "web search"
+ },
+ "GODREJIND": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹7,303 Cr +45%, PAT ₹560 Cr +131% YoY",
+  "checked": "2026-12-15",
   "source": "web search"
  },
  "GODREJPROP": {
@@ -1175,6 +1189,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "JAINREC": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹3,337 Cr +58%, PAT ₹91 Cr -8% YoY",
+  "checked": "2026-12-15",
+  "source": "web search"
+ },
  "JINDALSTEL": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1201,6 +1222,13 @@
   "verdict": "Good",
   "text": "Record output; PAT ₹5,359 Cr vs ₹1,623 Cr, over 3x YoY",
   "checked": "2026-12-09",
+  "source": "web search"
+ },
+ "JUBLFOOD": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹2,609 Cr +12%, PAT ₹112 Cr -43% YoY",
+  "checked": "2026-12-15",
   "source": "web search"
  },
  "JYOTICNC": {
@@ -1312,6 +1340,13 @@
   "quarter": "Q2 FY27",
   "verdict": "Good",
   "text": "PAT ₹975 Cr +33%, loan book ₹1,36,635 Cr +28% YoY",
+  "checked": "2026-12-15",
+  "source": "web search"
+ },
+ "LTFOODS": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹3,234 Cr +17%, PAT ₹180 Cr +10% YoY",
   "checked": "2026-12-15",
   "source": "web search"
  },
@@ -1433,6 +1468,13 @@
   "text": "Rev ₹3,042 Cr +64%, PAT ₹1,081 Cr +198% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "MPHASIS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹4,581 Cr +17%, PAT ₹561 Cr +20% YoY",
+  "checked": "2026-12-15",
+  "source": "web search"
  },
  "MSUMI": {
   "quarter": "Q2 FY27",
@@ -1593,6 +1635,20 @@
   "verdict": "Good",
   "text": "Rev ₹9,899 Cr +53%, PAT ₹990 Cr +43% YoY",
   "checked": "2026-12-09",
+  "source": "web search"
+ },
+ "POLYMED": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹581 Cr +31%, PAT ₹95 Cr +4% YoY",
+  "checked": "2026-12-15",
+  "source": "web search"
+ },
+ "POONAWALLA": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Total income ₹2,625 Cr +70%, PAT ₹375 Cr +405% YoY",
+  "checked": "2026-12-15",
   "source": "web search"
  },
  "POWERGRID": {
@@ -1992,6 +2048,20 @@
   "verdict": "Good",
   "text": "Rev +15%, PAT ₹47.7 Cr +51% YoY (low base)",
   "checked": "2026-12-09",
+  "source": "web search"
+ },
+ "VTL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹2,866 Cr +16%, PAT ₹359 Cr +91% YoY",
+  "checked": "2026-12-15",
+  "source": "web search"
+ },
+ "WELSPUNLIV": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹2,838 Cr +16%, PAT ₹170 Cr vs ₹15 Cr, +1,042% YoY",
+  "checked": "2026-12-15",
   "source": "web search"
  },
  "WHIRLPOOL": {

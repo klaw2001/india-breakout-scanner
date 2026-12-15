@@ -5,21 +5,21 @@
   "short": "Intraday",
   "session_date": "2026-12-15",
   "session_label": "15 Dec 2026 (Tue)",
-  "generated_at": "2026-12-15T15:24:03Z",
-  "generated_ist": "15 Dec 2026 20:54 IST",
+  "generated_at": "2026-12-15T22:43:52Z",
+  "generated_ist": "16 Dec 2026 04:13 IST",
   "universe": "fo",
   "universe_size": 218,
   "indices": 3,
-  "scanned": 221,
-  "stale": 0,
+  "scanned": 218,
+  "stale": 3,
   "illiquid": 0,
   "nodata": 0,
   "errors": 0,
-  "filled_from_bhavcopy": 0,
+  "filled_from_bhavcopy": 218,
   "counts": {
    "above": 22,
    "on": 6,
-   "near1": 17,
+   "near1": 14,
    "near2": 18,
    "far": 151,
    "extended": 7
@@ -48,42 +48,46 @@
   "log": [
    "universe fo: 218 symbols",
    "yahoo: 221 of 221 tickers returned data",
-   "bhavcopy 2026-12-15: 3006 rows from nsearchives.nseindia.com"
+   "bhavcopy 2026-12-15: 3006 rows from nsearchives.nseindia.com",
+   "yahoo's latest NSE bar is 2026-12-14; session 2026-12-15 taken from the NSE bhavcopy",
+   "stale ^NSEI: last bar 2026-12-14 00:00:00",
+   "stale ^NSEBANK: last bar 2026-12-14 00:00:00",
+   "stale NIFTY_FIN_SERVICE.NS: last bar 2026-12-14 00:00:00"
   ],
   "global": [
    {
     "ticker": "^GSPC",
     "label": "S&P 500",
-    "close": 6978.74,
-    "chg": -0.08,
+    "close": 6893.46,
+    "chg": -1.3,
     "date": "2026-12-15"
    },
    {
     "ticker": "^IXIC",
     "label": "Nasdaq Composite",
-    "close": 23414.38,
-    "chg": 0.45,
+    "close": 23106.43,
+    "chg": -0.87,
     "date": "2026-12-15"
    },
    {
     "ticker": "^DJI",
     "label": "Dow Jones",
-    "close": 48241.3,
-    "chg": -0.53,
+    "close": 47713.51,
+    "chg": -1.62,
     "date": "2026-12-15"
    },
    {
     "ticker": "INDA",
     "label": "iShares MSCI India ETF (US-listed)",
-    "close": 53.29,
-    "chg": -0.02,
+    "close": 53.23,
+    "chg": -0.13,
     "date": "2026-12-15"
    },
    {
     "ticker": "^VIX",
     "label": "US VIX",
-    "close": 24.78,
-    "chg": 0.69,
+    "close": 25.4,
+    "chg": 3.21,
     "date": "2026-12-15"
    },
    {
@@ -96,15 +100,15 @@
    {
     "ticker": "BZ=F",
     "label": "Brent crude",
-    "close": 82.38,
-    "chg": -2.83,
+    "close": 81.9,
+    "chg": -3.4,
     "date": "2026-12-15"
    },
    {
     "ticker": "^TNX",
     "label": "US 10Y yield (%)",
-    "close": 4.85,
-    "chg": -0.12,
+    "close": 4.84,
+    "chg": -0.41,
     "date": "2026-12-15"
    }
   ]
@@ -415,34 +419,6 @@
    "deliv": 64.55,
    "v15_avg": 256411,
    "v15_trigger": 384616
-  },
-  {
-   "close": 64081.75,
-   "level": 64708.75,
-   "diff": -0.97,
-   "group": "near1",
-   "days": 0,
-   "kind": "overhead",
-   "level_date": "2026-12-08",
-   "atr": 959.29,
-   "inv": 62616.0,
-   "trigger": 64708.75,
-   "pdh": 64843.45,
-   "stop": 64229.11,
-   "target": 65668.04,
-   "w": {
-    "level": 65193.4,
-    "above": false
-   },
-   "m": {
-    "level": 61764.85,
-    "above": true
-   },
-   "symbol": "BANKNIFTY",
-   "name": "Bank Nifty",
-   "code": "NSE:BANKNIFTY",
-   "ticker": "^NSEBANK",
-   "index": true
   },
   {
    "close": 296.45,
@@ -1701,62 +1677,6 @@
    "deliv": 43.31,
    "v15_avg": 6764,
    "v15_trigger": 10146
-  },
-  {
-   "close": 25900.6,
-   "level": 26142.05,
-   "diff": -0.92,
-   "group": "near1",
-   "days": 0,
-   "kind": "overhead",
-   "level_date": "2026-12-08",
-   "atr": 311.46,
-   "inv": 25457.15,
-   "trigger": 26142.05,
-   "pdh": 26050.2,
-   "stop": 25986.32,
-   "target": 26453.52,
-   "w": {
-    "level": 26341.2,
-    "above": false
-   },
-   "m": {
-    "level": 26277.35,
-    "above": false
-   },
-   "symbol": "NIFTY",
-   "name": "Nifty 50",
-   "code": "NSE:NIFTY",
-   "ticker": "^NSEI",
-   "index": true
-  },
-  {
-   "close": 28859.9,
-   "level": 29041.55,
-   "diff": -0.63,
-   "group": "near1",
-   "days": 0,
-   "kind": "overhead",
-   "level_date": "2026-11-30",
-   "atr": 413.36,
-   "inv": 28253.5,
-   "trigger": 29041.55,
-   "pdh": 29137.3,
-   "stop": 28834.87,
-   "target": 29454.91,
-   "w": {
-    "level": 29168.8,
-    "above": false
-   },
-   "m": {
-    "level": 28562.5,
-    "above": true
-   },
-   "symbol": "FINNIFTY",
-   "name": "Nifty Financial Services",
-   "code": "NSE:FINNIFTY",
-   "ticker": "NIFTY_FIN_SERVICE.NS",
-   "index": true
   },
   {
    "close": 1048.4,

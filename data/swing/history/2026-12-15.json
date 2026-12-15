@@ -5,8 +5,8 @@
   "short": "Swing",
   "session_date": "2026-12-15",
   "session_label": "15 Dec 2026 (Tue)",
-  "generated_at": "2026-12-15T11:08:05Z",
-  "generated_ist": "15 Dec 2026 16:38 IST",
+  "generated_at": "2026-12-15T14:23:18Z",
+  "generated_ist": "15 Dec 2026 19:53 IST",
   "universe": "nifty500",
   "universe_size": 501,
   "indices": 12,
@@ -25,7 +25,7 @@
    "extended": 19
   },
   "vol_confirmed_above": 23,
-  "bhavcopy": false,
+  "bhavcopy": true,
   "params": {
    "bands": [
     1.5,
@@ -47,25 +47,7 @@
   "log": [
    "universe nifty500: 501 symbols",
    "yahoo: 511 of 513 tickers returned data",
-   "bhavcopy 2026-12-15: nsearchives.nseindia.com HTTP 404",
-   "bhavcopy 2026-12-15: nsearchives.nseindia.com HTTP 404",
-   "bhavcopy 2026-12-15: archives.nseindia.com HTTP 404",
-   "bhavcopy 2026-12-15: archives.nseindia.com HTTP 404",
-   "bhavcopy not published yet; waiting 5 min",
-   "bhavcopy 2026-12-15: nsearchives.nseindia.com HTTP 404",
-   "bhavcopy 2026-12-15: nsearchives.nseindia.com HTTP 404",
-   "bhavcopy 2026-12-15: archives.nseindia.com HTTP 404",
-   "bhavcopy 2026-12-15: archives.nseindia.com HTTP 404",
-   "bhavcopy not published yet; waiting 5 min",
-   "bhavcopy 2026-12-15: nsearchives.nseindia.com HTTP 404",
-   "bhavcopy 2026-12-15: nsearchives.nseindia.com HTTP 404",
-   "bhavcopy 2026-12-15: archives.nseindia.com HTTP 404",
-   "bhavcopy 2026-12-15: archives.nseindia.com HTTP 404",
-   "bhavcopy not published yet; waiting 5 min",
-   "bhavcopy 2026-12-15: nsearchives.nseindia.com HTTP 404",
-   "bhavcopy 2026-12-15: nsearchives.nseindia.com HTTP 404",
-   "bhavcopy 2026-12-15: archives.nseindia.com HTTP 404",
-   "bhavcopy 2026-12-15: archives.nseindia.com HTTP 404",
+   "bhavcopy 2026-12-15: 3006 rows from nsearchives.nseindia.com",
    "stale BIRET.NS: last bar 2026-12-14 00:00:00",
    "stale EMBASSY.NS: last bar 2026-12-14 00:00:00"
   ]
@@ -97,7 +79,8 @@
    "name": "360 ONE WAM",
    "code": "NSE:360ONE",
    "ticker": "360ONE.NS",
-   "index": false
+   "index": false,
+   "deliv": 59.29
   },
   {
    "close": 7434.0,
@@ -125,7 +108,8 @@
    "name": "ABB India",
    "code": "NSE:ABB",
    "ticker": "ABB.NS",
-   "index": false
+   "index": false,
+   "deliv": 40.55
   },
   {
    "close": 313.4,
@@ -153,7 +137,8 @@
    "name": "Aegis Vopak Terminals",
    "code": "NSE:AEGISVOPAK",
    "ticker": "AEGISVOPAK.NS",
-   "index": false
+   "index": false,
+   "deliv": 52.51
   },
   {
    "close": 402.0,
@@ -181,7 +166,8 @@
    "name": "Angel One",
    "code": "NSE:ANGELONE",
    "ticker": "ANGELONE.NS",
-   "index": false
+   "index": false,
+   "deliv": 39.11
   },
   {
    "close": 1425.8,
@@ -209,7 +195,8 @@
    "name": "Anupam Rasayan India",
    "code": "NSE:ANURAS",
    "ticker": "ANURAS.NS",
-   "index": false
+   "index": false,
+   "deliv": 55.31
   },
   {
    "close": 9576.5,
@@ -237,7 +224,8 @@
    "name": "Apollo Hospitals Enterprise",
    "code": "NSE:APOLLOHOSP",
    "ticker": "APOLLOHOSP.NS",
-   "index": false
+   "index": false,
+   "deliv": 36.84
   },
   {
    "close": 455.35,
@@ -265,7 +253,8 @@
    "name": "Apollo Tyres",
    "code": "NSE:APOLLOTYRE",
    "ticker": "APOLLOTYRE.NS",
-   "index": false
+   "index": false,
+   "deliv": 54.2
   },
   {
    "close": 1224.9,
@@ -293,7 +282,8 @@
    "name": "Asahi India Glass",
    "code": "NSE:ASAHIINDIA",
    "ticker": "ASAHIINDIA.NS",
-   "index": false
+   "index": false,
+   "deliv": 53.68
   },
   {
    "close": 2611.2,
@@ -306,7 +296,7 @@
    "atr": 55.04,
    "inv": 2508.3,
    "target": 2914.2,
-   "vol_ratio": 0.64,
+   "vol_ratio": 0.58,
    "vol_on": "last bar",
    "vol_ok": false,
    "w": {
@@ -321,7 +311,8 @@
    "name": "Asian Paints",
    "code": "NSE:ASIANPAINT",
    "ticker": "ASIANPAINT.NS",
-   "index": false
+   "index": false,
+   "deliv": 63.06
   },
   {
    "close": 2061.0,
@@ -334,7 +325,7 @@
    "atr": 61.67,
    "inv": 1861.0,
    "target": 2468.8,
-   "vol_ratio": 0.58,
+   "vol_ratio": 0.57,
    "vol_on": "last bar",
    "vol_ok": false,
    "w": {
@@ -349,7 +340,8 @@
    "name": "Ather Energy",
    "code": "NSE:ATHERENERG",
    "ticker": "ATHERENERG.NS",
-   "index": false
+   "index": false,
+   "deliv": 29.52
   },
   {
    "close": 1462.3,
@@ -377,7 +369,8 @@
    "name": "Axis Bank",
    "code": "NSE:AXISBANK",
    "ticker": "AXISBANK.NS",
-   "index": false
+   "index": false,
+   "deliv": 52.76
   },
   {
    "close": 2709.6,
@@ -405,7 +398,8 @@
    "name": "Azad Engineering",
    "code": "NSE:AZAD",
    "ticker": "AZAD.NS",
-   "index": false
+   "index": false,
+   "deliv": 29.74
   },
   {
    "close": 1094.7,
@@ -418,7 +412,7 @@
    "atr": 26.64,
    "inv": 1050.1,
    "target": 1238.5,
-   "vol_ratio": 0.56,
+   "vol_ratio": 0.51,
    "vol_on": "last bar",
    "vol_ok": false,
    "w": {
@@ -433,7 +427,8 @@
    "name": "Bajaj Finance",
    "code": "NSE:BAJFINANCE",
    "ticker": "BAJFINANCE.NS",
-   "index": false
+   "index": false,
+   "deliv": 64.55
   },
   {
    "close": 64081.75,
@@ -486,7 +481,8 @@
    "name": "Bank of Baroda",
    "code": "NSE:BANKBARODA",
    "ticker": "BANKBARODA.NS",
-   "index": false
+   "index": false,
+   "deliv": 54.58
   },
   {
    "close": 104.26,
@@ -514,7 +510,8 @@
    "name": "Bank of Maharashtra",
    "code": "NSE:MAHABANK",
    "ticker": "MAHABANK.NS",
-   "index": false
+   "index": false,
+   "deliv": 39.77
   },
   {
    "close": 1142.0,
@@ -542,7 +539,8 @@
    "name": "Bharat Dynamics",
    "code": "NSE:BDL",
    "ticker": "BDL.NS",
-   "index": false
+   "index": false,
+   "deliv": 32.35
   },
   {
    "close": 426.9,
@@ -555,7 +553,7 @@
    "atr": 9.71,
    "inv": 402.2,
    "target": 482.0,
-   "vol_ratio": 0.67,
+   "vol_ratio": 0.62,
    "vol_on": "last bar",
    "vol_ok": false,
    "w": {
@@ -570,7 +568,8 @@
    "name": "Bharat Electronics",
    "code": "NSE:BEL",
    "ticker": "BEL.NS",
-   "index": false
+   "index": false,
+   "deliv": 49.84
   },
   {
    "close": 1021.35,
@@ -598,7 +597,8 @@
    "name": "Black Box",
    "code": "NSE:BBOX",
    "ticker": "BBOX.NS",
-   "index": false
+   "index": false,
+   "deliv": 20.57
   },
   {
    "close": 251.84,
@@ -626,7 +626,8 @@
    "name": "Capri Global Capital",
    "code": "NSE:CGCL",
    "ticker": "CGCL.NS",
-   "index": false
+   "index": false,
+   "deliv": 19.01
   },
   {
    "close": 3691.8,
@@ -654,7 +655,8 @@
    "name": "Ceat",
    "code": "NSE:CEATLTD",
    "ticker": "CEATLTD.NS",
-   "index": false
+   "index": false,
+   "deliv": 50.28
   },
   {
    "close": 778.1,
@@ -682,7 +684,8 @@
    "name": "Choice International",
    "code": "NSE:CHOICEIN",
    "ticker": "CHOICEIN.NS",
-   "index": false
+   "index": false,
+   "deliv": 13.81
   },
   {
    "close": 1523.0,
@@ -695,7 +698,7 @@
    "atr": 31.12,
    "inv": 1429.5,
    "target": 1696.5,
-   "vol_ratio": 1.01,
+   "vol_ratio": 0.94,
    "vol_on": "breakout bar",
    "vol_ok": false,
    "w": {
@@ -710,7 +713,8 @@
    "name": "Cipla",
    "code": "NSE:CIPLA",
    "ticker": "CIPLA.NS",
-   "index": false
+   "index": false,
+   "deliv": 62.62
   },
   {
    "close": 2286.5,
@@ -738,7 +742,8 @@
    "name": "Coforge",
    "code": "NSE:COFORGE",
    "ticker": "COFORGE.NS",
-   "index": false
+   "index": false,
+   "deliv": 43.69
   },
   {
    "close": 2109.5,
@@ -766,7 +771,8 @@
    "name": "Coromandel International",
    "code": "NSE:COROMANDEL",
    "ticker": "COROMANDEL.NS",
-   "index": false
+   "index": false,
+   "deliv": 31.76
   },
   {
    "close": 1620.2,
@@ -794,7 +800,8 @@
    "name": "Deepak Nitrite",
    "code": "NSE:DEEPAKNTR",
    "ticker": "DEEPAKNTR.NS",
-   "index": false
+   "index": false,
+   "deliv": 56.02
   },
   {
    "close": 477.0,
@@ -807,7 +814,7 @@
    "atr": 11.29,
    "inv": 450.5,
    "target": 528.5,
-   "vol_ratio": 1.74,
+   "vol_ratio": 1.73,
    "vol_on": "breakout bar",
    "vol_ok": true,
    "w": {
@@ -822,7 +829,8 @@
    "name": "Delhivery",
    "code": "NSE:DELHIVERY",
    "ticker": "DELHIVERY.NS",
-   "index": false
+   "index": false,
+   "deliv": 72.44
   },
   {
    "close": 12920.0,
@@ -850,7 +858,8 @@
    "name": "Divi's Laboratories",
    "code": "NSE:DIVISLAB",
    "ticker": "DIVISLAB.NS",
-   "index": false
+   "index": false,
+   "deliv": 65.82
   },
   {
    "close": 810.25,
@@ -878,7 +887,8 @@
    "name": "DLF",
    "code": "NSE:DLF",
    "ticker": "DLF.NS",
-   "index": false
+   "index": false,
+   "deliv": 43.9
   },
   {
    "close": 2365.4,
@@ -906,7 +916,8 @@
    "name": "DOMS Industries",
    "code": "NSE:DOMS",
    "ticker": "DOMS.NS",
-   "index": false
+   "index": false,
+   "deliv": 45.81
   },
   {
    "close": 2042.4,
@@ -934,7 +945,8 @@
    "name": "Dr. Lal Path Labs",
    "code": "NSE:LALPATHLAB",
    "ticker": "LALPATHLAB.NS",
-   "index": false
+   "index": false,
+   "deliv": 44.98
   },
   {
    "close": 8460.0,
@@ -947,7 +959,7 @@
    "atr": 172.43,
    "inv": 7890.5,
    "target": 9299.0,
-   "vol_ratio": 0.87,
+   "vol_ratio": 0.84,
    "vol_on": "breakout bar",
    "vol_ok": false,
    "w": {
@@ -962,7 +974,8 @@
    "name": "Eicher Motors",
    "code": "NSE:EICHERMOT",
    "ticker": "EICHERMOT.NS",
-   "index": false
+   "index": false,
+   "deliv": 41.54
   },
   {
    "close": 369.95,
@@ -990,7 +1003,8 @@
    "name": "EIH",
    "code": "NSE:EIHOTEL",
    "ticker": "EIHOTEL.NS",
-   "index": false
+   "index": false,
+   "deliv": 48.97
   },
   {
    "close": 579.65,
@@ -1018,7 +1032,8 @@
    "name": "Elgi Equipments",
    "code": "NSE:ELGIEQUIP",
    "ticker": "ELGIEQUIP.NS",
-   "index": false
+   "index": false,
+   "deliv": 28.77
   },
   {
    "close": 803.65,
@@ -1046,7 +1061,8 @@
    "name": "Fertilisers and Chemicals Travancore",
    "code": "NSE:FACT",
    "ticker": "FACT.NS",
-   "index": false
+   "index": false,
+   "deliv": 28.32
   },
   {
    "close": 376.8,
@@ -1074,7 +1090,8 @@
    "name": "FSN E-Commerce Ventures",
    "code": "NSE:NYKAA",
    "ticker": "NYKAA.NS",
-   "index": false
+   "index": false,
+   "deliv": 57.89
   },
   {
    "close": 1522.0,
@@ -1102,7 +1119,8 @@
    "name": "Global Health",
    "code": "NSE:MEDANTA",
    "ticker": "MEDANTA.NS",
-   "index": false
+   "index": false,
+   "deliv": 44.58
   },
   {
    "close": 1098.9,
@@ -1130,7 +1148,8 @@
    "name": "Godrej Industries",
    "code": "NSE:GODREJIND",
    "ticker": "GODREJIND.NS",
-   "index": false
+   "index": false,
+   "deliv": 46.45
   },
   {
    "close": 864.9,
@@ -1158,7 +1177,8 @@
    "name": "Granules India",
    "code": "NSE:GRANULES",
    "ticker": "GRANULES.NS",
-   "index": false
+   "index": false,
+   "deliv": 48.02
   },
   {
    "close": 2716.0,
@@ -1186,7 +1206,8 @@
    "name": "HDFC Asset Management Company",
    "code": "NSE:HDFCAMC",
    "ticker": "HDFCAMC.NS",
-   "index": false
+   "index": false,
+   "deliv": 50.27
   },
   {
    "close": 874.2,
@@ -1199,7 +1220,7 @@
    "atr": 16.58,
    "inv": 846.0,
    "target": 933.0,
-   "vol_ratio": 0.99,
+   "vol_ratio": 0.95,
    "vol_on": "last bar",
    "vol_ok": false,
    "w": {
@@ -1214,7 +1235,8 @@
    "name": "HDFC Bank",
    "code": "NSE:HDFCBANK",
    "ticker": "HDFCBANK.NS",
-   "index": false
+   "index": false,
+   "deliv": 43.06
   },
   {
    "close": 609.3,
@@ -1227,7 +1249,7 @@
    "atr": 14.36,
    "inv": 571.0,
    "target": 685.3,
-   "vol_ratio": 1.48,
+   "vol_ratio": 1.43,
    "vol_on": "breakout bar",
    "vol_ok": false,
    "w": {
@@ -1242,7 +1264,8 @@
    "name": "HDFC Life Insurance Company",
    "code": "NSE:HDFCLIFE",
    "ticker": "HDFCLIFE.NS",
-   "index": false
+   "index": false,
+   "deliv": 48.03
   },
   {
    "close": 506.8,
@@ -1270,7 +1293,8 @@
    "name": "Hexaware Technologies",
    "code": "NSE:HEXT",
    "ticker": "HEXT.NS",
-   "index": false
+   "index": false,
+   "deliv": 45.42
   },
   {
    "close": 923.95,
@@ -1283,7 +1307,7 @@
    "atr": 19.03,
    "inv": 900.15,
    "target": 1002.6,
-   "vol_ratio": 0.75,
+   "vol_ratio": 0.7,
    "vol_on": "last bar",
    "vol_ok": false,
    "w": {
@@ -1298,7 +1322,8 @@
    "name": "Hindalco Industries",
    "code": "NSE:HINDALCO",
    "ticker": "HINDALCO.NS",
-   "index": false
+   "index": false,
+   "deliv": 65.73
   },
   {
    "close": 394.45,
@@ -1311,7 +1336,7 @@
    "atr": 8.52,
    "inv": 369.65,
    "target": 460.7,
-   "vol_ratio": 1.37,
+   "vol_ratio": 1.34,
    "vol_on": "last bar",
    "vol_ok": false,
    "w": {
@@ -1326,7 +1351,8 @@
    "name": "Hindustan Petroleum Corporation",
    "code": "NSE:HINDPETRO",
    "ticker": "HINDPETRO.NS",
-   "index": false
+   "index": false,
+   "deliv": 54.16
   },
   {
    "close": 1667.5,
@@ -1339,7 +1365,7 @@
    "atr": 34.6,
    "inv": 1630.7,
    "target": 1783.4,
-   "vol_ratio": 1.03,
+   "vol_ratio": 0.99,
    "vol_on": "last bar",
    "vol_ok": false,
    "w": {
@@ -1354,7 +1380,8 @@
    "name": "ICICI Bank",
    "code": "NSE:ICICIBANK",
    "ticker": "ICICIBANK.NS",
-   "index": false
+   "index": false,
+   "deliv": 33.46
   },
   {
    "close": 911.4,
@@ -1382,7 +1409,8 @@
    "name": "Indian Hotels Co.",
    "code": "NSE:INDHOTEL",
    "ticker": "INDHOTEL.NS",
-   "index": false
+   "index": false,
+   "deliv": 69.1
   },
   {
    "close": 1300.0,
@@ -1410,7 +1438,8 @@
    "name": "Info Edge (India)",
    "code": "NSE:NAUKRI",
    "ticker": "NAUKRI.NS",
-   "index": false
+   "index": false,
+   "deliv": 44.2
   },
   {
    "close": 2391.3,
@@ -1438,7 +1467,8 @@
    "name": "INOX India",
    "code": "NSE:INOXINDIA",
    "ticker": "INOXINDIA.NS",
-   "index": false
+   "index": false,
+   "deliv": 42.85
   },
   {
    "close": 5793.0,
@@ -1466,7 +1496,8 @@
    "name": "InterGlobe Aviation",
    "code": "NSE:INDIGO",
    "ticker": "INDIGO.NS",
-   "index": false
+   "index": false,
+   "deliv": 62.81
   },
   {
    "close": 289.45,
@@ -1494,7 +1525,8 @@
    "name": "Jain Resource Recycling",
    "code": "NSE:JAINREC",
    "ticker": "JAINREC.NS",
-   "index": false
+   "index": false,
+   "deliv": 39.51
   },
   {
    "close": 429.3,
@@ -1507,7 +1539,7 @@
    "atr": 11.74,
    "inv": 397.3,
    "target": 519.1,
-   "vol_ratio": 5.0,
+   "vol_ratio": 4.98,
    "vol_on": "last bar",
    "vol_ok": true,
    "w": {
@@ -1522,7 +1554,8 @@
    "name": "Jubilant Foodworks",
    "code": "NSE:JUBLFOOD",
    "ticker": "JUBLFOOD.NS",
-   "index": false
+   "index": false,
+   "deliv": 20.91
   },
   {
    "close": 4261.0,
@@ -1535,7 +1568,7 @@
    "atr": 63.29,
    "inv": 4091.1,
    "target": 4594.8,
-   "vol_ratio": 2.09,
+   "vol_ratio": 2.06,
    "vol_on": "breakout bar",
    "vol_ok": true,
    "w": {
@@ -1550,7 +1583,8 @@
    "name": "Larsen & Toubro",
    "code": "NSE:LT",
    "ticker": "LT.NS",
-   "index": false
+   "index": false,
+   "deliv": 53.05
   },
   {
    "close": 2826.5,
@@ -1563,7 +1597,7 @@
    "atr": 78.26,
    "inv": 2431.0,
    "target": 3467.8,
-   "vol_ratio": 0.76,
+   "vol_ratio": 0.75,
    "vol_on": "breakout bar",
    "vol_ok": false,
    "w": {
@@ -1578,7 +1612,8 @@
    "name": "Laurus Labs",
    "code": "NSE:LAURUSLABS",
    "ticker": "LAURUSLABS.NS",
-   "index": false
+   "index": false,
+   "deliv": 47.08
   },
   {
    "close": 416.25,
@@ -1591,7 +1626,7 @@
    "atr": 7.33,
    "inv": 401.0,
    "target": 450.05,
-   "vol_ratio": 0.35,
+   "vol_ratio": 0.33,
    "vol_on": "last bar",
    "vol_ok": false,
    "w": {
@@ -1606,7 +1641,8 @@
    "name": "Life Insurance Corporation of India",
    "code": "NSE:LICI",
    "ticker": "LICI.NS",
-   "index": false
+   "index": false,
+   "deliv": 60.92
   },
   {
    "close": 431.55,
@@ -1634,7 +1670,8 @@
    "name": "LT Foods",
    "code": "NSE:LTFOODS",
    "ticker": "LTFOODS.NS",
-   "index": false
+   "index": false,
+   "deliv": 21.71
   },
   {
    "close": 3523.2,
@@ -1647,7 +1684,7 @@
    "atr": 80.91,
    "inv": 3337.3,
    "target": 4035.4,
-   "vol_ratio": 1.16,
+   "vol_ratio": 1.12,
    "vol_on": "last bar",
    "vol_ok": false,
    "w": {
@@ -1662,7 +1699,8 @@
    "name": "Mahindra & Mahindra",
    "code": "NSE:M&M",
    "ticker": "M&M.NS",
-   "index": false
+   "index": false,
+   "deliv": 58.41
   },
   {
    "close": 2822.1,
@@ -1690,7 +1728,8 @@
    "name": "Mankind Pharma",
    "code": "NSE:MANKIND",
    "ticker": "MANKIND.NS",
-   "index": false
+   "index": false,
+   "deliv": 47.09
   },
   {
    "close": 955.0,
@@ -1718,7 +1757,8 @@
    "name": "Marico",
    "code": "NSE:MARICO",
    "ticker": "MARICO.NS",
-   "index": false
+   "index": false,
+   "deliv": 66.27
   },
   {
    "close": 1096.4,
@@ -1731,7 +1771,7 @@
    "atr": 30.94,
    "inv": 1051.9,
    "target": 1242.4,
-   "vol_ratio": 0.4,
+   "vol_ratio": 0.36,
    "vol_on": "last bar",
    "vol_ok": false,
    "w": {
@@ -1746,7 +1786,8 @@
    "name": "Max Healthcare Institute",
    "code": "NSE:MAXHEALTH",
    "ticker": "MAXHEALTH.NS",
-   "index": false
+   "index": false,
+   "deliv": 53.36
   },
   {
    "close": 797.55,
@@ -1774,7 +1815,8 @@
    "name": "Minda Corporation",
    "code": "NSE:MINDACORP",
    "ticker": "MINDACORP.NS",
-   "index": false
+   "index": false,
+   "deliv": 30.78
   },
   {
    "close": 42.86,
@@ -1802,7 +1844,8 @@
    "name": "Motherson Sumi Wiring India",
    "code": "NSE:MSUMI",
    "ticker": "MSUMI.NS",
-   "index": false
+   "index": false,
+   "deliv": 57.44
   },
   {
    "close": 1304.8,
@@ -1830,7 +1873,8 @@
    "name": "Motilal Oswal Financial Services",
    "code": "NSE:MOTILALOFS",
    "ticker": "MOTILALOFS.NS",
-   "index": false
+   "index": false,
+   "deliv": 43.49
   },
   {
    "close": 2524.8,
@@ -1843,7 +1887,7 @@
    "atr": 89.03,
    "inv": 2306.6,
    "target": 3019.4,
-   "vol_ratio": 3.75,
+   "vol_ratio": 3.68,
    "vol_on": "last bar",
    "vol_ok": true,
    "w": {
@@ -1858,7 +1902,8 @@
    "name": "MphasiS",
    "code": "NSE:MPHASIS",
    "ticker": "MPHASIS.NS",
-   "index": false
+   "index": false,
+   "deliv": 48.53
   },
   {
    "close": 2066.8,
@@ -1886,7 +1931,8 @@
    "name": "Narayana Hrudayalaya",
    "code": "NSE:NH",
    "ticker": "NH.NS",
-   "index": false
+   "index": false,
+   "deliv": 52.58
   },
   {
    "close": 821.2,
@@ -1914,7 +1960,8 @@
    "name": "NATCO Pharma",
    "code": "NSE:NATCOPHARM",
    "ticker": "NATCOPHARM.NS",
-   "index": false
+   "index": false,
+   "deliv": 50.47
   },
   {
    "close": 11776.0,
@@ -1927,7 +1974,7 @@
    "atr": 324.68,
    "inv": 9813.0,
    "target": 15954.0,
-   "vol_ratio": 0.85,
+   "vol_ratio": 0.82,
    "vol_on": "last bar",
    "vol_ok": false,
    "w": {
@@ -1942,7 +1989,8 @@
    "name": "Navin Fluorine International",
    "code": "NSE:NAVINFLUOR",
    "ticker": "NAVINFLUOR.NS",
-   "index": false
+   "index": false,
+   "deliv": 43.31
   },
   {
    "close": 23290.0,
@@ -1970,7 +2018,8 @@
    "name": "Neuland Laboratories",
    "code": "NSE:NEULANDLAB",
    "ticker": "NEULANDLAB.NS",
-   "index": false
+   "index": false,
+   "deliv": 59.11
   },
   {
    "close": 25900.6,
@@ -2098,7 +2147,8 @@
    "name": "Paradeep Phosphates",
    "code": "NSE:PARADEEP",
    "ticker": "PARADEEP.NS",
-   "index": false
+   "index": false,
+   "deliv": 22.99
   },
   {
    "close": 6406.5,
@@ -2111,7 +2161,7 @@
    "atr": 175.75,
    "inv": 6100.5,
    "target": 7123.5,
-   "vol_ratio": 0.87,
+   "vol_ratio": 0.83,
    "vol_on": "last bar",
    "vol_ok": false,
    "w": {
@@ -2126,7 +2176,8 @@
    "name": "Persistent Systems",
    "code": "NSE:PERSISTENT",
    "ticker": "PERSISTENT.NS",
-   "index": false
+   "index": false,
+   "deliv": 53.65
   },
   {
    "close": 330.9,
@@ -2139,7 +2190,7 @@
    "atr": 8.79,
    "inv": 321.3,
    "target": 366.3,
-   "vol_ratio": 1.94,
+   "vol_ratio": 1.76,
    "vol_on": "last bar",
    "vol_ok": true,
    "w": {
@@ -2154,7 +2205,8 @@
    "name": "Petronet LNG",
    "code": "NSE:PETRONET",
    "ticker": "PETRONET.NS",
-   "index": false
+   "index": false,
+   "deliv": 43.48
   },
   {
    "close": 145.32,
@@ -2182,7 +2234,8 @@
    "name": "Physicswallah",
    "code": "NSE:PWL",
    "ticker": "PWL.NS",
-   "index": false
+   "index": false,
+   "deliv": 38.95
   },
   {
    "close": 1636.0,
@@ -2210,7 +2263,8 @@
    "name": "Pidilite Industries",
    "code": "NSE:PIDILITIND",
    "ticker": "PIDILITIND.NS",
-   "index": false
+   "index": false,
+   "deliv": 70.03
   },
   {
    "close": 1661.6,
@@ -2223,7 +2277,7 @@
    "atr": 50.83,
    "inv": 1542.6,
    "target": 1870.8,
-   "vol_ratio": 6.49,
+   "vol_ratio": 6.5,
    "vol_on": "breakout bar",
    "vol_ok": true,
    "w": {
@@ -2238,7 +2292,8 @@
    "name": "Poly Medicure",
    "code": "NSE:POLYMED",
    "ticker": "POLYMED.NS",
-   "index": false
+   "index": false,
+   "deliv": 26.76
   },
   {
    "close": 525.35,
@@ -2266,7 +2321,8 @@
    "name": "Poonawalla Fincorp",
    "code": "NSE:POONAWALLA",
    "ticker": "POONAWALLA.NS",
-   "index": false
+   "index": false,
+   "deliv": 40.93
   },
   {
    "close": 3957.0,
@@ -2294,7 +2350,8 @@
    "name": "Privi Speciality Chemicals",
    "code": "NSE:PRIVISCL",
    "ticker": "PRIVISCL.NS",
-   "index": false
+   "index": false,
+   "deliv": 59.64
   },
   {
    "close": 416.5,
@@ -2322,7 +2379,8 @@
    "name": "RBL Bank",
    "code": "NSE:RBLBANK",
    "ticker": "RBLBANK.NS",
-   "index": false
+   "index": false,
+   "deliv": 41.98
   },
   {
    "close": 2051.2,
@@ -2350,7 +2408,8 @@
    "name": "Rubicon Research",
    "code": "NSE:RUBICON",
    "ticker": "RUBICON.NS",
-   "index": false
+   "index": false,
+   "deliv": 61.61
   },
   {
    "close": 3410.0,
@@ -2378,7 +2437,8 @@
    "name": "Siemens Energy India",
    "code": "NSE:ENRIN",
    "ticker": "ENRIN.NS",
-   "index": false
+   "index": false,
+   "deliv": 52.08
   },
   {
    "close": 999.0,
@@ -2391,7 +2451,7 @@
    "atr": 28.88,
    "inv": 846.75,
    "target": 1288.5,
-   "vol_ratio": 1.93,
+   "vol_ratio": 1.91,
    "vol_on": "breakout bar",
    "vol_ok": true,
    "w": {
@@ -2406,7 +2466,8 @@
    "name": "Sona BLW Precision Forgings",
    "code": "NSE:SONACOMS",
    "ticker": "SONACOMS.NS",
-   "index": false
+   "index": false,
+   "deliv": 39.88
   },
   {
    "close": 4737.9,
@@ -2434,7 +2495,8 @@
    "name": "SPR Auto Technologies",
    "code": "NSE:SHRIPISTON",
    "ticker": "SHRIPISTON.NS",
-   "index": false
+   "index": false,
+   "deliv": 21.08
   },
   {
    "close": 2042.6,
@@ -2462,7 +2524,8 @@
    "name": "Sun Pharmaceutical Industries",
    "code": "NSE:SUNPHARMA",
    "ticker": "SUNPHARMA.NS",
-   "index": false
+   "index": false,
+   "deliv": 49.43
   },
   {
    "close": 1825.9,
@@ -2490,7 +2553,8 @@
    "name": "Tata Communications",
    "code": "NSE:TATACOMM",
    "ticker": "TATACOMM.NS",
-   "index": false
+   "index": false,
+   "deliv": 32.8
   },
   {
    "close": 1144.4,
@@ -2518,7 +2582,8 @@
    "name": "Tata Consumer Products",
    "code": "NSE:TATACONSUM",
    "ticker": "TATACONSUM.NS",
-   "index": false
+   "index": false,
+   "deliv": 66.13
   },
   {
    "close": 958.35,
@@ -2531,7 +2596,7 @@
    "atr": 30.97,
    "inv": 886.5,
    "target": 1145.4,
-   "vol_ratio": 1.72,
+   "vol_ratio": 1.58,
    "vol_on": "last bar",
    "vol_ok": true,
    "w": {
@@ -2546,7 +2611,8 @@
    "name": "Tech Mahindra",
    "code": "NSE:TECHM",
    "ticker": "TECHM.NS",
-   "index": false
+   "index": false,
+   "deliv": 45.8
   },
   {
    "close": 495.75,
@@ -2574,7 +2640,8 @@
    "name": "Tenneco Clean Air India",
    "code": "NSE:TENNIND",
    "ticker": "TENNIND.NS",
-   "index": false
+   "index": false,
+   "deliv": 41.89
   },
   {
    "close": 5106.5,
@@ -2602,7 +2669,8 @@
    "name": "Torrent Pharmaceuticals",
    "code": "NSE:TORNTPHARM",
    "ticker": "TORNTPHARM.NS",
-   "index": false
+   "index": false,
+   "deliv": 69.17
   },
   {
    "close": 26.2,
@@ -2630,7 +2698,8 @@
    "name": "Trident",
    "code": "NSE:TRIDENT",
    "ticker": "TRIDENT.NS",
-   "index": false
+   "index": false,
+   "deliv": 12.67
   },
   {
    "close": 1307.5,
@@ -2658,7 +2727,8 @@
    "name": "United Breweries",
    "code": "NSE:UBL",
    "ticker": "UBL.NS",
-   "index": false
+   "index": false,
+   "deliv": 78.23
   },
   {
    "close": 1451.6,
@@ -2671,7 +2741,7 @@
    "atr": 42.93,
    "inv": 1353.0,
    "target": 1663.5,
-   "vol_ratio": 0.98,
+   "vol_ratio": 0.97,
    "vol_on": "last bar",
    "vol_ok": false,
    "w": {
@@ -2686,7 +2756,8 @@
    "name": "UNO Minda",
    "code": "NSE:UNOMINDA",
    "ticker": "UNOMINDA.NS",
-   "index": false
+   "index": false,
+   "deliv": 50.72
   },
   {
    "close": 532.15,
@@ -2714,7 +2785,8 @@
    "name": "Vardhman Textiles",
    "code": "NSE:VTL",
    "ticker": "VTL.NS",
-   "index": false
+   "index": false,
+   "deliv": 29.02
   },
   {
    "close": 1235.2,
@@ -2742,7 +2814,8 @@
    "name": "Voltas",
    "code": "NSE:VOLTAS",
    "ticker": "VOLTAS.NS",
-   "index": false
+   "index": false,
+   "deliv": 44.28
   },
   {
    "close": 291.1,
@@ -2770,7 +2843,8 @@
    "name": "Welspun Living",
    "code": "NSE:WELSPUNLIV",
    "ticker": "WELSPUNLIV.NS",
-   "index": false
+   "index": false,
+   "deliv": 18.37
   },
   {
    "close": 1264.5,
@@ -2798,7 +2872,8 @@
    "name": "Zydus Lifesciences",
    "code": "NSE:ZYDUSLIFE",
    "ticker": "ZYDUSLIFE.NS",
-   "index": false
+   "index": false,
+   "deliv": 51.42
   }
  ]
 }

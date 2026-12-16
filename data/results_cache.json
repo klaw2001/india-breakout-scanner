@@ -820,9 +820,9 @@
  },
  "ENRIN": {
   "quarter": "Q2 FY27",
-  "verdict": "NA",
-  "text": "result not found",
-  "checked": "2026-12-03",
+  "verdict": "Good",
+  "text": "Rev ₹3,453 Cr +30.5%, PAT ₹653 Cr +81.5% (standalone) YoY",
+  "checked": "2026-12-17",
   "source": "web search"
  },
  "ETERNAL": {
@@ -1481,6 +1481,13 @@
   "verdict": "Good",
   "text": "Rev ₹2,189 Cr +43%, PAT ₹143 Cr +69% YoY",
   "checked": "2026-12-11",
+  "source": "web search"
+ },
+ "MOTHERSON": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹38,280 Cr +27%, PAT ₹1,218 Cr +44% YoY",
+  "checked": "2026-12-17",
   "source": "web search"
  },
  "MOTILALOFS": {

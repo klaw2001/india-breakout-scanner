@@ -5,23 +5,23 @@
   "short": "Swing",
   "session_date": "2026-12-16",
   "session_label": "16 Dec 2026 (Wed)",
-  "generated_at": "2026-12-16T14:23:11Z",
-  "generated_ist": "16 Dec 2026 19:53 IST",
+  "generated_at": "2026-12-16T21:47:29Z",
+  "generated_ist": "17 Dec 2026 03:17 IST",
   "universe": "nifty500",
   "universe_size": 501,
   "indices": 12,
-  "scanned": 509,
-  "stale": 2,
+  "scanned": 497,
+  "stale": 14,
   "illiquid": 0,
   "nodata": 2,
   "errors": 0,
-  "filled_from_bhavcopy": 0,
+  "filled_from_bhavcopy": 497,
   "counts": {
-   "above": 32,
+   "above": 31,
    "on": 5,
    "near1": 22,
-   "near2": 13,
-   "far": 421,
+   "near2": 10,
+   "far": 413,
    "extended": 16
   },
   "vol_confirmed_above": 18,
@@ -48,8 +48,12 @@
    "universe nifty500: 501 symbols",
    "yahoo: 511 of 513 tickers returned data",
    "bhavcopy 2026-12-16: 3010 rows from nsearchives.nseindia.com",
+   "yahoo's latest NSE bar is 2026-12-15; session 2026-12-16 taken from the NSE bhavcopy",
    "stale BIRET.NS: last bar 2026-12-15 00:00:00",
-   "stale EMBASSY.NS: last bar 2026-12-15 00:00:00"
+   "stale EMBASSY.NS: last bar 2026-12-15 00:00:00",
+   "stale ^NSEI: last bar 2026-12-15 00:00:00",
+   "stale ^NSEBANK: last bar 2026-12-15 00:00:00",
+   "stale NIFTY_FIN_SERVICE.NS: last bar 2026-12-15 00:00:00"
   ]
  },
  "rows": [
@@ -1560,106 +1564,6 @@
    "ticker": "NEULANDLAB.NS",
    "index": false,
    "deliv": 47.59
-  },
-  {
-   "close": 25666.7,
-   "level": 26142.05,
-   "diff": -1.82,
-   "group": "near2",
-   "days": 0,
-   "kind": "overhead",
-   "level_date": "2026-12-08",
-   "atr": 313.05,
-   "inv": 25457.15,
-   "target": 27511.85,
-   "w": {
-    "level": 26341.2,
-    "above": false
-   },
-   "m": {
-    "level": 26277.35,
-    "above": false
-   },
-   "symbol": "NIFTY",
-   "name": "Nifty 50",
-   "code": "NSE:NIFTY",
-   "ticker": "^NSEI",
-   "index": true
-  },
-  {
-   "close": 28539.8,
-   "level": 28986.3,
-   "diff": -1.54,
-   "group": "near2",
-   "days": 0,
-   "kind": "overhead",
-   "level_date": "2026-11-23",
-   "atr": 489.11,
-   "inv": 27795.3,
-   "target": 31368.3,
-   "w": {
-    "level": 28986.3,
-    "above": false
-   },
-   "m": {
-    "level": 29179.1,
-    "above": false
-   },
-   "symbol": "CNXAUTO",
-   "name": "Nifty Auto",
-   "code": "NSE:CNXAUTO",
-   "ticker": "^CNXAUTO",
-   "index": true
-  },
-  {
-   "close": 28568.75,
-   "level": 29071.8,
-   "diff": -1.73,
-   "group": "near2",
-   "days": 0,
-   "kind": "overhead",
-   "level_date": "2026-12-08",
-   "atr": 414.46,
-   "inv": 28253.5,
-   "target": 30708.4,
-   "w": {
-    "level": 29168.8,
-    "above": false
-   },
-   "m": {
-    "level": 28562.5,
-    "above": true
-   },
-   "symbol": "FINNIFTY",
-   "name": "Nifty Financial Services",
-   "code": "NSE:FINNIFTY",
-   "ticker": "NIFTY_FIN_SERVICE.NS",
-   "index": true
-  },
-  {
-   "close": 30808.05,
-   "level": 30565.7,
-   "diff": 0.79,
-   "group": "above",
-   "days": 3,
-   "kind": "fresh",
-   "level_date": "2026-12-08",
-   "atr": 410.32,
-   "inv": 27987.5,
-   "target": 35722.1,
-   "w": {
-    "level": 29224.85,
-    "above": true
-   },
-   "m": {
-    "level": 23907.9,
-    "above": true
-   },
-   "symbol": "CNXPHARMA",
-   "name": "Nifty Pharma",
-   "code": "NSE:CNXPHARMA",
-   "ticker": "^CNXPHARMA",
-   "index": true
   },
   {
    "close": 152.0,

@@ -49,3 +49,14 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-15,day,LALPATHLAB,Dr. Lal PathLabs,on,10:45,2060.03,48,1957.03,cap 5%,2318.6,15:15,2045.18,square-off,-712.8,82.08,-794.88,-0.72
 2026-12-15,day,MARICO,Marico,on,10:45,945.47,105,915.2,invalidation,1058.05,15:15,953.37,square-off,829.5,82.66,746.84,0.84
 2026-12-15,day,BANKBARODA,Bank of Baroda,above,10:45,297.3,336,282.43,cap 5%,331.55,15:15,297.2,square-off,-33.6,82.63,-116.23,-0.03
+2026-12-16,day,MOTILALOFS,Motilal Oswal,above,10:45,1285.24,77,1259.0,breakout,1519.5,12:30,1258.37,stop,-2068.99,81.72,-2150.71,-2.09
+2026-12-16,day,LTTS,L&T Technology Services,above,10:45,4449.22,22,4347.4,breakout,5331.7,15:15,4501.55,square-off,1151.26,82.26,1069.0,1.18
+2026-12-16,day,NYKAA,Nykaa,above,10:45,375.69,266,366.7,breakout,436.6,15:15,375.11,square-off,-154.28,82.61,-236.89,-0.15
+2026-12-16,day,CAMPUS,Campus Activewear,above,10:45,207.91,480,197.52,cap 5%,236.11,15:15,207.9,square-off,-4.8,82.61,-87.41,-0.0
+2026-12-16,day,SANSERA,Sansera Engineering,above,10:45,5282.64,18,5148.0,breakout,5938.5,15:15,5265.47,square-off,-309.06,80.85,-389.91,-0.33
+2026-12-16,day,BHEL,BHEL,above,10:45,443.72,225,421.54,cap 5%,498.55,15:15,446.68,square-off,666.0,82.81,583.19,0.67
+2026-12-16,day,LALPATHLAB,Dr. Lal PathLabs,above,10:45,2065.63,48,1962.35,cap 5%,2318.6,15:15,2018.99,square-off,-2238.72,81.74,-2320.46,-2.26
+2026-12-16,day,MARICO,Marico,above,10:45,951.28,105,915.2,invalidation,1058.05,15:15,955.27,square-off,418.95,82.76,336.19,0.42
+2026-12-16,day,GULFOILLUB,Gulf Oil Lubricants,above,10:45,1107.75,90,1055.1,invalidation,1148.5,15:15,1104.65,square-off,-279.0,82.49,-361.49,-0.28
+2026-12-16,day,ASTRAMICRO,Astra Microwave,on,11:10,1792.7,55,1703.06,cap 5%,2506.4,15:15,1762.42,square-off,-1665.4,81.71,-1747.11,-1.69
+2026-12-16,day,INDOMIM,INDO-MIM,near1,12:30,1482.74,67,1408.6,cap 5%,1840.8,15:15,1451.87,square-off,-2068.29,81.85,-2150.14,-2.08

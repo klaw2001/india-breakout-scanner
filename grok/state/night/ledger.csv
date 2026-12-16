@@ -51,3 +51,14 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-15,night,CRAFTSMAN,Craftsman Automation,above,09:45,12929.46,7,12559.0,breakout,14793.0,15:15,12946.52,square-off,119.42,79.35,40.07,0.13
 2026-12-15,night,MARINE,Marine Electricals,above,09:50,463.23,215,449.7,breakout,645.35,15:15,470.66,square-off,1597.45,83.0,1514.45,1.6
 2026-12-15,night,MOTILALOFS,Motilal Oswal,above,11:05,1289.54,77,1259.0,breakout,1519.5,15:15,1306.45,square-off,1302.07,82.81,1219.26,1.31
+2026-12-16,night,MOTILALOFS,Motilal Oswal,above,09:20,1295.45,77,1259.0,breakout,1519.5,12:30,1258.37,stop,-2855.16,81.77,-2936.93,-2.86
+2026-12-16,night,MACPOWER,Macpower CNC,on,09:20,2586.39,38,2457.07,cap 5%,3646.0,15:15,2517.64,square-off,-2612.5,81.32,-2693.82,-2.66
+2026-12-16,night,INDOMIM,INDO-MIM,near1,09:20,1465.63,68,1392.35,cap 5%,1840.8,15:15,1451.87,square-off,-935.68,82.29,-1017.97,-0.94
+2026-12-16,night,LTTS,L&T Technology Services,above,09:20,4440.22,22,4347.4,breakout,5331.7,15:15,4501.55,square-off,1349.26,82.25,1267.01,1.38
+2026-12-16,night,NYKAA,Nykaa,above,09:20,375.84,266,366.7,breakout,436.6,15:15,375.11,square-off,-194.18,82.62,-276.8,-0.19
+2026-12-16,night,CAMPUS,Campus Activewear,near1,09:20,207.04,482,196.69,cap 5%,236.11,15:15,207.9,square-off,414.52,82.73,331.79,0.42
+2026-12-16,night,LALPATHLAB,Dr. Lal PathLabs,above,09:20,2057.93,48,1955.03,cap 5%,2318.6,15:15,2018.99,square-off,-1869.12,81.71,-1950.83,-1.89
+2026-12-16,night,MARICO,Marico,above,09:20,948.22,105,915.2,invalidation,1058.05,15:15,955.27,square-off,740.25,82.74,657.51,0.74
+2026-12-16,night,BHEL,BHEL,near1,09:20,447.32,223,424.96,cap 5%,498.55,15:15,446.68,square-off,-142.72,82.55,-225.27,-0.14
+2026-12-16,night,GULFOILLUB,Gulf Oil Lubricants,above,09:25,1123.36,89,1090.1,breakout,1148.5,15:15,1104.65,square-off,-1665.19,82.2,-1747.39,-1.67
+2026-12-16,night,SANSERA,Sansera Engineering,above,12:30,5291.14,18,5148.0,breakout,5938.5,15:15,5265.47,square-off,-462.06,80.86,-542.92,-0.49

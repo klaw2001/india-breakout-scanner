@@ -1,0 +1,2589 @@
+{
+ "meta": {
+  "scan": "swing",
+  "title": "India Swing Breakout Scan",
+  "short": "Swing",
+  "session_date": "2026-12-17",
+  "session_label": "17 Dec 2026 (Thu)",
+  "generated_at": "2026-12-17T14:23:03Z",
+  "generated_ist": "17 Dec 2026 19:53 IST",
+  "universe": "nifty500",
+  "universe_size": 501,
+  "indices": 12,
+  "scanned": 509,
+  "stale": 2,
+  "illiquid": 0,
+  "nodata": 2,
+  "errors": 0,
+  "filled_from_bhavcopy": 0,
+  "counts": {
+   "above": 44,
+   "on": 4,
+   "near1": 25,
+   "near2": 15,
+   "far": 406,
+   "extended": 15
+  },
+  "vol_confirmed_above": 26,
+  "bhavcopy": true,
+  "params": {
+   "bands": [
+    1.5,
+    2.0
+   ],
+   "on_tol": 0.1,
+   "max_ext": 5.0,
+   "vol_min": 1.5,
+   "vol_avg": 20,
+   "tf_word": "daily",
+   "pivot": [
+    5,
+    3
+   ],
+   "lookback": 120,
+   "recent": 5,
+   "r_multiple": 2.0
+  },
+  "log": [
+   "universe nifty500: 501 symbols",
+   "yahoo: 511 of 513 tickers returned data",
+   "bhavcopy 2026-12-17: 3016 rows from nsearchives.nseindia.com",
+   "stale BIRET.NS: last bar 2026-12-16 00:00:00",
+   "stale EMBASSY.NS: last bar 2026-12-16 00:00:00"
+  ]
+ },
+ "rows": [
+  {
+   "close": 1263.0,
+   "level": 1250.0,
+   "diff": 1.04,
+   "group": "above",
+   "days": 1,
+   "kind": "held",
+   "level_date": "2026-11-30",
+   "atr": 32.91,
+   "inv": 1191.5,
+   "target": 1367.0,
+   "vol_ratio": 0.99,
+   "vol_on": "breakout bar",
+   "vol_ok": false,
+   "w": {
+    "level": 1236.2,
+    "above": true
+   },
+   "m": {
+    "level": 1273.8,
+    "above": false
+   },
+   "symbol": "360ONE",
+   "name": "360 ONE WAM",
+   "code": "NSE:360ONE",
+   "ticker": "360ONE.NS",
+   "index": false,
+   "deliv": 57.17
+  },
+  {
+   "close": 7540.0,
+   "level": 7549.5,
+   "diff": -0.13,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-08",
+   "atr": 186.07,
+   "inv": 7288.0,
+   "target": 8072.5,
+   "vol_ratio": 2.7,
+   "vol_on": "last bar",
+   "vol_ok": true,
+   "w": {
+    "level": 7822.5,
+    "above": false
+   },
+   "m": {
+    "level": 7822.5,
+    "above": false
+   },
+   "symbol": "ABB",
+   "name": "ABB India",
+   "code": "NSE:ABB",
+   "ticker": "ABB.NS",
+   "index": false,
+   "deliv": 27.65
+  },
+  {
+   "close": 1342.6,
+   "level": 1368.0,
+   "diff": -1.86,
+   "group": "near2",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-01",
+   "atr": 34.46,
+   "inv": 1306.9,
+   "target": 1490.2,
+   "vol_ratio": 0.58,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 1268.0,
+    "above": true
+   },
+   "m": {
+    "level": 1389.0,
+    "above": false
+   },
+   "symbol": "ACE",
+   "name": "Action Construction Equipment",
+   "code": "NSE:ACE",
+   "ticker": "ACE.NS",
+   "index": false,
+   "deliv": 45.63
+  },
+  {
+   "close": 311.9,
+   "level": 317.9,
+   "diff": -1.89,
+   "group": "near2",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-07",
+   "atr": 10.24,
+   "inv": 274.06,
+   "target": 405.58,
+   "vol_ratio": 1.17,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 320.95,
+    "above": false
+   },
+   "m": {
+    "level": 320.95,
+    "above": false
+   },
+   "symbol": "AEGISVOPAK",
+   "name": "Aegis Vopak Terminals",
+   "code": "NSE:AEGISVOPAK",
+   "ticker": "AEGISVOPAK.NS",
+   "index": false,
+   "deliv": 49.63
+  },
+  {
+   "close": 1993.9,
+   "level": 1994.9,
+   "diff": -0.05,
+   "group": "on",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-09",
+   "atr": 70.1,
+   "inv": 1565.1,
+   "target": 2854.5,
+   "vol_ratio": 0.8,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 1814.1,
+    "above": true
+   },
+   "m": {
+    "level": 1209.0,
+    "above": true
+   },
+   "symbol": "AETHER",
+   "name": "Aether Industries",
+   "code": "NSE:AETHER",
+   "ticker": "AETHER.NS",
+   "index": false,
+   "deliv": 49.03
+  },
+  {
+   "close": 5219.5,
+   "level": 5308.5,
+   "diff": -1.68,
+   "group": "near2",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-11-30",
+   "atr": 100.32,
+   "inv": 5058.0,
+   "target": 5809.5,
+   "vol_ratio": 0.66,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 5466.5,
+    "above": false
+   },
+   "m": {
+    "level": 5882.5,
+    "above": false
+   },
+   "symbol": "ALKEM",
+   "name": "Alkem Laboratories",
+   "code": "NSE:ALKEM",
+   "ticker": "ALKEM.NS",
+   "index": false,
+   "deliv": 46.66
+  },
+  {
+   "close": 2505.0,
+   "level": 2478.4,
+   "diff": 1.07,
+   "group": "above",
+   "days": 1,
+   "kind": "fresh",
+   "level_date": "2026-12-01",
+   "atr": 37.26,
+   "inv": 2407.5,
+   "target": 2620.2,
+   "vol_ratio": 2.5,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 2268.4,
+    "above": true
+   },
+   "m": {
+    "level": 1660.7,
+    "above": true
+   },
+   "symbol": "ANANDRATHI",
+   "name": "Anand Rathi Wealth",
+   "code": "NSE:ANANDRATHI",
+   "ticker": "ANANDRATHI.NS",
+   "index": false,
+   "deliv": 42.72
+  },
+  {
+   "close": 398.6,
+   "level": 396.95,
+   "diff": 0.42,
+   "group": "above",
+   "days": 4,
+   "kind": "fresh",
+   "level_date": "2026-11-30",
+   "atr": 14.37,
+   "inv": 378.45,
+   "target": 433.95,
+   "vol_ratio": 1.97,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 360.45,
+    "above": true
+   },
+   "m": {
+    "level": 389.6,
+    "above": true
+   },
+   "symbol": "ANGELONE",
+   "name": "Angel One",
+   "code": "NSE:ANGELONE",
+   "ticker": "ANGELONE.NS",
+   "index": false,
+   "deliv": 39.6
+  },
+  {
+   "close": 1423.8,
+   "level": 1438.0,
+   "diff": -0.99,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-09",
+   "atr": 25.96,
+   "inv": 1263.7,
+   "target": 1786.6,
+   "vol_ratio": 0.62,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 1415.0,
+    "above": true
+   },
+   "m": {
+    "level": 1415.0,
+    "above": true
+   },
+   "symbol": "ANURAS",
+   "name": "Anupam Rasayan India",
+   "code": "NSE:ANURAS",
+   "ticker": "ANURAS.NS",
+   "index": false,
+   "deliv": 58.86
+  },
+  {
+   "close": 1670.0,
+   "level": 1675.0,
+   "diff": -0.3,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-02",
+   "atr": 53.26,
+   "inv": 1550.0,
+   "target": 1925.0,
+   "vol_ratio": 1.64,
+   "vol_on": "last bar",
+   "vol_ok": true,
+   "w": {
+    "level": 2281.0,
+    "above": false
+   },
+   "m": {
+    "level": 2301.4,
+    "above": false
+   },
+   "symbol": "APLAPOLLO",
+   "name": "APL Apollo Tubes",
+   "code": "NSE:APLAPOLLO",
+   "ticker": "APLAPOLLO.NS",
+   "index": false,
+   "deliv": 44.51
+  },
+  {
+   "close": 9575.5,
+   "level": 9410.0,
+   "diff": 1.76,
+   "group": "above",
+   "days": 4,
+   "kind": "fresh",
+   "level_date": "2026-11-23",
+   "atr": 167.11,
+   "inv": 8975.5,
+   "target": 10279.0,
+   "vol_ratio": 0.7,
+   "vol_on": "breakout bar",
+   "vol_ok": false,
+   "w": {
+    "level": 9070.5,
+    "above": true
+   },
+   "m": {
+    "level": 8099.5,
+    "above": true
+   },
+   "symbol": "APOLLOHOSP",
+   "name": "Apollo Hospitals Enterprise",
+   "code": "NSE:APOLLOHOSP",
+   "ticker": "APOLLOHOSP.NS",
+   "index": false,
+   "deliv": 46.41
+  },
+  {
+   "close": 442.25,
+   "level": 439.8,
+   "diff": 0.56,
+   "group": "above",
+   "days": 5,
+   "kind": "fresh",
+   "level_date": "2026-11-25",
+   "atr": 11.92,
+   "inv": 408.15,
+   "target": 503.1,
+   "vol_ratio": 5.06,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 438.45,
+    "above": true
+   },
+   "m": {
+    "level": 467.4,
+    "above": false
+   },
+   "symbol": "APOLLOTYRE",
+   "name": "Apollo Tyres",
+   "code": "NSE:APOLLOTYRE",
+   "ticker": "APOLLOTYRE.NS",
+   "index": false,
+   "deliv": 52.6
+  },
+  {
+   "close": 63579.75,
+   "level": 64708.75,
+   "diff": -1.74,
+   "group": "near2",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-08",
+   "atr": 966.94,
+   "inv": 62616.0,
+   "target": 68894.25,
+   "w": {
+    "level": 65193.4,
+    "above": false
+   },
+   "m": {
+    "level": 61764.85,
+    "above": true
+   },
+   "symbol": "BANKNIFTY",
+   "name": "Bank Nifty",
+   "code": "NSE:BANKNIFTY",
+   "ticker": "^NSEBANK",
+   "index": true
+  },
+  {
+   "close": 423.0,
+   "level": 428.8,
+   "diff": -1.35,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-03",
+   "atr": 9.27,
+   "inv": 402.2,
+   "target": 482.0,
+   "vol_ratio": 0.64,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 435.0,
+    "above": false
+   },
+   "m": {
+    "level": 473.45,
+    "above": false
+   },
+   "symbol": "BEL",
+   "name": "Bharat Electronics",
+   "code": "NSE:BEL",
+   "ticker": "BEL.NS",
+   "index": false,
+   "deliv": 48.64
+  },
+  {
+   "close": 455.7,
+   "level": 452.4,
+   "diff": 0.73,
+   "group": "above",
+   "days": 1,
+   "kind": "fresh",
+   "level_date": "2026-12-03",
+   "atr": 12.38,
+   "inv": 421.3,
+   "target": 514.6,
+   "vol_ratio": 1.42,
+   "vol_on": "breakout bar",
+   "vol_ok": false,
+   "w": {
+    "level": 446.5,
+    "above": true
+   },
+   "m": {
+    "level": 446.5,
+    "above": true
+   },
+   "symbol": "BHEL",
+   "name": "Bharat Heavy Electricals",
+   "code": "NSE:BHEL",
+   "ticker": "BHEL.NS",
+   "index": false,
+   "deliv": 27.49
+  },
+  {
+   "close": 430.0,
+   "level": 421.6,
+   "diff": 1.99,
+   "group": "above",
+   "days": 2,
+   "kind": "fresh",
+   "level_date": "2026-08-27",
+   "atr": 11.59,
+   "inv": 355.5,
+   "target": 553.8,
+   "vol_ratio": 1.24,
+   "vol_on": "breakout bar",
+   "vol_ok": false,
+   "w": {
+    "level": 440.4,
+    "above": false
+   },
+   "m": {
+    "level": 447.15,
+    "above": false
+   },
+   "symbol": "BIOCON",
+   "name": "Biocon",
+   "code": "NSE:BIOCON",
+   "ticker": "BIOCON.NS",
+   "index": false,
+   "deliv": 45.98
+  },
+  {
+   "close": 2113.4,
+   "level": 2103.9,
+   "diff": 0.45,
+   "group": "above",
+   "days": 1,
+   "kind": "fresh",
+   "level_date": "2026-12-11",
+   "atr": 55.46,
+   "inv": 2011.0,
+   "target": 2289.7,
+   "vol_ratio": 1.06,
+   "vol_on": "breakout bar",
+   "vol_ok": false,
+   "w": {
+    "level": 2597.5,
+    "above": false
+   },
+   "m": {
+    "level": 2990.0,
+    "above": false
+   },
+   "symbol": "CAPLIPOINT",
+   "name": "Caplin Point Laboratories",
+   "code": "NSE:CAPLIPOINT",
+   "ticker": "CAPLIPOINT.NS",
+   "index": false,
+   "deliv": 50.6
+  },
+  {
+   "close": 190.88,
+   "level": 194.39,
+   "diff": -1.81,
+   "group": "near2",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-11",
+   "atr": 2.35,
+   "inv": 188.1,
+   "target": 206.97,
+   "vol_ratio": 0.85,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 202.4,
+    "above": false
+   },
+   "m": {
+    "level": 203.4,
+    "above": false
+   },
+   "symbol": "CASTROLIND",
+   "name": "Castrol India",
+   "code": "NSE:CASTROLIND",
+   "ticker": "CASTROLIND.NS",
+   "index": false,
+   "deliv": 50.2
+  },
+  {
+   "close": 218.18,
+   "level": 218.45,
+   "diff": -0.12,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-03",
+   "atr": 9.56,
+   "inv": 176.67,
+   "target": 302.01,
+   "vol_ratio": 1.86,
+   "vol_on": "last bar",
+   "vol_ok": true,
+   "w": {
+    "level": 283.69,
+    "above": false
+   },
+   "m": {
+    "level": 283.69,
+    "above": false
+   },
+   "symbol": "CMPDI",
+   "name": "Central Mine Planning & Design Institute",
+   "code": "NSE:CMPDI",
+   "ticker": "CMPDI.NS",
+   "index": false,
+   "deliv": 19.02
+  },
+  {
+   "close": 1520.5,
+   "level": 1518.5,
+   "diff": 0.13,
+   "group": "above",
+   "days": 3,
+   "kind": "fresh",
+   "level_date": "2026-12-08",
+   "atr": 30.76,
+   "inv": 1429.5,
+   "target": 1696.5,
+   "vol_ratio": 0.94,
+   "vol_on": "breakout bar",
+   "vol_ok": false,
+   "w": {
+    "level": 1491.2,
+    "above": true
+   },
+   "m": {
+    "level": 1491.2,
+    "above": true
+   },
+   "symbol": "CIPLA",
+   "name": "Cipla",
+   "code": "NSE:CIPLA",
+   "ticker": "CIPLA.NS",
+   "index": false,
+   "deliv": 50.19
+  },
+  {
+   "close": 2258.0,
+   "level": 2185.6,
+   "diff": 3.31,
+   "group": "above",
+   "days": 9,
+   "kind": "held",
+   "level_date": "2026-11-25",
+   "atr": 63.71,
+   "inv": 1945.6,
+   "target": 2665.6,
+   "vol_ratio": 0.97,
+   "vol_on": "breakout bar",
+   "vol_ok": false,
+   "w": {
+    "level": 2021.2,
+    "above": true
+   },
+   "m": {
+    "level": 2005.36,
+    "above": true
+   },
+   "symbol": "COFORGE",
+   "name": "Coforge",
+   "code": "NSE:COFORGE",
+   "ticker": "COFORGE.NS",
+   "index": false,
+   "deliv": 46.92
+  },
+  {
+   "close": 2095.5,
+   "level": 2054.0,
+   "diff": 2.02,
+   "group": "above",
+   "days": 3,
+   "kind": "fresh",
+   "level_date": "2026-11-11",
+   "atr": 64.19,
+   "inv": 1893.9,
+   "target": 2374.2,
+   "vol_ratio": 3.36,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 2054.0,
+    "above": true
+   },
+   "m": {
+    "level": 2129.9,
+    "above": false
+   },
+   "symbol": "COROMANDEL",
+   "name": "Coromandel International",
+   "code": "NSE:COROMANDEL",
+   "ticker": "COROMANDEL.NS",
+   "index": false,
+   "deliv": 39.44
+  },
+  {
+   "close": 4025.0,
+   "level": 4013.8,
+   "diff": 0.28,
+   "group": "above",
+   "days": 1,
+   "kind": "fresh",
+   "level_date": "2026-12-04",
+   "atr": 80.77,
+   "inv": 3883.0,
+   "target": 4275.4,
+   "vol_ratio": 2.0,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 4838.9,
+    "above": false
+   },
+   "m": {
+    "level": 4872.0,
+    "above": false
+   },
+   "symbol": "CRISIL",
+   "name": "CRISIL",
+   "code": "NSE:CRISIL",
+   "ticker": "CRISIL.NS",
+   "index": false,
+   "deliv": 30.7
+  },
+  {
+   "close": 5068.0,
+   "level": 5000.0,
+   "diff": 1.36,
+   "group": "above",
+   "days": 2,
+   "kind": "fresh",
+   "level_date": "2026-08-21",
+   "atr": 219.95,
+   "inv": 4534.0,
+   "target": 5932.0,
+   "vol_ratio": 4.52,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 5000.0,
+    "above": true
+   },
+   "m": {
+    "level": 5000.0,
+    "above": true
+   },
+   "symbol": "DATAPATTNS",
+   "name": "Data Patterns (India)",
+   "code": "NSE:DATAPATTNS",
+   "ticker": "DATAPATTNS.NS",
+   "index": false,
+   "deliv": 12.78
+  },
+  {
+   "close": 1620.5,
+   "level": 1648.0,
+   "diff": -1.67,
+   "group": "near2",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-09",
+   "atr": 38.78,
+   "inv": 1572.5,
+   "target": 1799.0,
+   "vol_ratio": 1.07,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 1629.9,
+    "above": false
+   },
+   "m": {
+    "level": 1851.0,
+    "above": false
+   },
+   "symbol": "DEEPAKNTR",
+   "name": "Deepak Nitrite",
+   "code": "NSE:DEEPAKNTR",
+   "ticker": "DEEPAKNTR.NS",
+   "index": false,
+   "deliv": 52.07
+  },
+  {
+   "close": 475.4,
+   "level": 471.95,
+   "diff": 0.73,
+   "group": "above",
+   "days": 3,
+   "kind": "fresh",
+   "level_date": "2026-08-31",
+   "atr": 10.6,
+   "inv": 456.75,
+   "target": 502.35,
+   "vol_ratio": 1.73,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 524.0,
+    "above": false
+   },
+   "m": {
+    "level": 488.0,
+    "above": false
+   },
+   "symbol": "DELHIVERY",
+   "name": "Delhivery",
+   "code": "NSE:DELHIVERY",
+   "ticker": "DELHIVERY.NS",
+   "index": false,
+   "deliv": 54.04
+  },
+  {
+   "close": 12734.0,
+   "level": 12990.0,
+   "diff": -1.97,
+   "group": "near2",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-08",
+   "atr": 330.25,
+   "inv": 12333.0,
+   "target": 14304.0,
+   "vol_ratio": 0.85,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 11824.0,
+    "above": true
+   },
+   "m": {
+    "level": 7071.5,
+    "above": true
+   },
+   "symbol": "DIVISLAB",
+   "name": "Divi's Laboratories",
+   "code": "NSE:DIVISLAB",
+   "ticker": "DIVISLAB.NS",
+   "index": false,
+   "deliv": 58.01
+  },
+  {
+   "close": 807.05,
+   "level": 816.0,
+   "diff": -1.1,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-11-30",
+   "atr": 18.9,
+   "inv": 780.1,
+   "target": 887.8,
+   "vol_ratio": 0.53,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 715.0,
+    "above": true
+   },
+   "m": {
+    "level": 886.8,
+    "above": false
+   },
+   "symbol": "DLF",
+   "name": "DLF",
+   "code": "NSE:DLF",
+   "ticker": "DLF.NS",
+   "index": false,
+   "deliv": 45.77
+  },
+  {
+   "close": 2379.8,
+   "level": 2366.8,
+   "diff": 0.55,
+   "group": "above",
+   "days": 4,
+   "kind": "fresh",
+   "level_date": "2026-12-07",
+   "atr": 81.01,
+   "inv": 2227.6,
+   "target": 2645.2,
+   "vol_ratio": 2.04,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 2381.8,
+    "above": false
+   },
+   "m": {
+    "level": 2403.0,
+    "above": false
+   },
+   "symbol": "DOMS",
+   "name": "DOMS Industries",
+   "code": "NSE:DOMS",
+   "ticker": "DOMS.NS",
+   "index": false,
+   "deliv": 51.98
+  },
+  {
+   "close": 8356.0,
+   "level": 8360.0,
+   "diff": -0.05,
+   "group": "on",
+   "days": 3,
+   "kind": "fresh",
+   "level_date": "2026-11-25",
+   "atr": 172.32,
+   "inv": 7890.5,
+   "target": 9299.0,
+   "vol_ratio": 0.84,
+   "vol_on": "breakout bar",
+   "vol_ok": false,
+   "w": {
+    "level": 8230.0,
+    "above": true
+   },
+   "m": {
+    "level": 8230.0,
+    "above": true
+   },
+   "symbol": "EICHERMOT",
+   "name": "Eicher Motors",
+   "code": "NSE:EICHERMOT",
+   "ticker": "EICHERMOT.NS",
+   "index": false,
+   "deliv": 38.77
+  },
+  {
+   "close": 365.1,
+   "level": 364.7,
+   "diff": 0.11,
+   "group": "above",
+   "days": 4,
+   "kind": "fresh",
+   "level_date": "2026-12-01",
+   "atr": 14.5,
+   "inv": 342.35,
+   "target": 409.4,
+   "vol_ratio": 3.69,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 352.75,
+    "above": true
+   },
+   "m": {
+    "level": 352.75,
+    "above": true
+   },
+   "symbol": "EIHOTEL",
+   "name": "EIH",
+   "code": "NSE:EIHOTEL",
+   "ticker": "EIHOTEL.NS",
+   "index": false,
+   "deliv": 45.32
+  },
+  {
+   "close": 2914.3,
+   "level": 2780.0,
+   "diff": 4.83,
+   "group": "above",
+   "days": 4,
+   "kind": "fresh",
+   "level_date": "2026-09-21",
+   "atr": 106.79,
+   "inv": 2487.0,
+   "target": 3366.0,
+   "vol_ratio": 24.54,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 3072.0,
+    "above": false
+   },
+   "m": {
+    "level": 3061.3,
+    "above": false
+   },
+   "symbol": "ENDURANCE",
+   "name": "Endurance Technologies",
+   "code": "NSE:ENDURANCE",
+   "ticker": "ENDURANCE.NS",
+   "index": false,
+   "deliv": 54.8
+  },
+  {
+   "close": 894.7,
+   "level": 908.8,
+   "diff": -1.55,
+   "group": "near2",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-09-22",
+   "atr": 25.86,
+   "inv": 868.6,
+   "target": 989.2,
+   "vol_ratio": 0.43,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 992.7,
+    "above": false
+   },
+   "m": {
+    "level": 977.4,
+    "above": false
+   },
+   "symbol": "FORTIS",
+   "name": "Fortis Healthcare",
+   "code": "NSE:FORTIS",
+   "ticker": "FORTIS.NS",
+   "index": false,
+   "deliv": 36.62
+  },
+  {
+   "close": 379.1,
+   "level": 384.55,
+   "diff": -1.42,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-10",
+   "atr": 10.34,
+   "inv": 354.5,
+   "target": 444.65,
+   "vol_ratio": 0.93,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 349.55,
+    "above": true
+   },
+   "m": {
+    "level": 285.6,
+    "above": true
+   },
+   "symbol": "NYKAA",
+   "name": "FSN E-Commerce Ventures",
+   "code": "NSE:NYKAA",
+   "ticker": "NYKAA.NS",
+   "index": false,
+   "deliv": 55.3
+  },
+  {
+   "close": 1533.5,
+   "level": 1528.8,
+   "diff": 0.31,
+   "group": "above",
+   "days": 4,
+   "kind": "fresh",
+   "level_date": "2026-12-08",
+   "atr": 54.99,
+   "inv": 1475.9,
+   "target": 1634.6,
+   "vol_ratio": 1.61,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 1527.0,
+    "above": true
+   },
+   "m": {
+    "level": 1513.9,
+    "above": true
+   },
+   "symbol": "MEDANTA",
+   "name": "Global Health",
+   "code": "NSE:MEDANTA",
+   "ticker": "MEDANTA.NS",
+   "index": false,
+   "deliv": 54.13
+  },
+  {
+   "close": 849.75,
+   "level": 847.0,
+   "diff": 0.32,
+   "group": "above",
+   "days": 3,
+   "kind": "fresh",
+   "level_date": "2026-11-12",
+   "atr": 20.65,
+   "inv": 805.0,
+   "target": 931.0,
+   "vol_ratio": 1.86,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 859.7,
+    "above": false
+   },
+   "m": {
+    "level": 923.65,
+    "above": false
+   },
+   "symbol": "GRANULES",
+   "name": "Granules India",
+   "code": "NSE:GRANULES",
+   "ticker": "GRANULES.NS",
+   "index": false,
+   "deliv": 47.49
+  },
+  {
+   "close": 877.5,
+   "level": 877.95,
+   "diff": -0.05,
+   "group": "on",
+   "days": 2,
+   "kind": "fresh",
+   "level_date": "2026-12-08",
+   "atr": 16.21,
+   "inv": 848.0,
+   "target": 937.85,
+   "vol_ratio": 0.53,
+   "vol_on": "breakout bar",
+   "vol_ok": false,
+   "w": {
+    "level": 994.0,
+    "above": false
+   },
+   "m": {
+    "level": 1018.85,
+    "above": false
+   },
+   "symbol": "HDFCBANK",
+   "name": "HDFC Bank",
+   "code": "NSE:HDFCBANK",
+   "ticker": "HDFCBANK.NS",
+   "index": false,
+   "deliv": 43.61
+  },
+  {
+   "close": 604.0,
+   "level": 609.75,
+   "diff": -0.94,
+   "group": "near1",
+   "days": 0,
+   "kind": "lost",
+   "level_date": "2026-11-16",
+   "atr": 14.11,
+   "inv": 573.2,
+   "target": 682.85,
+   "vol_ratio": 0.68,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 605.0,
+    "above": false
+   },
+   "m": {
+    "level": 820.75,
+    "above": false
+   },
+   "symbol": "HDFCLIFE",
+   "name": "HDFC Life Insurance Company",
+   "code": "NSE:HDFCLIFE",
+   "ticker": "HDFCLIFE.NS",
+   "index": false,
+   "deliv": 39.84
+  },
+  {
+   "close": 558.85,
+   "level": 554.95,
+   "diff": 0.7,
+   "group": "above",
+   "days": 1,
+   "kind": "fresh",
+   "level_date": "2026-11-25",
+   "atr": 19.9,
+   "inv": 522.6,
+   "target": 619.65,
+   "vol_ratio": 14.17,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 509.8,
+    "above": true
+   },
+   "m": {
+    "level": 547.0,
+    "above": true
+   },
+   "symbol": "HONASA",
+   "name": "Honasa Consumer",
+   "code": "NSE:HONASA",
+   "ticker": "HONASA.NS",
+   "index": false,
+   "deliv": 19.95
+  },
+  {
+   "close": 1659.5,
+   "level": 1681.6,
+   "diff": -1.31,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-08",
+   "atr": 33.91,
+   "inv": 1630.7,
+   "target": 1783.4,
+   "vol_ratio": 0.97,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 1480.0,
+    "above": true
+   },
+   "m": {
+    "level": 1500.0,
+    "above": true
+   },
+   "symbol": "ICICIBANK",
+   "name": "ICICI Bank",
+   "code": "NSE:ICICIBANK",
+   "ticker": "ICICIBANK.NS",
+   "index": false,
+   "deliv": 32.0
+  },
+  {
+   "close": 985.7,
+   "level": 1004.6,
+   "diff": -1.88,
+   "group": "near2",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-11-23",
+   "atr": 27.15,
+   "inv": 895.4,
+   "target": 1223.0,
+   "vol_ratio": 0.5,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 1004.6,
+    "above": false
+   },
+   "m": {
+    "level": 1077.85,
+    "above": false
+   },
+   "symbol": "INDUSINDBK",
+   "name": "IndusInd Bank",
+   "code": "NSE:INDUSINDBK",
+   "ticker": "INDUSINDBK.NS",
+   "index": false,
+   "deliv": 43.41
+  },
+  {
+   "close": 5710.0,
+   "level": 5765.0,
+   "diff": -0.95,
+   "group": "near1",
+   "days": 0,
+   "kind": "lost",
+   "level_date": "2026-11-25",
+   "atr": 123.19,
+   "inv": 5429.0,
+   "target": 6437.0,
+   "vol_ratio": 1.07,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 5508.0,
+    "above": true
+   },
+   "m": {
+    "level": 5970.0,
+    "above": false
+   },
+   "symbol": "INDIGO",
+   "name": "InterGlobe Aviation",
+   "code": "NSE:INDIGO",
+   "ticker": "INDIGO.NS",
+   "index": false,
+   "deliv": 42.71
+  },
+  {
+   "close": 1883.9,
+   "level": 1865.0,
+   "diff": 1.01,
+   "group": "above",
+   "days": 1,
+   "kind": "fresh",
+   "level_date": "2026-12-04",
+   "atr": 57.2,
+   "inv": 1458.4,
+   "target": 2678.2,
+   "vol_ratio": 1.27,
+   "vol_on": "breakout bar",
+   "vol_ok": false,
+   "w": {
+    "level": 2012.0,
+    "above": false
+   },
+   "m": {
+    "level": 2038.0,
+    "above": false
+   },
+   "symbol": "IPCALAB",
+   "name": "Ipca Laboratories",
+   "code": "NSE:IPCALAB",
+   "ticker": "IPCALAB.NS",
+   "index": false,
+   "deliv": 56.82
+  },
+  {
+   "close": 204.86,
+   "level": 205.9,
+   "diff": -0.51,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-01",
+   "atr": 6.46,
+   "inv": 172.51,
+   "target": 272.68,
+   "vol_ratio": 0.67,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 201.0,
+    "above": true
+   },
+   "m": {
+    "level": 261.62,
+    "above": false
+   },
+   "symbol": "ITCHOTELS",
+   "name": "ITC Hotels",
+   "code": "NSE:ITCHOTELS",
+   "ticker": "ITCHOTELS.NS",
+   "index": false,
+   "deliv": 60.44
+  },
+  {
+   "close": 1258.2,
+   "level": 1247.3,
+   "diff": 0.87,
+   "group": "above",
+   "days": 4,
+   "kind": "fresh",
+   "level_date": "2026-11-17",
+   "atr": 39.72,
+   "inv": 1176.6,
+   "target": 1388.7,
+   "vol_ratio": 0.92,
+   "vol_on": "breakout bar",
+   "vol_ok": false,
+   "w": {
+    "level": 1247.3,
+    "above": true
+   },
+   "m": {
+    "level": 1334.0,
+    "above": false
+   },
+   "symbol": "KPRMILL",
+   "name": "K.P.R. Mill",
+   "code": "NSE:KPRMILL",
+   "ticker": "KPRMILL.NS",
+   "index": false,
+   "deliv": 53.95
+  },
+  {
+   "close": 995.45,
+   "level": 1007.95,
+   "diff": -1.24,
+   "group": "near1",
+   "days": 0,
+   "kind": "lost",
+   "level_date": "2026-11-30",
+   "atr": 30.55,
+   "inv": 956.0,
+   "target": 1111.85,
+   "vol_ratio": 1.19,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 992.4,
+    "above": true
+   },
+   "m": {
+    "level": 992.4,
+    "above": true
+   },
+   "symbol": "KFINTECH",
+   "name": "Kfin Technologies",
+   "code": "NSE:KFINTECH",
+   "ticker": "KFINTECH.NS",
+   "index": false,
+   "deliv": 49.42
+  },
+  {
+   "close": 4290.0,
+   "level": 4272.3,
+   "diff": 0.41,
+   "group": "above",
+   "days": 2,
+   "kind": "fresh",
+   "level_date": "2026-06-25",
+   "atr": 66.95,
+   "inv": 4080.0,
+   "target": 4656.9,
+   "vol_ratio": 2.33,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 4272.3,
+    "above": true
+   },
+   "m": {
+    "level": 4272.3,
+    "above": true
+   },
+   "symbol": "LT",
+   "name": "Larsen & Toubro",
+   "code": "NSE:LT",
+   "ticker": "LT.NS",
+   "index": false,
+   "deliv": 56.29
+  },
+  {
+   "close": 2745.0,
+   "level": 2776.6,
+   "diff": -1.14,
+   "group": "near1",
+   "days": 0,
+   "kind": "lost",
+   "level_date": "2026-12-08",
+   "atr": 90.22,
+   "inv": 2431.0,
+   "target": 3467.8,
+   "vol_ratio": 0.95,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 1141.0,
+    "above": true
+   },
+   "m": {
+    "level": 1141.0,
+    "above": true
+   },
+   "symbol": "LAURUSLABS",
+   "name": "Laurus Labs",
+   "code": "NSE:LAURUSLABS",
+   "ticker": "LAURUSLABS.NS",
+   "index": false,
+   "deliv": 41.38
+  },
+  {
+   "close": 413.9,
+   "level": 417.35,
+   "diff": -0.83,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-11-05",
+   "atr": 6.91,
+   "inv": 401.2,
+   "target": 449.65,
+   "vol_ratio": 0.31,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 417.35,
+    "above": false
+   },
+   "m": {
+    "level": 450.2,
+    "above": false
+   },
+   "symbol": "LICI",
+   "name": "Life Insurance Corporation of India",
+   "code": "NSE:LICI",
+   "ticker": "LICI.NS",
+   "index": false,
+   "deliv": 67.28
+  },
+  {
+   "close": 433.7,
+   "level": 438.8,
+   "diff": -1.16,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-11-12",
+   "atr": 11.25,
+   "inv": 400.05,
+   "target": 516.3,
+   "vol_ratio": 0.21,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 461.35,
+    "above": false
+   },
+   "m": {
+    "level": 471.95,
+    "above": false
+   },
+   "symbol": "LTFOODS",
+   "name": "LT Foods",
+   "code": "NSE:LTFOODS",
+   "ticker": "LTFOODS.NS",
+   "index": false,
+   "deliv": 46.8
+  },
+  {
+   "close": 2202.1,
+   "level": 2164.9,
+   "diff": 1.72,
+   "group": "above",
+   "days": 1,
+   "kind": "fresh",
+   "level_date": "2026-12-01",
+   "atr": 50.05,
+   "inv": 2080.0,
+   "target": 2334.7,
+   "vol_ratio": 1.93,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 2529.5,
+    "above": false
+   },
+   "m": {
+    "level": 2529.5,
+    "above": false
+   },
+   "symbol": "LUPIN",
+   "name": "Lupin",
+   "code": "NSE:LUPIN",
+   "ticker": "LUPIN.NS",
+   "index": false,
+   "deliv": 39.54
+  },
+  {
+   "close": 2810.7,
+   "level": 2789.7,
+   "diff": 0.75,
+   "group": "above",
+   "days": 4,
+   "kind": "fresh",
+   "level_date": "2026-12-08",
+   "atr": 53.15,
+   "inv": 2728.1,
+   "target": 2912.9,
+   "vol_ratio": 1.28,
+   "vol_on": "breakout bar",
+   "vol_ok": false,
+   "w": {
+    "level": 2642.0,
+    "above": true
+   },
+   "m": {
+    "level": 3054.8,
+    "above": false
+   },
+   "symbol": "MANKIND",
+   "name": "Mankind Pharma",
+   "code": "NSE:MANKIND",
+   "ticker": "MANKIND.NS",
+   "index": false,
+   "deliv": 58.1
+  },
+  {
+   "close": 957.35,
+   "level": 925.0,
+   "diff": 3.5,
+   "group": "above",
+   "days": 11,
+   "kind": "held",
+   "level_date": "2026-11-11",
+   "atr": 18.04,
+   "inv": 923.2,
+   "target": 928.6,
+   "vol_ratio": 0.69,
+   "vol_on": "breakout bar",
+   "vol_ok": false,
+   "w": {
+    "level": 889.1,
+    "above": true
+   },
+   "m": {
+    "level": 889.1,
+    "above": true
+   },
+   "symbol": "MARICO",
+   "name": "Marico",
+   "code": "NSE:MARICO",
+   "ticker": "MARICO.NS",
+   "index": false,
+   "deliv": 65.19
+  },
+  {
+   "close": 1127.0,
+   "level": 1115.4,
+   "diff": 1.04,
+   "group": "above",
+   "days": 1,
+   "kind": "fresh",
+   "level_date": "2026-12-04",
+   "atr": 30.48,
+   "inv": 1051.9,
+   "target": 1242.4,
+   "vol_ratio": 0.9,
+   "vol_on": "breakout bar",
+   "vol_ok": false,
+   "w": {
+    "level": 1167.9,
+    "above": false
+   },
+   "m": {
+    "level": 1167.9,
+    "above": false
+   },
+   "symbol": "MAXHEALTH",
+   "name": "Max Healthcare Institute",
+   "code": "NSE:MAXHEALTH",
+   "ticker": "MAXHEALTH.NS",
+   "index": false,
+   "deliv": 50.06
+  },
+  {
+   "close": 801.3,
+   "level": 769.0,
+   "diff": 4.2,
+   "group": "above",
+   "days": 4,
+   "kind": "fresh",
+   "level_date": "2026-08-14",
+   "atr": 27.6,
+   "inv": 696.0,
+   "target": 915.0,
+   "vol_ratio": 25.36,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 769.0,
+    "above": true
+   },
+   "m": {
+    "level": 769.0,
+    "above": true
+   },
+   "symbol": "MINDACORP",
+   "name": "Minda Corporation",
+   "code": "NSE:MINDACORP",
+   "ticker": "MINDACORP.NS",
+   "index": false,
+   "deliv": 41.23
+  },
+  {
+   "close": 42.56,
+   "level": 43.0,
+   "diff": -1.02,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-11-23",
+   "atr": 1.17,
+   "inv": 39.39,
+   "target": 50.22,
+   "vol_ratio": 0.71,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 43.0,
+    "above": false
+   },
+   "m": {
+    "level": 42.22,
+    "above": true
+   },
+   "symbol": "MSUMI",
+   "name": "Motherson Sumi Wiring India",
+   "code": "NSE:MSUMI",
+   "ticker": "MSUMI.NS",
+   "index": false,
+   "deliv": 43.71
+  },
+  {
+   "close": 1286.7,
+   "level": 1277.8,
+   "diff": 0.7,
+   "group": "above",
+   "days": 1,
+   "kind": "held",
+   "level_date": "2026-11-17",
+   "atr": 44.53,
+   "inv": 1200.7,
+   "target": 1432.0,
+   "vol_ratio": 2.06,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 1277.8,
+    "above": true
+   },
+   "m": {
+    "level": 1298.5,
+    "above": false
+   },
+   "symbol": "MOTILALOFS",
+   "name": "Motilal Oswal Financial Services",
+   "code": "NSE:MOTILALOFS",
+   "ticker": "MOTILALOFS.NS",
+   "index": false,
+   "deliv": 42.07
+  },
+  {
+   "close": 7114.5,
+   "level": 7244.5,
+   "diff": -1.79,
+   "group": "near2",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-10",
+   "atr": 309.25,
+   "inv": 6802.5,
+   "target": 8128.5,
+   "vol_ratio": 0.78,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 7945.0,
+    "above": false
+   },
+   "m": {
+    "level": 8714.0,
+    "above": false
+   },
+   "symbol": "MTARTECH",
+   "name": "MTAR Technologies",
+   "code": "NSE:MTARTECH",
+   "ticker": "MTARTECH.NS",
+   "index": false,
+   "deliv": 54.92
+  },
+  {
+   "close": 2076.6,
+   "level": 2092.9,
+   "diff": -0.78,
+   "group": "near1",
+   "days": 0,
+   "kind": "lost",
+   "level_date": "2026-07-29",
+   "atr": 48.3,
+   "inv": 1949.0,
+   "target": 2380.7,
+   "vol_ratio": 0.64,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 2049.5,
+    "above": true
+   },
+   "m": {
+    "level": 2092.9,
+    "above": false
+   },
+   "symbol": "NH",
+   "name": "Narayana Hrudayalaya",
+   "code": "NSE:NH",
+   "ticker": "NH.NS",
+   "index": false,
+   "deliv": 50.73
+  },
+  {
+   "close": 835.25,
+   "level": 850.86,
+   "diff": -1.84,
+   "group": "near2",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-09-28",
+   "atr": 19.62,
+   "inv": 805.0,
+   "target": 942.59,
+   "vol_ratio": 0.58,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 850.86,
+    "above": false
+   },
+   "m": {
+    "level": 1226.8,
+    "above": false
+   },
+   "symbol": "NATCOPHARM",
+   "name": "NATCO Pharma",
+   "code": "NSE:NATCOPHARM",
+   "ticker": "NATCOPHARM.NS",
+   "index": false,
+   "deliv": 51.45
+  },
+  {
+   "close": 11959.0,
+   "level": 11860.0,
+   "diff": 0.83,
+   "group": "above",
+   "days": 1,
+   "kind": "fresh",
+   "level_date": "2026-12-09",
+   "atr": 321.43,
+   "inv": 9813.0,
+   "target": 15954.0,
+   "vol_ratio": 0.67,
+   "vol_on": "breakout bar",
+   "vol_ok": false,
+   "w": {
+    "level": 8949.5,
+    "above": true
+   },
+   "m": {
+    "level": 5444.0,
+    "above": true
+   },
+   "symbol": "NAVINFLUOR",
+   "name": "Navin Fluorine International",
+   "code": "NSE:NAVINFLUOR",
+   "ticker": "NAVINFLUOR.NS",
+   "index": false,
+   "deliv": 47.12
+  },
+  {
+   "close": 22950.0,
+   "level": 22670.0,
+   "diff": 1.24,
+   "group": "above",
+   "days": 4,
+   "kind": "fresh",
+   "level_date": "2026-12-07",
+   "atr": 690.29,
+   "inv": 21305.0,
+   "target": 25400.0,
+   "vol_ratio": 2.61,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 23881.0,
+    "above": false
+   },
+   "m": {
+    "level": 24225.0,
+    "above": false
+   },
+   "symbol": "NEULANDLAB",
+   "name": "Neuland Laboratories",
+   "code": "NSE:NEULANDLAB",
+   "ticker": "NEULANDLAB.NS",
+   "index": false,
+   "deliv": 38.25
+  },
+  {
+   "close": 25660.25,
+   "level": 26142.05,
+   "diff": -1.84,
+   "group": "near2",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-08",
+   "atr": 304.51,
+   "inv": 25549.9,
+   "target": 27326.35,
+   "w": {
+    "level": 26341.2,
+    "above": false
+   },
+   "m": {
+    "level": 26277.35,
+    "above": false
+   },
+   "symbol": "NIFTY",
+   "name": "Nifty 50",
+   "code": "NSE:NIFTY",
+   "ticker": "^NSEI",
+   "index": true
+  },
+  {
+   "close": 28436.25,
+   "level": 28986.3,
+   "diff": -1.9,
+   "group": "near2",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-11-23",
+   "atr": 482.12,
+   "inv": 27991.4,
+   "target": 30976.1,
+   "w": {
+    "level": 28986.3,
+    "above": false
+   },
+   "m": {
+    "level": 29179.1,
+    "above": false
+   },
+   "symbol": "CNXAUTO",
+   "name": "Nifty Auto",
+   "code": "NSE:CNXAUTO",
+   "ticker": "^CNXAUTO",
+   "index": true
+  },
+  {
+   "close": 28552.8,
+   "level": 29071.8,
+   "diff": -1.79,
+   "group": "near2",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-08",
+   "atr": 402.76,
+   "inv": 28318.5,
+   "target": 30578.4,
+   "w": {
+    "level": 29168.8,
+    "above": false
+   },
+   "m": {
+    "level": 28562.5,
+    "above": false
+   },
+   "symbol": "FINNIFTY",
+   "name": "Nifty Financial Services",
+   "code": "NSE:FINNIFTY",
+   "ticker": "NIFTY_FIN_SERVICE.NS",
+   "index": true
+  },
+  {
+   "close": 31231.5,
+   "level": 30565.7,
+   "diff": 2.18,
+   "group": "above",
+   "days": 4,
+   "kind": "fresh",
+   "level_date": "2026-12-08",
+   "atr": 434.2,
+   "inv": 30040.15,
+   "target": 31616.8,
+   "w": {
+    "level": 29224.85,
+    "above": true
+   },
+   "m": {
+    "level": 23907.9,
+    "above": true
+   },
+   "symbol": "CNXPHARMA",
+   "name": "Nifty Pharma",
+   "code": "NSE:CNXPHARMA",
+   "ticker": "^CNXPHARMA",
+   "index": true
+  },
+  {
+   "close": 153.65,
+   "level": 149.3,
+   "diff": 2.91,
+   "group": "above",
+   "days": 2,
+   "kind": "fresh",
+   "level_date": "2026-11-11",
+   "atr": 5.59,
+   "inv": 136.0,
+   "target": 175.9,
+   "vol_ratio": 3.87,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 149.3,
+    "above": true
+   },
+   "m": {
+    "level": 168.0,
+    "above": false
+   },
+   "symbol": "PARADEEP",
+   "name": "Paradeep Phosphates",
+   "code": "NSE:PARADEEP",
+   "ticker": "PARADEEP.NS",
+   "index": false,
+   "deliv": 23.97
+  },
+  {
+   "close": 266.0,
+   "level": 253.9,
+   "diff": 4.77,
+   "group": "above",
+   "days": 7,
+   "kind": "held",
+   "level_date": "2026-11-16",
+   "atr": 8.52,
+   "inv": 220.47,
+   "target": 320.76,
+   "vol_ratio": 1.0,
+   "vol_on": "breakout bar",
+   "vol_ok": false,
+   "w": {
+    "level": 231.93,
+    "above": true
+   },
+   "m": {
+    "level": 240.95,
+    "above": true
+   },
+   "symbol": "PPLPHARMA",
+   "name": "Piramal Pharma",
+   "code": "NSE:PPLPHARMA",
+   "ticker": "PPLPHARMA.NS",
+   "index": false,
+   "deliv": 40.71
+  },
+  {
+   "close": 1733.5,
+   "level": 1705.6,
+   "diff": 1.64,
+   "group": "above",
+   "days": 1,
+   "kind": "fresh",
+   "level_date": "2026-11-12",
+   "atr": 57.96,
+   "inv": 1525.1,
+   "target": 2066.6,
+   "vol_ratio": 1.06,
+   "vol_on": "breakout bar",
+   "vol_ok": false,
+   "w": {
+    "level": 1705.6,
+    "above": true
+   },
+   "m": {
+    "level": 1913.7,
+    "above": false
+   },
+   "symbol": "POLYMED",
+   "name": "Poly Medicure",
+   "code": "NSE:POLYMED",
+   "ticker": "POLYMED.NS",
+   "index": false,
+   "deliv": 27.61
+  },
+  {
+   "close": 536.15,
+   "level": 532.3,
+   "diff": 0.72,
+   "group": "above",
+   "days": 1,
+   "kind": "fresh",
+   "level_date": "2026-11-25",
+   "atr": 14.82,
+   "inv": 488.35,
+   "target": 620.2,
+   "vol_ratio": 1.15,
+   "vol_on": "breakout bar",
+   "vol_ok": false,
+   "w": {
+    "level": 532.3,
+    "above": true
+   },
+   "m": {
+    "level": 519.7,
+    "above": true
+   },
+   "symbol": "POONAWALLA",
+   "name": "Poonawalla Fincorp",
+   "code": "NSE:POONAWALLA",
+   "ticker": "POONAWALLA.NS",
+   "index": false,
+   "deliv": 40.96
+  },
+  {
+   "close": 3908.2,
+   "level": 3925.0,
+   "diff": -0.43,
+   "group": "near1",
+   "days": 0,
+   "kind": "lost",
+   "level_date": "2026-12-08",
+   "atr": 84.0,
+   "inv": 3320.0,
+   "target": 5135.0,
+   "vol_ratio": 0.72,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 3785.3,
+    "above": true
+   },
+   "m": {
+    "level": 3785.3,
+    "above": true
+   },
+   "symbol": "PRIVISCL",
+   "name": "Privi Speciality Chemicals",
+   "code": "NSE:PRIVISCL",
+   "ticker": "PRIVISCL.NS",
+   "index": false,
+   "deliv": 67.76
+  },
+  {
+   "close": 1740.1,
+   "level": 1718.7,
+   "diff": 1.25,
+   "group": "above",
+   "days": 2,
+   "kind": "fresh",
+   "level_date": "2026-12-07",
+   "atr": 51.16,
+   "inv": 1633.8,
+   "target": 1888.5,
+   "vol_ratio": 1.65,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 1747.0,
+    "above": false
+   },
+   "m": {
+    "level": 1748.0,
+    "above": false
+   },
+   "symbol": "PVRINOX",
+   "name": "PVR INOX",
+   "code": "NSE:PVRINOX",
+   "ticker": "PVRINOX.NS",
+   "index": false,
+   "deliv": 50.13
+  },
+  {
+   "close": 415.3,
+   "level": 419.9,
+   "diff": -1.1,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-10-05",
+   "atr": 12.12,
+   "inv": 384.3,
+   "target": 491.1,
+   "vol_ratio": 0.88,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 429.6,
+    "above": false
+   },
+   "m": {
+    "level": 429.6,
+    "above": false
+   },
+   "symbol": "RBLBANK",
+   "name": "RBL Bank",
+   "code": "NSE:RBLBANK",
+   "ticker": "RBLBANK.NS",
+   "index": false,
+   "deliv": 38.55
+  },
+  {
+   "close": 3807.0,
+   "level": 3792.2,
+   "diff": 0.39,
+   "group": "above",
+   "days": 1,
+   "kind": "fresh",
+   "level_date": "2026-12-03",
+   "atr": 99.53,
+   "inv": 3601.1,
+   "target": 4174.4,
+   "vol_ratio": 13.24,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 3752.9,
+    "above": true
+   },
+   "m": {
+    "level": 4149.4,
+    "above": false
+   },
+   "symbol": "SIEMENS",
+   "name": "Siemens",
+   "code": "NSE:SIEMENS",
+   "ticker": "SIEMENS.NS",
+   "index": false,
+   "deliv": 12.02
+  },
+  {
+   "close": 3444.0,
+   "level": 3479.0,
+   "diff": -1.01,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-03",
+   "atr": 116.32,
+   "inv": 2895.5,
+   "target": 4646.0,
+   "vol_ratio": 0.79,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 3408.9,
+    "above": true
+   },
+   "m": {
+    "level": 3968.0,
+    "above": false
+   },
+   "symbol": "ENRIN",
+   "name": "Siemens Energy India",
+   "code": "NSE:ENRIN",
+   "ticker": "ENRIN.NS",
+   "index": false,
+   "deliv": 26.99
+  },
+  {
+   "close": 1005.0,
+   "level": 994.0,
+   "diff": 1.11,
+   "group": "above",
+   "days": 3,
+   "kind": "fresh",
+   "level_date": "2026-12-07",
+   "atr": 27.49,
+   "inv": 964.95,
+   "target": 1052.1,
+   "vol_ratio": 1.91,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 934.9,
+    "above": true
+   },
+   "m": {
+    "level": 768.65,
+    "above": true
+   },
+   "symbol": "SONACOMS",
+   "name": "Sona BLW Precision Forgings",
+   "code": "NSE:SONACOMS",
+   "ticker": "SONACOMS.NS",
+   "index": false,
+   "deliv": 54.7
+  },
+  {
+   "close": 4490.2,
+   "level": 4412.0,
+   "diff": 1.77,
+   "group": "above",
+   "days": 3,
+   "kind": "fresh",
+   "level_date": "2026-12-01",
+   "atr": 169.66,
+   "inv": 4104.0,
+   "target": 5028.0,
+   "vol_ratio": 11.25,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 4785.8,
+    "above": false
+   },
+   "m": {
+    "level": 4843.0,
+    "above": false
+   },
+   "symbol": "SHRIPISTON",
+   "name": "SPR Auto Technologies",
+   "code": "NSE:SHRIPISTON",
+   "ticker": "SHRIPISTON.NS",
+   "index": false,
+   "deliv": 38.36
+  },
+  {
+   "close": 362.15,
+   "level": 363.35,
+   "diff": -0.33,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-11-12",
+   "atr": 13.05,
+   "inv": 329.05,
+   "target": 431.95,
+   "vol_ratio": 2.85,
+   "vol_on": "last bar",
+   "vol_ok": true,
+   "w": {
+    "level": 572.05,
+    "above": false
+   },
+   "m": {
+    "level": 572.05,
+    "above": false
+   },
+   "symbol": "SUMICHEM",
+   "name": "Sumitomo Chemical India",
+   "code": "NSE:SUMICHEM",
+   "ticker": "SUMICHEM.NS",
+   "index": false,
+   "deliv": 41.15
+  },
+  {
+   "close": 2075.0,
+   "level": 2046.9,
+   "diff": 1.37,
+   "group": "above",
+   "days": 2,
+   "kind": "fresh",
+   "level_date": "2026-07-31",
+   "atr": 46.52,
+   "inv": 1872.4,
+   "target": 2395.9,
+   "vol_ratio": 2.11,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 2046.9,
+    "above": true
+   },
+   "m": {
+    "level": 2046.9,
+    "above": true
+   },
+   "symbol": "SUNPHARMA",
+   "name": "Sun Pharmaceutical Industries",
+   "code": "NSE:SUNPHARMA",
+   "ticker": "SUNPHARMA.NS",
+   "index": false,
+   "deliv": 61.32
+  },
+  {
+   "close": 209.04,
+   "level": 201.3,
+   "diff": 3.85,
+   "group": "above",
+   "days": 5,
+   "kind": "fresh",
+   "level_date": "2026-11-11",
+   "atr": 13.82,
+   "inv": 169.0,
+   "target": 265.9,
+   "vol_ratio": 8.16,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 289.65,
+    "above": false
+   },
+   "m": {
+    "level": 305.0,
+    "above": false
+   },
+   "symbol": "SWIGGY",
+   "name": "Swiggy",
+   "code": "NSE:SWIGGY",
+   "ticker": "SWIGGY.NS",
+   "index": false,
+   "deliv": 18.03
+  },
+  {
+   "close": 1680.0,
+   "level": 1686.0,
+   "diff": -0.36,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-10-30",
+   "atr": 63.76,
+   "inv": 1566.0,
+   "target": 1926.0,
+   "vol_ratio": 1.31,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 1822.6,
+    "above": false
+   },
+   "m": {
+    "level": 909.9,
+    "above": true
+   },
+   "symbol": "SYRMA",
+   "name": "Syrma SGS Technology",
+   "code": "NSE:SYRMA",
+   "ticker": "SYRMA.NS",
+   "index": false,
+   "deliv": 33.15
+  },
+  {
+   "close": 1805.3,
+   "level": 1774.8,
+   "diff": 1.72,
+   "group": "above",
+   "days": 4,
+   "kind": "fresh",
+   "level_date": "2026-12-03",
+   "atr": 56.74,
+   "inv": 1721.0,
+   "target": 1882.4,
+   "vol_ratio": 11.84,
+   "vol_on": "breakout bar",
+   "vol_ok": true,
+   "w": {
+    "level": 1831.5,
+    "above": false
+   },
+   "m": {
+    "level": 2004.0,
+    "above": false
+   },
+   "symbol": "TATACOMM",
+   "name": "Tata Communications",
+   "code": "NSE:TATACOMM",
+   "ticker": "TATACOMM.NS",
+   "index": false,
+   "deliv": 40.75
+  },
+  {
+   "close": 1149.0,
+   "level": 1165.3,
+   "diff": -1.4,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-08",
+   "atr": 25.95,
+   "inv": 1115.0,
+   "target": 1265.9,
+   "vol_ratio": 0.49,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 1185.8,
+    "above": false
+   },
+   "m": {
+    "level": 1220.9,
+    "above": false
+   },
+   "symbol": "TATACONSUM",
+   "name": "Tata Consumer Products",
+   "code": "NSE:TATACONSUM",
+   "ticker": "TATACONSUM.NS",
+   "index": false,
+   "deliv": 56.5
+  },
+  {
+   "close": 327.0,
+   "level": 332.8,
+   "diff": -1.74,
+   "group": "near2",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-02",
+   "atr": 5.76,
+   "inv": 321.25,
+   "target": 355.9,
+   "vol_ratio": 0.5,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 370.2,
+    "above": false
+   },
+   "m": {
+    "level": 464.9,
+    "above": false
+   },
+   "symbol": "TATAPOWER",
+   "name": "Tata Power Co.",
+   "code": "NSE:TATAPOWER",
+   "ticker": "TATAPOWER.NS",
+   "index": false,
+   "deliv": 45.27
+  },
+  {
+   "close": 493.1,
+   "level": 491.0,
+   "diff": 0.43,
+   "group": "above",
+   "days": 5,
+   "kind": "fresh",
+   "level_date": "2026-11-05",
+   "atr": 15.03,
+   "inv": 441.7,
+   "target": 589.6,
+   "vol_ratio": 0.47,
+   "vol_on": "breakout bar",
+   "vol_ok": false,
+   "w": {
+    "level": 491.0,
+    "above": true
+   },
+   "m": {
+    "level": 657.0,
+    "above": false
+   },
+   "symbol": "TENNIND",
+   "name": "Tenneco Clean Air India",
+   "code": "NSE:TENNIND",
+   "ticker": "TENNIND.NS",
+   "index": false,
+   "deliv": 58.79
+  },
+  {
+   "close": 5176.5,
+   "level": 5176.6,
+   "diff": -0.0,
+   "group": "on",
+   "days": 2,
+   "kind": "fresh",
+   "level_date": "2026-11-30",
+   "atr": 113.1,
+   "inv": 4905.0,
+   "target": 5719.8,
+   "vol_ratio": 1.32,
+   "vol_on": "breakout bar",
+   "vol_ok": false,
+   "w": {
+    "level": 5066.0,
+    "above": true
+   },
+   "m": {
+    "level": 5250.0,
+    "above": false
+   },
+   "symbol": "TORNTPHARM",
+   "name": "Torrent Pharmaceuticals",
+   "code": "NSE:TORNTPHARM",
+   "ticker": "TORNTPHARM.NS",
+   "index": false,
+   "deliv": 50.01
+  },
+  {
+   "close": 531.75,
+   "level": 539.25,
+   "diff": -1.39,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-11-19",
+   "atr": 14.34,
+   "inv": 519.15,
+   "target": 579.45,
+   "vol_ratio": 1.14,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 549.55,
+    "above": false
+   },
+   "m": {
+    "level": 688.0,
+    "above": false
+   },
+   "symbol": "VTL",
+   "name": "Vardhman Textiles",
+   "code": "NSE:VTL",
+   "ticker": "VTL.NS",
+   "index": false,
+   "deliv": 41.94
+  },
+  {
+   "close": 292.3,
+   "level": 293.9,
+   "diff": -0.54,
+   "group": "near1",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-11-30",
+   "atr": 10.07,
+   "inv": 281.15,
+   "target": 319.4,
+   "vol_ratio": 0.52,
+   "vol_on": "last bar",
+   "vol_ok": false,
+   "w": {
+    "level": 245.5,
+    "above": true
+   },
+   "m": {
+    "level": 212.95,
+    "above": true
+   },
+   "symbol": "WELSPUNLIV",
+   "name": "Welspun Living",
+   "code": "NSE:WELSPUNLIV",
+   "ticker": "WELSPUNLIV.NS",
+   "index": false,
+   "deliv": 34.2
+  }
+ ]
+}

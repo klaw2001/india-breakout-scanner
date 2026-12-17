@@ -272,6 +272,13 @@
   "checked": "2026-12-11",
   "source": "web search"
  },
+ "ASTRAL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹1,988 Cr +26%, PAT ₹127 Cr -6% YoY",
+  "checked": "2026-12-18",
+  "source": "web search"
+ },
  "ATHERENERG": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -417,6 +424,13 @@
   "verdict": "Bad",
   "text": "Rev +20.8%, PAT ₹279 Cr −6.9% YoY",
   "checked": "2026-12-02",
+  "source": "web search"
+ },
+ "BHARTIARTL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹60,878 Cr +17%, PAT ₹8,888 Cr +31% YoY",
+  "checked": "2026-12-18",
   "source": "web search"
  },
  "BHEL": {
@@ -1264,6 +1278,13 @@
   "verdict": "In-line",
   "text": "Rev ₹1,912 Cr +33%, PAT ₹78 Cr +3% YoY",
   "checked": "2026-12-02",
+  "source": "web search"
+ },
+ "JSWENERGY": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹6,368 Cr +23%, PAT ₹1,141 Cr +38% YoY",
+  "checked": "2026-12-18",
   "source": "web search"
  },
  "JSWSTEEL": {

@@ -209,6 +209,13 @@
   "checked": "2026-12-03",
   "source": "web search"
  },
+ "APLAPOLLO": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹7,002 Cr +27%, PAT ₹382 Cr +27% YoY",
+  "checked": "2026-12-17",
+  "source": "web search"
+ },
  "APOLLOHOSP": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -489,11 +496,25 @@
   "checked": "2026-12-14",
   "source": "web search"
  },
+ "CAPLIPOINT": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹630 Cr +18%, PAT ₹182 Cr +13.8% YoY",
+  "checked": "2026-12-17",
+  "source": "web search"
+ },
  "CARRARO": {
   "quarter": "Q2 FY27",
   "verdict": "In-line",
   "text": "Rev ₹697 Cr +19%, PAT ₹35 Cr +11% YoY",
   "checked": "2026-12-12",
+  "source": "web search"
+ },
+ "CASTROLIND": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Q3 CY26 (standalone): Rev ₹1,735 Cr +27%, PAT ₹176 Cr -23% YoY",
+  "checked": "2026-12-17",
   "source": "web search"
  },
  "CCL": {
@@ -621,6 +642,13 @@
   "text": "Rev ₹2,945 Cr +47%, PAT ₹153 Cr +68% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "CRISIL": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Q3 CY26: Rev ₹1,095 Cr +20%, PAT ₹205 Cr +5.9% YoY",
+  "checked": "2026-12-17",
+  "source": "web search"
  },
  "CUMMINSIND": {
   "quarter": "Q2 FY27",
@@ -1091,6 +1119,13 @@
   "checked": "2026-12-09",
   "source": "web search"
  },
+ "HONASA": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹731 Cr +36%, PAT ₹73 Cr +87% YoY",
+  "checked": "2026-12-17",
+  "source": "web search"
+ },
  "HSCL": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1173,6 +1208,13 @@
   "verdict": "Good",
   "text": "PAT ₹22,502 Cr +174.7% YoY (revenue not in sources checked)",
   "checked": "2026-12-07",
+  "source": "web search"
+ },
+ "IPCALAB": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹2,910 Cr +14%, PAT ₹375 Cr +33% YoY",
+  "checked": "2026-12-17",
   "source": "web search"
  },
  "ITC": {
@@ -1516,6 +1558,13 @@
   "verdict": "Good",
   "text": "Rev ₹4,054 Cr +47%, PAT ₹223 Cr +35% YoY",
   "checked": "2026-12-14",
+  "source": "web search"
+ },
+ "MTARTECH": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Standalone: Rev ₹407 Cr +200%, PAT ₹59.8 Cr vs ₹4.2 Cr YoY",
+  "checked": "2026-12-17",
   "source": "web search"
  },
  "NAM-INDIA": {
@@ -1908,6 +1957,13 @@
   "verdict": "Good",
   "text": "GWP +19%, normalised PAT ₹390 Cr +70% YoY",
   "checked": "2026-12-04",
+  "source": "web search"
+ },
+ "SUMICHEM": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹907 Cr -2.4%, PAT ₹157 Cr -11.4% YoY",
+  "checked": "2026-12-17",
   "source": "web search"
  },
  "SUNPHARMA": {

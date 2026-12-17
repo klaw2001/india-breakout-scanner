@@ -60,3 +60,15 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-16,day,GULFOILLUB,Gulf Oil Lubricants,above,10:45,1107.75,90,1055.1,invalidation,1148.5,15:15,1104.65,square-off,-279.0,82.49,-361.49,-0.28
 2026-12-16,day,ASTRAMICRO,Astra Microwave,on,11:10,1792.7,55,1703.06,cap 5%,2506.4,15:15,1762.42,square-off,-1665.4,81.71,-1747.11,-1.69
 2026-12-16,day,INDOMIM,INDO-MIM,near1,12:30,1482.74,67,1408.6,cap 5%,1840.8,15:15,1451.87,square-off,-2068.29,81.85,-2150.14,-2.08
+2026-12-17,day,GRMOVER,GRM Overseas,near1,10:45,84.95,1177,82.7,breakout,87.8,12:40,87.76,target,3307.37,83.63,3223.74,3.31
+2026-12-17,day,FORCEMOT,Force Motors,above,10:45,25677.83,3,24980.0,breakout,30495.0,12:45,24967.51,stop,-2130.96,73.92,-2204.88,-2.77
+2026-12-17,day,LTTS,L&T Technology Services,on,10:45,4477.04,22,4304.2,invalidation,5582.3,15:15,4453.77,square-off,-511.94,82.0,-593.94,-0.52
+2026-12-17,day,INDOMIM,INDO-MIM,above,10:45,1478.74,67,1404.8,cap 5%,1840.8,15:15,1550.92,square-off,4836.06,83.74,4752.32,4.88
+2026-12-17,day,ATHERENERG,Ather Energy,above,10:45,2093.65,47,1988.96,cap 5%,2507.3,15:15,2169.91,square-off,3584.22,83.14,3501.08,3.64
+2026-12-17,day,ARVIND,Arvind,above,10:45,547.42,182,532.5,breakout,602.6,15:15,558.17,square-off,1956.5,83.11,1873.39,1.96
+2026-12-17,day,LANDMARK,Landmark Cars,on,10:45,433.32,230,411.65,cap 5%,464.85,15:15,431.53,square-off,-411.7,82.44,-494.14,-0.41
+2026-12-17,day,BHEL,BHEL,above,10:45,452.08,221,439.2,breakout,479.25,15:15,454.42,square-off,517.14,82.8,434.34,0.52
+2026-12-17,day,ARVSMART,Arvind SmartSpaces,on,10:45,669.38,149,635.92,cap 5%,692.3,15:15,667.12,square-off,-336.74,82.49,-419.23,-0.34
+2026-12-17,day,AETHER,Aether Industries,near1,11:15,1949.27,51,1851.81,cap 5%,2377.4,15:15,1991.1,square-off,2133.33,83.09,2050.24,2.15
+2026-12-17,day,MARICO,Marico,on,12:40,953.33,104,915.2,invalidation,1073.9,15:15,954.52,square-off,123.76,82.41,41.35,0.12
+2026-12-17,day,LEAPIND,LEAP India,near1,13:05,151.58,659,144.0,cap 5%,181.84,15:15,150.76,square-off,-540.38,82.49,-622.87,-0.54

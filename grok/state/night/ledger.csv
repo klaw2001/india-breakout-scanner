@@ -62,3 +62,14 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-16,night,BHEL,BHEL,near1,09:20,447.32,223,424.96,cap 5%,498.55,15:15,446.68,square-off,-142.72,82.55,-225.27,-0.14
 2026-12-16,night,GULFOILLUB,Gulf Oil Lubricants,above,09:25,1123.36,89,1090.1,breakout,1148.5,15:15,1104.65,square-off,-1665.19,82.2,-1747.39,-1.67
 2026-12-16,night,SANSERA,Sansera Engineering,above,12:30,5291.14,18,5148.0,breakout,5938.5,15:15,5265.47,square-off,-462.06,80.86,-542.92,-0.49
+2026-12-17,night,FORCEMOT,Force Motors,above,09:20,25682.83,3,24980.0,breakout,30495.0,12:45,24967.51,stop,-2145.96,73.92,-2219.88,-2.79
+2026-12-17,night,INDOMIM,INDO-MIM,on,09:20,1470.94,67,1397.39,cap 5%,1840.8,15:15,1550.92,square-off,5358.66,83.71,5274.95,5.44
+2026-12-17,night,ATHERENERG,Ather Energy,near1,09:20,2077.54,48,1973.66,cap 5%,2507.3,15:15,2169.91,square-off,4433.76,83.86,4349.9,4.45
+2026-12-17,night,ARVIND,Arvind,above,09:20,545.47,183,532.5,breakout,602.6,15:15,558.17,square-off,2324.1,83.29,2240.81,2.33
+2026-12-17,night,BHEL,BHEL,above,09:20,452.13,221,439.2,breakout,479.25,15:15,454.42,square-off,506.09,82.8,423.29,0.51
+2026-12-17,night,ARVSMART,Arvind SmartSpaces,above,09:20,672.24,148,638.62,cap 5%,692.3,15:15,667.12,square-off,-757.76,82.28,-840.04,-0.76
+2026-12-17,night,LTTS,L&T Technology Services,above,09:25,4457.93,22,4304.2,invalidation,5582.3,15:15,4453.77,square-off,-91.52,81.97,-173.49,-0.09
+2026-12-17,night,LEAPIND,LEAP India,near1,09:25,150.93,662,143.38,cap 5%,181.84,15:15,150.76,square-off,-112.54,82.62,-195.16,-0.11
+2026-12-17,night,MACPOWER,Macpower CNC,near2,09:35,2583.09,38,2453.94,cap 5%,3945.5,15:15,2510.74,square-off,-2749.3,81.24,-2830.54,-2.8
+2026-12-17,night,LANDMARK,Landmark Cars,above,10:20,434.22,230,412.51,cap 5%,464.85,15:15,431.53,square-off,-618.7,82.46,-701.16,-0.62
+2026-12-17,night,AETHER,Aether Industries,near1,12:45,1979.99,50,1880.99,cap 5%,2377.4,15:15,1991.1,square-off,555.5,82.49,473.01,0.56

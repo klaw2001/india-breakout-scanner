@@ -139,6 +139,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "AJANTPHARM": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,794 Cr +33%, PAT ₹388 Cr +49% YoY",
+  "checked": "2026-12-18",
+  "source": "https://univest.in/blogs/ajanta-pharma-q2-results-fy27-pat-388-crore"
+ },
  "AKUMS": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -286,6 +293,13 @@
   "checked": "2026-12-08",
   "source": "web search"
  },
+ "ATUL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹1,877 Cr +21%, PAT ₹159 Cr -13% YoY",
+  "checked": "2026-12-18",
+  "source": "https://univest.in/blogs/atul-q2-results-fy27-pat-159-crore"
+ },
  "AUBANK": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -355,6 +369,13 @@
   "text": "NII ₹13,335 Cr +24%, PAT ₹6,367 Cr +29% YoY",
   "checked": "2026-12-14",
   "source": "web search"
+ },
+ "BALKRISIND": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹3,472 Cr +45%, PAT ₹293 Cr +7% YoY",
+  "checked": "2026-12-18",
+  "source": "https://www.autocarpro.in/news/balkrishna-industries-q2-net-profit-rises-7-percent-to-rs-293-crore-135731"
  },
  "BALRAMCHIN": {
   "quarter": "Q2 FY27",
@@ -551,6 +572,13 @@
   "text": "NII-led; PAT ₹1,469 Cr +21.1% YoY",
   "checked": "2026-11-28",
   "source": "web search"
+ },
+ "CESC": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹5,607 Cr +6%, PAT ₹438 Cr -2% YoY",
+  "checked": "2026-12-18",
+  "source": "https://hdfcsky.com/news/cesc-q2-profit-slips-to-rs-438-cr"
  },
  "CGCL": {
   "quarter": "Q2 FY27",
@@ -874,6 +902,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "EXIDEIND": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Consol PAT ₹287 Cr +65%; standalone Rev ₹5,026 Cr +20% YoY",
+  "checked": "2026-12-18",
+  "source": "https://www.theweek.in/wire-updates/business/2026/11/04/exide-industries-q2-net-profit-jumps-75-pc-to-rs-386-crore.html"
+ },
  "FACT": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -943,6 +978,13 @@
   "text": "Rev ₹2,826 Cr +22%, PAT ₹233 Cr +30% YoY",
   "checked": "2026-12-07",
   "source": "web search"
+ },
+ "GABRIEL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,608 Cr +23%, PAT ₹124 Cr +16% YoY",
+  "checked": "2026-12-18",
+  "source": "https://www.autocarpro.in/news/gabriel-india-q2-net-profit-rises-16-percent-to-rs-124-crore-135594"
  },
  "GAIL": {
   "quarter": "Q2 FY27",
@@ -1350,6 +1392,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "KPIL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹7,004 Cr +7%, PAT ₹292 Cr +23% YoY",
+  "checked": "2026-12-18",
+  "source": "https://univest.in/blogs/kalpataru-projects-international-q2-results-fy27-pat-292-crore"
+ },
  "KPITTECH": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -1720,6 +1769,13 @@
   "text": "Rev ₹7,200 Cr, PAT ₹1,235 Cr +51–53% YoY",
   "checked": "2026-12-04",
   "source": "web search"
+ },
+ "PFOCUS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,410 Cr +35%, PAT ₹58 Cr vs ₹4 Cr (+1,335%) YoY",
+  "checked": "2026-12-18",
+  "source": "https://lapaasvoice.com/prime-focus-q2-results-net-profit-jumps-over-14-times-to-%e2%82%b958-crore-revenue-rises-35/"
  },
  "PHOENIXLTD": {
   "quarter": "Q2 FY27",

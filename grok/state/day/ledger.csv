@@ -72,3 +72,14 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-17,day,AETHER,Aether Industries,near1,11:15,1949.27,51,1851.81,cap 5%,2377.4,15:15,1991.1,square-off,2133.33,83.09,2050.24,2.15
 2026-12-17,day,MARICO,Marico,on,12:40,953.33,104,915.2,invalidation,1073.9,15:15,954.52,square-off,123.76,82.41,41.35,0.12
 2026-12-17,day,LEAPIND,LEAP India,near1,13:05,151.58,659,144.0,cap 5%,181.84,15:15,150.76,square-off,-540.38,82.49,-622.87,-0.54
+2026-12-18,day,GRMOVER,GRM Overseas,above,11:40,84.49,1183,82.7,breakout,87.8,11:50,82.66,stop,-2164.89,82.04,-2246.93,-2.17
+2026-12-18,day,LTTS,L&T Technology Services,above,10:45,4487.84,22,4304.2,invalidation,5582.3,15:15,4539.43,square-off,1134.98,82.56,1052.42,1.15
+2026-12-18,day,FORCEMOT,Force Motors,above,10:45,25427.71,3,24156.32,cap 5%,30495.0,15:15,25342.32,square-off,-256.17,74.19,-330.36,-0.34
+2026-12-18,day,AETHER,Aether Industries,above,10:45,1982.99,50,1883.84,cap 5%,2377.4,15:15,2010.39,square-off,1370.0,82.77,1287.23,1.38
+2026-12-18,day,MOTILALOFS,Motilal Oswal,on,10:45,1308.05,76,1242.65,cap 5%,1557.0,15:15,1309.54,square-off,113.24,82.51,30.73,0.11
+2026-12-18,day,CAMPUS,Campus Activewear,near1,10:45,210.06,476,199.56,cap 5%,236.11,15:15,210.06,square-off,0.0,82.68,-82.68,0.0
+2026-12-18,day,GVT&D,GE Vernova T&D,above,10:45,4291.04,23,4076.49,cap 5%,4822.7,15:15,4275.76,square-off,-351.44,82.12,-433.56,-0.36
+2026-12-18,day,MACPOWER,Macpower CNC,near2,11:05,2598.4,38,2468.48,cap 5%,3945.5,15:15,2528.54,square-off,-2654.68,81.47,-2736.15,-2.69
+2026-12-18,day,MAXHEALTH,Max Healthcare,on,11:10,1136.57,87,1079.74,cap 5%,1312.2,15:15,1136.73,square-off,13.92,82.29,-68.37,0.01
+2026-12-18,day,GROWW,Groww,on,11:30,243.07,411,230.92,cap 5%,282.48,15:15,245.88,square-off,1154.91,82.98,1071.93,1.16
+2026-12-18,day,GRMOVER,GRM Overseas,above,12:00,82.97,1205,78.82,cap 5%,87.8,15:15,80.28,square-off,-3241.45,81.74,-3323.19,-3.24

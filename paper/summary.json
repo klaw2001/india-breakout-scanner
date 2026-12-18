@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-17 15:45 IST",
+ "updated": "2026-12-18 15:45 IST",
  "capital": 500000,
- "equity": 459644.03,
- "net": -40355.97,
- "gross": -30828.39,
- "charges": 9527.58,
- "days": 15,
- "trades": 96,
- "wins": 37,
- "losses": 59,
- "win_rate": 38.5,
- "avg_r": -0.13,
- "avg_win": 1416.14,
- "avg_loss": -1572.09,
- "profit_factor": 0.56,
+ "equity": 464156.45,
+ "net": -35843.55,
+ "gross": -25633.67,
+ "charges": 10209.88,
+ "days": 16,
+ "trades": 102,
+ "wins": 41,
+ "losses": 61,
+ "win_rate": 40.2,
+ "avg_r": -0.1,
+ "avg_win": 1400.24,
+ "avg_loss": -1528.74,
+ "profit_factor": 0.62,
  "max_drawdown_pct": -8.19,
  "by_reason": {
-  "square-off": 67,
+  "square-off": 72,
   "stop": 22,
-  "target": 7
+  "target": 8
  },
  "daily": [
   {
@@ -125,6 +125,13 @@
    "net": 2931.29,
    "wins": 4,
    "equity": 459644.03
+  },
+  {
+   "date": "2026-12-18",
+   "trades": 6,
+   "net": 4512.42,
+   "wins": 4,
+   "equity": 464156.45
   }
  ]
 }

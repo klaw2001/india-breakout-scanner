@@ -50,9 +50,9 @@
  },
  "ABDL": {
   "quarter": "Q2 FY27",
-  "verdict": "NA",
-  "text": "result not verified: income +15.8%, PAT reports conflict",
-  "checked": "2026-11-30",
+  "verdict": "In-line",
+  "text": "Rev ₹2,085 Cr +7%, PAT ₹69 Cr +10% YoY",
+  "checked": "2026-12-19",
   "source": "web search"
  },
  "ABREL": {
@@ -139,12 +139,26 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "AGARWALEYE": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹655 Cr +31%, PAT ₹57 Cr +56% YoY",
+  "checked": "2026-12-19",
+  "source": "web search"
+ },
  "AJANTPHARM": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
   "text": "Rev ₹1,794 Cr +33%, PAT ₹388 Cr +49% YoY",
   "checked": "2026-12-18",
   "source": "https://univest.in/blogs/ajanta-pharma-q2-results-fy27-pat-388-crore"
+ },
+ "AJAXENGG": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Standalone: Rev ₹487 Cr +9%, PAT ₹51 Cr +30% YoY",
+  "checked": "2026-12-19",
+  "source": "web search"
  },
  "AKUMS": {
   "quarter": "Q2 FY27",
@@ -216,11 +230,25 @@
   "checked": "2026-12-03",
   "source": "web search"
  },
+ "APEX": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Standalone: Rev ₹274 Cr +15%, PAT ₹2.1 Cr -82% YoY (₹9.4 Cr exceptional charge)",
+  "checked": "2026-12-19",
+  "source": "web search"
+ },
  "APLAPOLLO": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
   "text": "Rev ₹7,002 Cr +27%, PAT ₹382 Cr +27% YoY",
   "checked": "2026-12-17",
+  "source": "web search"
+ },
+ "APLLTD": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹2,603 Cr +36%, PAT ₹335 Cr +81% YoY",
+  "checked": "2026-12-19",
   "source": "web search"
  },
  "APOLLOHOSP": {
@@ -382,6 +410,13 @@
   "verdict": "Good",
   "text": "Rev ₹1,910 Cr, PAT ₹102 Cr +90% YoY",
   "checked": "2026-12-04",
+  "source": "web search"
+ },
+ "BANCOINDIA": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,265 Cr +22%, PAT ₹165 Cr +19% YoY",
+  "checked": "2026-12-19",
   "source": "web search"
  },
  "BANKBARODA": {
@@ -571,6 +606,13 @@
   "verdict": "Good",
   "text": "NII-led; PAT ₹1,469 Cr +21.1% YoY",
   "checked": "2026-11-28",
+  "source": "web search"
+ },
+ "CENTUM": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Continuing ops: Rev ₹312 Cr +59%, PAT ₹23 Cr +52% YoY",
+  "checked": "2026-12-19",
   "source": "web search"
  },
  "CESC": {
@@ -902,6 +944,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "EUREKAFORB": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹888 Cr +15%, PAT ₹74 Cr +18% YoY",
+  "checked": "2026-12-19",
+  "source": "web search"
+ },
  "EXIDEIND": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -993,11 +1042,25 @@
   "checked": "2026-12-03",
   "source": "web search"
  },
+ "GALAPREC": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹94 Cr +31%, PAT ₹10.6 Cr +26% YoY",
+  "checked": "2026-12-19",
+  "source": "web search"
+ },
  "GESHIP": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
   "text": "Rev ₹1,824 Cr +47%, PAT ₹1,269 Cr +118% (incl. ₹308 Cr asset-sale gains) YoY",
   "checked": "2026-12-01",
+  "source": "web search"
+ },
+ "GHCL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Standalone: Rev ₹821 Cr +11%, PAT ₹127 Cr +19% YoY",
+  "checked": "2026-12-19",
   "source": "web search"
  },
  "GHCLTEXTIL": {
@@ -1028,6 +1091,13 @@
   "checked": "2026-12-01",
   "source": "web search"
  },
+ "GMMPFAUDLR": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹1,065 Cr +18%, PAT ₹35 Cr -11% YoY",
+  "checked": "2026-12-19",
+  "source": "web search"
+ },
  "GODREJIND": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1040,6 +1110,13 @@
   "verdict": "Bad",
   "text": "Rev ₹1,935 Cr +161%, PAT ₹154 Cr -62% YoY",
   "checked": "2026-12-15",
+  "source": "web search"
+ },
+ "GOKEX": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,113 Cr +13%, PAT ₹41 Cr vs ₹8 Cr (+410%) YoY",
+  "checked": "2026-12-19",
   "source": "web search"
  },
  "GRANULES": {

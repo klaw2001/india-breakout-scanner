@@ -5,23 +5,23 @@
   "short": "Swing",
   "session_date": "2026-12-21",
   "session_label": "21 Dec 2026 (Mon)",
-  "generated_at": "2026-12-21T14:23:09Z",
-  "generated_ist": "21 Dec 2026 19:53 IST",
+  "generated_at": "2026-12-21T21:42:59Z",
+  "generated_ist": "22 Dec 2026 03:12 IST",
   "universe": "nifty500",
   "universe_size": 501,
   "indices": 12,
-  "scanned": 509,
-  "stale": 2,
+  "scanned": 497,
+  "stale": 14,
   "illiquid": 0,
   "nodata": 2,
   "errors": 0,
-  "filled_from_bhavcopy": 0,
+  "filled_from_bhavcopy": 497,
   "counts": {
-   "above": 32,
+   "above": 31,
    "on": 7,
    "near1": 23,
    "near2": 14,
-   "far": 421,
+   "far": 410,
    "extended": 12
   },
   "vol_confirmed_above": 24,
@@ -48,8 +48,12 @@
    "universe nifty500: 501 symbols",
    "yahoo: 511 of 513 tickers returned data",
    "bhavcopy 2026-12-21: 3025 rows from nsearchives.nseindia.com",
+   "yahoo's latest NSE bar is 2026-12-18; session 2026-12-21 taken from the NSE bhavcopy",
    "stale BIRET.NS: last bar 2026-12-18 00:00:00",
-   "stale EMBASSY.NS: last bar 2026-12-18 00:00:00"
+   "stale EMBASSY.NS: last bar 2026-12-18 00:00:00",
+   "stale ^NSEI: last bar 2026-12-18 00:00:00",
+   "stale ^NSEBANK: last bar 2026-12-18 00:00:00",
+   "stale NIFTY_FIN_SERVICE.NS: last bar 2026-12-18 00:00:00"
   ]
  },
  "rows": [
@@ -1676,31 +1680,6 @@
    "ticker": "NAVINFLUOR.NS",
    "index": false,
    "deliv": 55.23
-  },
-  {
-   "close": 31227.5,
-   "level": 30565.7,
-   "diff": 2.17,
-   "group": "above",
-   "days": 6,
-   "kind": "held",
-   "level_date": "2026-12-08",
-   "atr": 443.18,
-   "inv": 30040.15,
-   "target": 31616.8,
-   "w": {
-    "level": 29224.85,
-    "above": true
-   },
-   "m": {
-    "level": 23907.9,
-    "above": true
-   },
-   "symbol": "CNXPHARMA",
-   "name": "Nifty Pharma",
-   "code": "NSE:CNXPHARMA",
-   "ticker": "^CNXPHARMA",
-   "index": true
   },
   {
    "close": 1243.5,

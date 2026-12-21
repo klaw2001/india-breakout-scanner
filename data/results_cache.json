@@ -20,6 +20,13 @@
   "checked": "2026-12-12",
   "source": "web search"
  },
+ "AARTIIND": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹3,668 Cr +75%, PAT ₹169 Cr +60% YoY",
+  "checked": "2026-12-21",
+  "source": "web search"
+ },
  "AARTIPHARM": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -657,6 +664,13 @@
   "checked": "2026-11-27",
   "source": "web search"
  },
+ "CLEANMAX": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹728 Cr +37%, PAT ₹65 Cr +82% YoY",
+  "checked": "2026-12-21",
+  "source": "web search"
+ },
  "CMLL": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -1280,6 +1294,13 @@
   "checked": "2026-12-15",
   "source": "web search"
  },
+ "ICICIAMC": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹1,674 Cr +16%, PAT ₹889 Cr +6% YoY",
+  "checked": "2026-12-21",
+  "source": "web search"
+ },
  "ICICIBANK": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1670,6 +1691,13 @@
   "verdict": "Good",
   "text": "Rev ₹11,601 Cr +18%, PAT ₹100 Cr vs ₹5.9 Cr YoY",
   "checked": "2026-12-16",
+  "source": "web search"
+ },
+ "MGL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹2,778 Cr +23%, PAT ₹136 Cr -29% YoY",
+  "checked": "2026-12-21",
   "source": "web search"
  },
  "MINDACORP": {
@@ -2246,6 +2274,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "TIMKEN": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹986 Cr +25%, PAT ₹121 Cr +29% YoY",
+  "checked": "2026-12-21",
+  "source": "web search"
+ },
  "TITAGARH": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -2286,6 +2321,13 @@
   "verdict": "Good",
   "text": "Total income ₹1,737 Cr, PAT ₹176 Cr +93% YoY",
   "checked": "2026-12-09",
+  "source": "web search"
+ },
+ "TRITURBINE": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹491 Cr -3%, PAT ₹53 Cr -42% YoY",
+  "checked": "2026-12-21",
   "source": "web search"
  },
  "TVSMOTOR": {
@@ -2391,6 +2433,13 @@
   "verdict": "Bad",
   "text": "Rev ₹7,910 Cr +29%, PAT ₹925 Cr -27% YoY",
   "checked": "2026-12-10",
+  "source": "web search"
+ },
+ "ZYDUSWELL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,127 Cr +73%, PAT ₹5.1 Cr vs loss of ₹52.8 Cr YoY",
+  "checked": "2026-12-21",
   "source": "web search"
  }
 }

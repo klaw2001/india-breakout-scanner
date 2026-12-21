@@ -83,3 +83,12 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-18,day,MAXHEALTH,Max Healthcare,on,11:10,1136.57,87,1079.74,cap 5%,1312.2,15:15,1136.73,square-off,13.92,82.29,-68.37,0.01
 2026-12-18,day,GROWW,Groww,on,11:30,243.07,411,230.92,cap 5%,282.48,15:15,245.88,square-off,1154.91,82.98,1071.93,1.16
 2026-12-18,day,GRMOVER,GRM Overseas,above,12:00,82.97,1205,78.82,cap 5%,87.8,15:15,80.28,square-off,-3241.45,81.74,-3323.19,-3.24
+2026-12-21,day,GVT&D,GE Vernova T&D,on,10:45,4291.94,23,4077.35,cap 5%,5126.5,15:15,4242.78,square-off,-1130.68,81.9,-1212.58,-1.15
+2026-12-21,day,AETHER,Aether Industries,near1,10:45,2053.73,48,1951.04,cap 5%,2445.5,15:15,2027.09,square-off,-1278.72,81.81,-1360.53,-1.3
+2026-12-21,day,ENRIN,Siemens Energy India,on,10:45,3484.94,28,3310.69,cap 5%,4005.5,15:15,3460.27,square-off,-690.76,81.62,-772.38,-0.71
+2026-12-21,day,CHENNPETRO,Chennai Petroleum,on,11:00,1208.7,82,1148.27,cap 5%,1409.2,15:15,1205.8,square-off,-237.8,82.3,-320.1,-0.24
+2026-12-21,day,METROPOLIS,Metropolis Healthcare,near2,11:00,639.22,156,607.26,cap 5%,716.1,15:15,663.87,square-off,3845.4,83.69,3761.71,3.86
+2026-12-21,day,GULFOILLUB,Gulf Oil Lubricants,on,12:25,1102.35,90,1067.0,invalidation,1148.5,15:15,1092.25,square-off,-909.0,82.14,-991.14,-0.92
+2026-12-21,day,TITAGARH,Titagarh Rail Systems,near1,13:20,711.86,140,676.26,cap 5%,802.0,15:15,727.14,square-off,2139.2,83.18,2056.02,2.15
+2026-12-21,day,NAUKRI,Info Edge,near1,13:30,1242.62,80,1180.49,cap 5%,1412.0,15:15,1240.28,square-off,-187.2,82.42,-269.62,-0.19
+2026-12-21,day,FORCEMOT,Force Motors,near1,14:05,25812.9,3,24522.25,cap 5%,32545.0,15:15,25907.04,square-off,282.42,74.76,207.66,0.36

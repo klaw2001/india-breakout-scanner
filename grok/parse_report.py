@@ -92,7 +92,10 @@ def num(s):
 def parse_header(text: str) -> dict:
     head = "\n".join(text.splitlines()[:8])
     kind = "intraday" if re.search(r"\bINTRADAY\b|\bLIVE\b", head, re.I) else "daily"
-    m = re.search(r"(\d{1,2}) (\w{3}) (\d{4}) \(\w{3}\)(?: (\d{2}:\d{2}) IST)?", head)
+    stamp = r"(\d{1,2}) (\w{3}) (\d{4}) \(\w{3}\)(?: (\d{2}:\d{2}) IST)?"
+    # daily scan: use the date on the line that names the close ("18 Dec 2026 (Fri) NSE cash closes"). The title
+    # can carry the day the scan is FOR instead ("... Scan for Monday 21 Dec 2026 (Mon)", 20 Dec 2026 report).
+    m = (kind == "daily" and re.search(stamp + r"[^\n]*\bcloses?\b", head)) or re.search(stamp, head)
     if not m:
         raise SystemExit("could not find the report date in the first lines of the PDF")
     d = date(int(m.group(3)), MONTHS[m.group(2)], int(m.group(1)))

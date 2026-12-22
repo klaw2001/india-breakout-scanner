@@ -5,23 +5,23 @@
   "short": "Intraday",
   "session_date": "2026-12-21",
   "session_label": "21 Dec 2026 (Mon)",
-  "generated_at": "2026-12-21T22:43:34Z",
-  "generated_ist": "22 Dec 2026 04:13 IST",
+  "generated_at": "2026-12-22T02:40:30Z",
+  "generated_ist": "22 Dec 2026 08:10 IST",
   "universe": "fo",
   "universe_size": 218,
   "indices": 3,
-  "scanned": 218,
-  "stale": 3,
+  "scanned": 221,
+  "stale": 0,
   "illiquid": 0,
   "nodata": 0,
   "errors": 0,
-  "filled_from_bhavcopy": 218,
+  "filled_from_bhavcopy": 68,
   "counts": {
    "above": 10,
    "on": 2,
    "near1": 10,
-   "near2": 24,
-   "far": 165,
+   "near2": 25,
+   "far": 167,
    "extended": 7
   },
   "vol_confirmed_above": 5,
@@ -48,11 +48,7 @@
   "log": [
    "universe fo: 218 symbols",
    "yahoo: 221 of 221 tickers returned data",
-   "bhavcopy 2026-12-21: 3025 rows from nsearchives.nseindia.com",
-   "yahoo's latest NSE bar is 2026-12-18; session 2026-12-21 taken from the NSE bhavcopy",
-   "stale ^NSEI: last bar 2026-12-18 00:00:00",
-   "stale ^NSEBANK: last bar 2026-12-18 00:00:00",
-   "stale NIFTY_FIN_SERVICE.NS: last bar 2026-12-18 00:00:00"
+   "bhavcopy 2026-12-21: 3025 rows from nsearchives.nseindia.com"
   ],
   "global": [
    {
@@ -93,15 +89,15 @@
    {
     "ticker": "INR=X",
     "label": "USD/INR",
-    "close": 92.36,
-    "chg": 0.07,
+    "close": 92.3,
+    "chg": 0.01,
     "date": "2026-12-21"
    },
    {
     "ticker": "BZ=F",
     "label": "Brent crude",
-    "close": 88.73,
-    "chg": -1.43,
+    "close": 88.57,
+    "chg": -1.61,
     "date": "2026-12-21"
    },
    {
@@ -1337,6 +1333,34 @@
    "deliv": 55.23,
    "v15_avg": 6484,
    "v15_trigger": 9726
+  },
+  {
+   "close": 25562.55,
+   "level": 26050.2,
+   "diff": -1.87,
+   "group": "near2",
+   "days": 0,
+   "kind": "overhead",
+   "level_date": "2026-12-15",
+   "atr": 281.3,
+   "inv": 25549.9,
+   "trigger": 26050.2,
+   "pdh": 25761.15,
+   "stop": 25909.55,
+   "target": 26331.5,
+   "w": {
+    "level": 26150.55,
+    "above": false
+   },
+   "m": {
+    "level": 26277.35,
+    "above": false
+   },
+   "symbol": "NIFTY",
+   "name": "Nifty 50",
+   "code": "NSE:NIFTY",
+   "ticker": "^NSEI",
+   "index": true
   },
   {
    "close": 9525.0,

@@ -83,3 +83,8 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-18,night,MARICO,Marico,on,12:25,954.38,104,915.2,invalidation,1073.9,15:15,961.32,square-off,721.76,82.62,639.14,0.73
 2026-12-18,night,LANDMARK,Landmark Cars,on,13:00,434.47,230,412.74,cap 5%,464.85,15:15,440.78,square-off,1451.3,83.07,1368.23,1.45
 2026-12-18,night,LEAPIND,LEAP India,on,13:15,150.68,663,143.14,cap 5%,181.84,15:15,152.05,square-off,908.31,82.91,825.4,0.91
+2026-12-22,night,FORCEMOT,Force Motors,above,09:20,26233.11,3,24921.45,cap 5%,32545.0,15:15,26361.81,square-off,386.1,75.23,310.87,0.49
+2026-12-22,night,TITAGARH,TITAGARH,above,09:20,717.66,139,681.78,cap 5%,802.0,15:15,704.4,square-off,-1843.14,82.06,-1925.2,-1.85
+2026-12-22,night,METROPOLIS,Metropolis Healthcare,above,09:20,653.98,152,638.0,breakout,716.1,15:15,657.67,square-off,560.88,82.63,478.25,0.56
+2026-12-22,night,CHENNPETRO,Chennai Petroleum,on,09:25,1206.9,82,1146.56,cap 5%,1409.2,15:15,1183.41,square-off,-1926.18,81.76,-2007.94,-1.95
+2026-12-22,night,GRMOVER,GRMOVER,near1,11:20,83.37,1199,79.2,cap 5%,87.8,15:15,81.02,square-off,-2817.65,81.86,-2899.51,-2.82

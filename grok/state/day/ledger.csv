@@ -92,3 +92,7 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-21,day,TITAGARH,Titagarh Rail Systems,near1,13:20,711.86,140,676.26,cap 5%,802.0,15:15,727.14,square-off,2139.2,83.18,2056.02,2.15
 2026-12-21,day,NAUKRI,Info Edge,near1,13:30,1242.62,80,1180.49,cap 5%,1412.0,15:15,1240.28,square-off,-187.2,82.42,-269.62,-0.19
 2026-12-21,day,FORCEMOT,Force Motors,near1,14:05,25812.9,3,24522.25,cap 5%,32545.0,15:15,25907.04,square-off,282.42,74.76,207.66,0.36
+2026-12-22,day,TITAGARH,Titagarh Rail Systems,on,10:45,712.86,140,677.21,cap 5%,802.0,15:15,704.4,square-off,-1184.4,82.27,-1266.67,-1.19
+2026-12-22,day,FORCEMOT,Force Motors,on,10:50,25762.88,3,24474.73,cap 5%,32545.0,15:15,26361.81,square-off,1796.79,75.14,1721.65,2.32
+2026-12-22,day,METROPOLIS,Metropolis Healthcare,above,10:55,657.08,152,638.0,breakout,716.1,15:15,657.67,square-off,89.68,82.66,7.02,0.09
+2026-12-22,day,GRMOVER,GRM Overseas,on,11:20,83.37,1199,79.2,cap 5%,87.8,15:15,81.02,square-off,-2817.65,81.86,-2899.51,-2.82

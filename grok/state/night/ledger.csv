@@ -88,3 +88,10 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-22,night,METROPOLIS,Metropolis Healthcare,above,09:20,653.98,152,638.0,breakout,716.1,15:15,657.67,square-off,560.88,82.63,478.25,0.56
 2026-12-22,night,CHENNPETRO,Chennai Petroleum,on,09:25,1206.9,82,1146.56,cap 5%,1409.2,15:15,1183.41,square-off,-1926.18,81.76,-2007.94,-1.95
 2026-12-22,night,GRMOVER,GRMOVER,near1,11:20,83.37,1199,79.2,cap 5%,87.8,15:15,81.02,square-off,-2817.65,81.86,-2899.51,-2.82
+2026-12-23,night,IDEAFORGE,ideaForge,on,09:20,913.26,109,867.59,cap 5%,1156.9,15:15,907.3,square-off,-649.64,82.33,-731.97,-0.65
+2026-12-23,night,LTTS,L&T Technology Services,above,09:20,4699.55,21,4464.57,cap 5%,5582.3,15:15,4706.45,square-off,144.9,82.26,62.64,0.15
+2026-12-23,night,CARERATING,CARE Ratings,on,09:20,1707.15,58,1621.8,cap 5%,1829.1,15:15,1695.45,square-off,-678.6,82.14,-760.74,-0.69
+2026-12-23,night,TITAGARH,TITAGARH,near1,09:30,711.86,140,676.26,cap 5%,802.0,15:15,707.2,square-off,-652.4,82.37,-734.77,-0.65
+2026-12-23,night,FORCEMOT,Force Motors,above,09:55,26413.2,3,25725.0,breakout,32545.0,15:15,26836.58,square-off,1270.14,75.68,1194.46,1.6
+2026-12-23,night,CAMPUS,Campus Activewear,near1,10:05,215.03,465,204.28,cap 5%,236.11,15:15,217.96,square-off,1362.45,83.07,1279.38,1.36
+2026-12-23,night,METROPOLIS,Metropolis Healthcare,above,11:25,657.33,152,638.0,breakout,716.1,15:15,661.42,square-off,621.68,82.83,538.85,0.62

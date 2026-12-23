@@ -96,3 +96,9 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-22,day,FORCEMOT,Force Motors,on,10:50,25762.88,3,24474.73,cap 5%,32545.0,15:15,26361.81,square-off,1796.79,75.14,1721.65,2.32
 2026-12-22,day,METROPOLIS,Metropolis Healthcare,above,10:55,657.08,152,638.0,breakout,716.1,15:15,657.67,square-off,89.68,82.66,7.02,0.09
 2026-12-22,day,GRMOVER,GRM Overseas,on,11:20,83.37,1199,79.2,cap 5%,87.8,15:15,81.02,square-off,-2817.65,81.86,-2899.51,-2.82
+2026-12-23,day,IDEAFORGE,ideaForge,above,10:45,903.0,110,857.85,cap 5%,1156.9,15:15,907.3,square-off,473.0,82.58,390.42,0.48
+2026-12-23,day,LTTS,L&T Technology Services,above,10:45,4722.46,21,4610.0,breakout,5582.3,15:15,4706.45,square-off,-336.21,82.29,-418.5,-0.34
+2026-12-23,day,CAMPUS,Campus Activewear,on,10:45,218.66,457,214.2,breakout,236.11,15:15,217.96,square-off,-319.9,82.56,-402.46,-0.32
+2026-12-23,day,CARERATING,CARE Ratings Limited,above,10:45,1732.67,57,1689.3,breakout,1829.1,15:15,1695.45,square-off,-2121.54,81.63,-2203.17,-2.15
+2026-12-23,day,METROPOLIS,Metropolis Healthcare,above,11:25,657.33,152,638.0,breakout,716.1,15:15,661.42,square-off,621.68,82.83,538.85,0.62
+2026-12-23,day,TITAGARH,Titagarh Rail Systems,near1,14:05,711.91,140,676.31,cap 5%,802.0,15:15,707.2,square-off,-659.4,82.37,-741.77,-0.66

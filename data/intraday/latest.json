@@ -5,8 +5,8 @@
   "short": "Intraday",
   "session_date": "2026-12-23",
   "session_label": "23 Dec 2026 (Wed)",
-  "generated_at": "2026-12-23T22:43:38Z",
-  "generated_ist": "24 Dec 2026 04:13 IST",
+  "generated_at": "2026-12-24T01:24:56Z",
+  "generated_ist": "24 Dec 2026 06:54 IST",
   "universe": "fo",
   "universe_size": 218,
   "indices": 3,
@@ -49,66 +49,66 @@
    "universe fo: 218 symbols",
    "yahoo: 221 of 221 tickers returned data",
    "bhavcopy 2026-12-23: 3013 rows from nsearchives.nseindia.com",
-   "yahoo's latest NSE bar is 2026-12-21; session 2026-12-23 taken from the NSE bhavcopy",
-   "stale ^NSEI: last bar 2026-12-21 00:00:00",
-   "stale ^NSEBANK: last bar 2026-12-21 00:00:00",
-   "stale NIFTY_FIN_SERVICE.NS: last bar 2026-12-21 00:00:00"
+   "yahoo's latest NSE bar is 2026-12-22; session 2026-12-23 taken from the NSE bhavcopy",
+   "stale ^NSEI: last bar 2026-12-22 00:00:00",
+   "stale ^NSEBANK: last bar 2026-12-22 00:00:00",
+   "stale NIFTY_FIN_SERVICE.NS: last bar 2026-12-22 00:00:00"
   ],
   "global": [
    {
     "ticker": "^GSPC",
     "label": "S&P 500",
     "close": 7378.44,
-    "chg": 0.4,
+    "chg": 0.82,
     "date": "2026-12-23"
    },
    {
     "ticker": "^IXIC",
     "label": "Nasdaq Composite",
     "close": 25028.96,
-    "chg": 0.05,
+    "chg": 1.14,
     "date": "2026-12-23"
    },
    {
     "ticker": "^DJI",
     "label": "Dow Jones",
     "close": 50106.46,
-    "chg": 0.62,
+    "chg": 0.65,
     "date": "2026-12-23"
    },
    {
     "ticker": "INDA",
     "label": "iShares MSCI India ETF (US-listed)",
-    "close": 52.26,
-    "chg": -0.72,
-    "date": "2026-12-23"
+    "close": 52.29,
+    "chg": -0.66,
+    "date": "2026-12-22"
    },
    {
     "ticker": "^VIX",
     "label": "US VIX",
     "close": 15.68,
-    "chg": -7.76,
+    "chg": -9.63,
     "date": "2026-12-23"
    },
    {
     "ticker": "INR=X",
     "label": "USD/INR",
-    "close": 92.83,
-    "chg": 0.5,
+    "close": 92.75,
+    "chg": 0.4,
     "date": "2026-12-23"
    },
    {
     "ticker": "BZ=F",
     "label": "Brent crude",
-    "close": 88.3,
-    "chg": -5.96,
+    "close": 88.5,
+    "chg": -5.75,
     "date": "2026-12-23"
    },
    {
     "ticker": "^TNX",
     "label": "US 10Y yield (%)",
     "close": 5.03,
-    "chg": 0.36,
+    "chg": 0.34,
     "date": "2026-12-23"
    }
   ]

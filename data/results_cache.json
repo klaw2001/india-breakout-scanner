@@ -111,6 +111,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "ADANIPOWER": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹19,439 Cr +44%, PAT ₹7,019 Cr +142% (incl ₹1,211 Cr tax write-back) YoY",
+  "checked": "2026-12-24",
+  "source": "web search"
+ },
  "AEGISLOG": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -396,6 +403,13 @@
   "verdict": "Good",
   "text": "Total income ₹43,416 Cr +17%, PAT ₹5,952 Cr +25% (to owners ₹2,758 Cr +23%) YoY",
   "checked": "2026-12-14",
+  "source": "web search"
+ },
+ "BAJAJHFL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹3,251 Cr +18%, NII ₹1,055 Cr +10%, PAT ₹757 Cr +18% (standalone) YoY",
+  "checked": "2026-12-24",
   "source": "web search"
  },
  "BAJAJHLDNG": {
@@ -1467,6 +1481,13 @@
   "verdict": "Bad",
   "text": "Rev ₹2,609 Cr +12%, PAT ₹112 Cr -43% YoY",
   "checked": "2026-12-15",
+  "source": "web search"
+ },
+ "JUBLINGREA": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,394 Cr +24%, PAT ₹111 Cr +60% YoY",
+  "checked": "2026-12-24",
   "source": "web search"
  },
  "JYOTICNC": {

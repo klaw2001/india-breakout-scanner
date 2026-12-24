@@ -95,3 +95,13 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-23,night,FORCEMOT,Force Motors,above,09:55,26413.2,3,25725.0,breakout,32545.0,15:15,26836.58,square-off,1270.14,75.68,1194.46,1.6
 2026-12-23,night,CAMPUS,Campus Activewear,near1,10:05,215.03,465,204.28,cap 5%,236.11,15:15,217.96,square-off,1362.45,83.07,1279.38,1.36
 2026-12-23,night,METROPOLIS,Metropolis Healthcare,above,11:25,657.33,152,638.0,breakout,716.1,15:15,661.42,square-off,621.68,82.83,538.85,0.62
+2026-12-24,night,IDEAFORGE,ideaForge,above,09:20,906.7,110,861.37,cap 5%,1156.9,15:15,906.9,square-off,22.0,82.59,-60.59,0.02
+2026-12-24,night,LTTS,L&T Technology Services,above,09:20,4640.42,21,4408.4,cap 5%,5582.3,15:15,4547.83,square-off,-1944.39,81.22,-2025.61,-2.0
+2026-12-24,night,METROPOLIS,Metropolis Healthcare,above,09:20,649.82,153,617.33,cap 5%,716.1,15:15,634.33,square-off,-2369.97,81.8,-2451.77,-2.38
+2026-12-24,night,CAMPUS,Campus Activewear,above,09:20,217.39,460,206.52,cap 5%,236.11,15:15,220.39,square-off,1380.0,83.08,1296.92,1.38
+2026-12-24,night,CARERATING,CARE Ratings,on,09:20,1718.56,58,1632.63,cap 5%,1829.1,15:15,1691.95,square-off,-1543.38,82.12,-1625.5,-1.55
+2026-12-24,night,FORCEMOT,Force Motors,above,09:50,26503.24,3,25725.0,breakout,32545.0,15:15,26531.73,square-off,85.47,75.44,10.03,0.11
+2026-12-24,night,ASTRAMICRO,Astra Microwave,near1,10:00,1843.92,54,1751.73,cap 5%,2506.4,15:15,1891.05,square-off,2545.02,83.26,2461.76,2.56
+2026-12-24,night,AETHER,Aether Industries,near1,10:15,2041.82,48,1939.73,cap 5%,2445.5,15:15,2082.96,square-off,1974.72,82.54,1892.18,2.01
+2026-12-24,night,ECOSMOBLTY,ECOS Mobility,near1,10:35,110.98,901,105.43,cap 5%,122.67,15:15,110.28,square-off,-630.7,82.5,-713.2,-0.63
+2026-12-24,night,AFFLE,Affle,above,10:55,1510.96,66,1466.9,breakout,1984.7,15:15,1520.04,square-off,599.28,82.76,516.52,0.6

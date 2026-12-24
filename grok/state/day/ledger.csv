@@ -102,3 +102,13 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-23,day,CARERATING,CARE Ratings Limited,above,10:45,1732.67,57,1689.3,breakout,1829.1,15:15,1695.45,square-off,-2121.54,81.63,-2203.17,-2.15
 2026-12-23,day,METROPOLIS,Metropolis Healthcare,above,11:25,657.33,152,638.0,breakout,716.1,15:15,661.42,square-off,621.68,82.83,538.85,0.62
 2026-12-23,day,TITAGARH,Titagarh Rail Systems,near1,14:05,711.91,140,676.31,cap 5%,802.0,15:15,707.2,square-off,-659.4,82.37,-741.77,-0.66
+2026-12-24,day,ASTRAMICRO,Astra Microwave,above,10:45,1857.13,53,1764.27,cap 5%,2506.4,15:15,1891.05,square-off,1797.76,82.64,1715.12,1.83
+2026-12-24,day,ECOSMOBLTY,ECOS Mobility,on,10:45,111.11,900,105.55,cap 5%,122.67,15:15,110.28,square-off,-747.0,82.47,-829.47,-0.75
+2026-12-24,day,METROPOLIS,Metropolis Healthcare,above,10:45,649.17,154,616.72,cap 5%,716.1,15:15,634.33,square-off,-2285.36,82.01,-2367.37,-2.29
+2026-12-24,day,CAMPUS,Campus Activewear,above,10:45,218.81,457,214.2,breakout,236.11,15:15,220.39,square-off,722.06,82.89,639.17,0.72
+2026-12-24,day,CARERATING,CARE Ratings Limited,above,10:45,1700.45,58,1615.43,cap 5%,1829.1,15:15,1691.95,square-off,-493.0,82.05,-575.05,-0.5
+2026-12-24,day,AETHER,Aether Industries,on,10:50,2049.42,48,1946.95,cap 5%,2445.5,15:15,2082.96,square-off,1609.92,82.57,1527.35,1.64
+2026-12-24,day,AFFLE,Affle,above,10:55,1510.96,66,1466.9,breakout,1984.7,15:15,1520.04,square-off,599.28,82.76,516.52,0.6
+2026-12-24,day,FORCEMOT,Force Motors,above,11:55,26473.23,3,25725.0,breakout,32545.0,15:15,26531.73,square-off,175.5,75.43,100.07,0.22
+2026-12-24,day,IDEAFORGE,ideaForge,near1,12:30,903.5,110,858.33,cap 5%,1156.9,15:15,906.9,square-off,374.0,82.57,291.43,0.38
+2026-12-24,day,TITAGARH,Titagarh Rail Systems,near1,14:10,712.26,140,676.64,cap 5%,802.0,15:15,711.64,square-off,-86.8,82.56,-169.36,-0.09

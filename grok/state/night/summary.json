@@ -1,23 +1,23 @@
 {
  "book": "night",
  "label": "Setup A · Night report",
- "updated": "2026-12-23 15:20 IST",
+ "updated": "2026-12-24 15:20 IST",
  "capital": 1000000,
- "equity": 988141.57,
- "net": -11858.43,
- "gross": -3985.18,
- "charges": 7873.25,
- "days": 10,
- "trades": 96,
- "wins": 50,
- "losses": 46,
- "win_rate": 52.1,
- "avg_win": 1110.73,
- "avg_loss": -1465.11,
- "profit_factor": 0.82,
+ "equity": 987442.31,
+ "net": -12557.69,
+ "gross": -3867.13,
+ "charges": 8690.56,
+ "days": 11,
+ "trades": 106,
+ "wins": 55,
+ "losses": 51,
+ "win_rate": 51.9,
+ "avg_win": 1122.07,
+ "avg_loss": -1456.3,
+ "profit_factor": 0.83,
  "max_drawdown_pct": -2.19,
  "by_reason": {
-  "square-off": 92,
+  "square-off": 102,
   "stop": 4
  },
  "daily": [
@@ -90,6 +90,13 @@
    "wins": 4,
    "net": 847.85,
    "equity": 988141.57
+  },
+  {
+   "date": "2026-12-24",
+   "trades": 10,
+   "wins": 5,
+   "net": -699.26,
+   "equity": 987442.31
   }
  ]
 }

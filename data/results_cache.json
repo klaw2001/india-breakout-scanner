@@ -118,6 +118,13 @@
   "checked": "2026-12-24",
   "source": "web search"
  },
+ "ADVENZYMES": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹215 Cr +16%, PAT ₹51 Cr +14% YoY",
+  "checked": "2026-12-26",
+  "source": "web search"
+ },
  "AEGISLOG": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -200,6 +207,13 @@
   "verdict": "Good",
   "text": "Rev ₹650 Cr +51%, PAT ₹17.6 Cr +26.7% YoY",
   "checked": "2026-11-28",
+  "source": "web search"
+ },
+ "ALIVUS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹682 Cr +16%, PAT ₹197 Cr +51% YoY",
+  "checked": "2026-12-26",
   "source": "web search"
  },
  "ALKEM": {
@@ -335,6 +349,13 @@
   "checked": "2026-12-18",
   "source": "web search"
  },
+ "ASTRAMICRO": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹263 Cr +22%, PAT ₹51 Cr +114% YoY",
+  "checked": "2026-12-26",
+  "source": "web search"
+ },
  "ATHERENERG": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -461,6 +482,13 @@
   "checked": "2026-11-28",
   "source": "web search"
  },
+ "BBL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Standalone: Rev ₹736 Cr +55%, PAT ₹46 Cr +63% YoY",
+  "checked": "2026-12-26",
+  "source": "web search"
+ },
  "BBOX": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -545,6 +573,13 @@
   "checked": "2026-12-04",
   "source": "web search"
  },
+ "BLSE": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹424 Cr +57%, PAT ₹20.5 Cr +12% YoY",
+  "checked": "2026-12-26",
+  "source": "web search"
+ },
  "BLUESTARCO": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -585,6 +620,13 @@
   "verdict": "Good",
   "text": "Rev +34%, PAT ₹808 Cr +45% YoY",
   "checked": "2026-11-30",
+  "source": "web search"
+ },
+ "CAMPUS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹452 Cr +17%, PAT ₹24 Cr +21% YoY",
+  "checked": "2026-12-26",
   "source": "web search"
  },
  "CAMS": {
@@ -663,6 +705,13 @@
   "text": "Rev ₹502 Cr −32%, PAT ₹216 Cr +39% YoY",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "CHEMPLASTS": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹1,323 Cr +28%, net loss ₹5.5 Cr (vs ₹51 Cr loss) YoY",
+  "checked": "2026-12-26",
+  "source": "web search"
  },
  "CHOICEIN": {
   "quarter": "Q2 FY27",
@@ -790,11 +839,25 @@
   "checked": "2026-12-16",
   "source": "web search"
  },
+ "CUPID": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹188 Cr +122%, PAT ₹56 Cr +133% YoY",
+  "checked": "2026-12-26",
+  "source": "web search"
+ },
  "CYIENT": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
   "text": "Rev ₹2,235 Cr +25%, PAT ₹121-133 Cr, down 5-7% YoY (sources differ)",
   "checked": "2026-12-03",
+  "source": "web search"
+ },
+ "CYIENTDLM": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹393 Cr +27%, PAT ₹34 Cr +6% (incl ₹18 Cr one-off gain) YoY",
+  "checked": "2026-12-26",
   "source": "web search"
  },
  "DABUR": {
@@ -865,6 +928,13 @@
   "verdict": "Good",
   "text": "Rev ₹1,032 Cr +135%, PAT ₹108 Cr +289% YoY",
   "checked": "2026-12-12",
+  "source": "web search"
+ },
+ "DIFFNKG": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹126 Cr +51%, PAT ₹12.8 Cr +25% YoY",
+  "checked": "2026-12-26",
   "source": "web search"
  },
  "DIVISLAB": {
@@ -1210,6 +1280,13 @@
   "checked": "2026-12-09",
   "source": "web search"
  },
+ "GSPCROP": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹558 Cr +20%, PAT ₹45 Cr -24% YoY",
+  "checked": "2026-12-26",
+  "source": "web search"
+ },
  "GUFICBIO": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1222,6 +1299,13 @@
   "verdict": "Good",
   "text": "Rev ₹7,613 Cr +15%, PAT ₹1,936 Cr +16% YoY",
   "checked": "2026-12-05",
+  "source": "web search"
+ },
+ "HARSHA": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹440 Cr +16%, PAT ₹45 Cr +24% YoY",
+  "checked": "2026-12-26",
   "source": "web search"
  },
  "HCLTECH": {

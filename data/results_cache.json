@@ -636,6 +636,13 @@
   "checked": "2026-12-14",
   "source": "web search"
  },
+ "CANFINHOME": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Total income ₹1,131 Cr +7.8%, PAT ₹275 Cr +9.2% YoY",
+  "checked": "2026-12-28",
+  "source": "web search"
+ },
  "CAPLIPOINT": {
   "quarter": "Q2 FY27",
   "verdict": "In-line",
@@ -2419,6 +2426,13 @@
   "verdict": "Good",
   "text": "Rev ₹16,180 Cr +16%, PAT ₹1,586 Cr +33% YoY",
   "checked": "2026-12-08",
+  "source": "web search"
+ },
+ "TEJASNET": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹406 Cr +55%, net loss ₹207 Cr (vs ₹307 Cr loss) YoY",
+  "checked": "2026-12-28",
   "source": "web search"
  },
  "TENNIND": {

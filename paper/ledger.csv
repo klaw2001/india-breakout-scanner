@@ -110,3 +110,4 @@ date,symbol,name,entry_time,entry,qty,stop,target,exit_time,exit,reason,gross,ch
 2026-12-24,YESBANK,Yes Bank,09:45,18.66,7829,18.34,19.13,12:15,19.12,target,3601.34,99.72,3501.62,1.44
 2026-12-24,FORTIS,Fortis Healthcare,09:45,913.81,150,897.19,934.26,15:15,907.45,square-off,-954.0,95.24,-1049.24,-0.38
 2026-12-24,LAURUSLABS,Laurus Labs,10:45,2909.45,44,2853.42,2987.16,15:15,2917.64,square-off,360.36,92.42,267.94,0.15
+2026-12-28,FORTIS,Fortis Healthcare,11:00,912.71,158,896.89,934.86,15:15,912.59,square-off,-18.96,98.02,-116.98,-0.01

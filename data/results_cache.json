@@ -1476,6 +1476,13 @@
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
  },
+ "INOXWIND": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹1,354 Cr +21%, PAT ₹69 Cr -43% YoY",
+  "checked": "2026-12-29",
+  "source": "web search"
+ },
  "INTELLECT": {
   "quarter": "Q2 FY27",
   "verdict": "In-line",

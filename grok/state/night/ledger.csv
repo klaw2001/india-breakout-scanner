@@ -112,3 +112,13 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-28,night,CAMPUS,Campus Activewear,above,09:20,217.91,458,207.01,cap 5%,236.11,15:15,224.91,square-off,3206.0,83.53,3122.47,3.21
 2026-12-28,night,METROPOLIS,Metropolis Healthcare,near1,09:35,640.22,156,608.21,cap 5%,716.1,15:15,660.92,square-off,3229.2,83.56,3145.64,3.23
 2026-12-28,night,ECOSMOBLTY,ECOS Mobility,near1,09:35,111.05,900,105.49,cap 5%,122.67,15:15,110.08,square-off,-873.0,82.41,-955.41,-0.87
+2026-12-29,night,METROPOLIS,Metropolis Healthcare,above,09:20,657.38,152,638.0,breakout,774.3,15:15,666.32,square-off,1358.88,83.04,1275.84,1.36
+2026-12-29,night,LEMONTREE,Lemon Tree Hotels,above,09:35,113.33,882,107.66,cap 5%,145.84,15:15,112.44,square-off,-784.98,82.44,-867.42,-0.79
+2026-12-29,night,ARVIND,Arvind,on,09:35,549.42,182,521.95,cap 5%,632.25,15:15,541.43,square-off,-1454.18,82.26,-1536.44,-1.45
+2026-12-29,night,ARVSMART,Arvind SmartSpaces,on,09:40,649.22,154,616.76,cap 5%,813.95,15:15,649.68,square-off,70.84,82.69,-11.85,0.07
+2026-12-29,night,SJS,SJS Enterprises,on,09:50,2242.72,44,2130.58,cap 5%,2295.5,15:15,2214.79,square-off,-1228.92,81.86,-1310.78,-1.25
+2026-12-29,night,TITAGARH,TITAGARH,near1,10:10,715.26,139,696.2,invalidation,802.0,15:15,707.0,square-off,-1148.14,82.15,-1230.29,-1.15
+2026-12-29,night,BHEL,BHEL,near1,10:35,456.88,218,434.03,cap 5%,508.35,15:15,451.07,square-off,-1266.58,82.18,-1348.76,-1.27
+2026-12-29,night,INDHOTEL,Indian Hotels,near1,12:55,914.26,109,868.54,cap 5%,1064.3,15:15,906.2,square-off,-878.54,82.31,-960.85,-0.88
+2026-12-29,night,ENRIN,Siemens Energy India,on,13:20,3350.07,29,3182.57,cap 5%,4005.5,15:15,3329.23,square-off,-604.36,81.5,-685.86,-0.62
+2026-12-29,night,ECOSMOBLTY,ECOS Mobility,near1,10:35,111.05,900,105.49,cap 5%,122.67,15:15,109.23,square-off,-1638.0,82.19,-1720.19,-1.64

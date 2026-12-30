@@ -24,21 +24,24 @@ jobs:
           cache: pip
           cache-dependency-path: requirements-scan.txt
       - run: pip install -r requirements-scan.txt
-      - name: Replay both setups
-        env:
-          DAY: ${{ github.event.inputs.date }}
+      - name: End to end
         run: |
-          echo "$DAY" | grep -Eq '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' || { echo "bad date"; exit 1; }
-          for b in night day; do
-            echo "### $b" | tee -a replay.txt
-            if [ -f "grok/watchlists/${DAY}_$b.json" ]; then
-              python -m grok.engine replay --book "$b" --date "$DAY" 2>&1 | tee -a replay.txt
-            else
-              echo "no $b watchlist for $DAY" | tee -a replay.txt
-            fi
-          done
-          { echo '```'; cat replay.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: grok-replay
-          path: grok/state/*/replays/*.json
+          python - <<'PY'
+          import json
+          from datetime import datetime
+          from grok import engine as E, config as C
+          for b in ("night", "day"):
+              wl = json.load(open(f"grok/watchlists/2026-12-30_{b}.json"))
+              C.BACKFILL = False
+              st = E.new_state(b, "2026-12-30", wl, loaded_at=datetime(2026, 12, 30, 11, 40))
+              E.save(st, E.day_file(b, "2026-12-30"))
+          PY
+          python -m grok.engine run
+          echo "=== second run"; python -m grok.engine run
+          for b in night day; do tail -n 3 grok/state/$b/ledger.csv; done
+          python -c "
+          import json
+          from grok import web
+          p=web.payload()
+          for b in p['books']: print(b['short'], b['today']['realized'], b['today']['unrealized'], round(b['today']['realized']+b['today']['unrealized'],2), b['today']['backfilled_until'], b['summary']['net'], b['summary']['days'])
+          print('PAYLOAD'+json.dumps(p, ensure_ascii=True))"

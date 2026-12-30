@@ -1105,6 +1105,13 @@
   "checked": "2026-12-12",
   "source": "web search"
  },
+ "FEDERALBNK": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "NII ₹3,153 Cr +26%, standalone PAT ₹1,386 Cr +45% YoY",
+  "checked": "2026-12-31",
+  "source": "web search"
+ },
  "FILATEX": {
   "quarter": "Q2 FY27",
   "verdict": "In-line",
@@ -2230,6 +2237,13 @@
   "verdict": "Good",
   "text": "Rev ₹1,242 Cr +18%, PAT ₹144 Cr +106% YoY",
   "checked": "2026-12-09",
+  "source": "web search"
+ },
+ "RADICO": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,745 Cr +17%, PAT ₹232 Cr +66% YoY",
+  "checked": "2026-12-31",
   "source": "web search"
  },
  "RAINBOW": {

@@ -122,3 +122,15 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-29,night,INDHOTEL,Indian Hotels,near1,12:55,914.26,109,868.54,cap 5%,1064.3,15:15,906.2,square-off,-878.54,82.31,-960.85,-0.88
 2026-12-29,night,ENRIN,Siemens Energy India,on,13:20,3350.07,29,3182.57,cap 5%,4005.5,15:15,3329.23,square-off,-604.36,81.5,-685.86,-0.62
 2026-12-29,night,ECOSMOBLTY,ECOS Mobility,near1,10:35,111.05,900,105.49,cap 5%,122.67,15:15,109.23,square-off,-1638.0,82.19,-1720.19,-1.64
+2026-12-30,night,AFFLE,Affle,on,09:20,1597.2,62,1517.34,cap 5%,1984.7,10:40,1516.58,stop,-4998.44,80.9,-5079.34,-5.05
+2026-12-30,night,ARVSMART,Arvind SmartSpaces,on,09:20,662.18,151,648.15,breakout,813.95,12:15,647.83,stop,-2166.85,82.05,-2248.9,-2.17
+2026-12-30,night,LEMONTREE,Lemon Tree Hotels,on,09:20,113.97,877,108.27,cap 5%,145.84,15:15,113.88,square-off,-78.93,82.64,-161.57,-0.08
+2026-12-30,night,AETHER,Aether Industries,near1,09:20,2125.26,47,2019.0,cap 5%,2567.3,15:15,2164.82,square-off,1859.32,83.18,1776.14,1.86
+2026-12-30,night,MOTILALOFS,Motilal Oswal,on,09:20,1334.67,74,1267.93,cap 5%,1603.9,15:15,1335.03,square-off,26.64,82.25,-55.61,0.03
+2026-12-30,night,ABCAPITAL,Aditya Birla Capital,near2,09:20,415.06,240,394.3,cap 5%,484.9,15:15,399.5,square-off,-3734.4,81.47,-3815.87,-3.75
+2026-12-30,night,GROWW,Groww,near1,09:20,248.36,402,235.95,cap 5%,289.95,15:15,247.57,square-off,-317.58,82.53,-400.11,-0.32
+2026-12-30,night,INDHOTEL,Indian Hotels,on,09:20,918.41,108,872.49,cap 5%,1064.3,15:15,928.44,square-off,1083.24,82.7,1000.54,1.09
+2026-12-30,night,SJS,SJS Enterprises,near1,09:20,2240.22,44,2128.21,cap 5%,2295.5,15:15,2228.99,square-off,-494.12,82.03,-576.15,-0.5
+2026-12-30,night,CRAFTSMAN,Craftsman Automation,near1,09:25,13966.98,7,13268.63,cap 5%,16849.0,15:15,14371.81,square-off,2833.81,82.7,2751.11,2.9
+2026-12-30,night,METROPOLIS,Metropolis Healthcare,above,10:45,657.43,152,638.0,breakout,774.3,15:15,649.77,square-off,-1164.32,82.32,-1246.64,-1.17
+2026-12-30,night,ARVSMART,Arvind SmartSpaces,on,12:20,652.33,153,619.71,cap 5%,813.95,15:15,645.43,square-off,-1055.7,82.31,-1138.01,-1.06

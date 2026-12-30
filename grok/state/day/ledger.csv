@@ -115,3 +115,18 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-28,day,LEMONTREE,Lemon Tree Hotels,on,10:45,113.04,884,107.38,cap 5%,145.84,15:15,113.38,square-off,300.56,82.74,217.82,0.3
 2026-12-28,day,METROPOLIS,Metropolis Healthcare,above,10:45,648.27,154,615.86,cap 5%,774.3,15:15,660.92,square-off,1948.1,83.18,1864.92,1.95
 2026-12-28,day,ARVSMART,Arvind SmartSpaces,near1,13:15,651.58,153,619.0,cap 5%,813.95,15:15,645.18,square-off,-979.2,82.29,-1061.49,-0.98
+2026-12-29,day,ARVIND,Arvind,on,10:45,551.03,181,523.47,cap 5%,632.25,15:15,541.43,square-off,-1737.6,82.09,-1819.69,-1.74
+2026-12-29,day,SJS,SJS Enterprises,on,10:45,2244.02,44,2131.82,cap 5%,2295.5,15:15,2214.79,square-off,-1286.12,81.86,-1367.98,-1.3
+2026-12-29,day,TCPLPACK,TCPL Packaging,on,10:55,4925.36,20,4679.09,cap 5%,6452.9,15:15,4722.64,square-off,-4054.4,80.99,-4135.39,-4.12
+2026-12-29,day,ARVSMART,Arvind SmartSpaces,on,11:00,653.08,153,620.42,cap 5%,813.95,15:15,649.68,square-off,-520.2,82.5,-602.7,-0.52
+2026-12-29,day,BHEL,BHEL,on,12:25,456.38,219,433.56,cap 5%,508.35,15:15,451.07,square-off,-1162.89,82.33,-1245.22,-1.16
+2026-12-29,day,INDHOTEL,Indian Hotels,on,12:55,914.26,109,868.54,cap 5%,1064.3,15:15,906.2,square-off,-878.54,82.31,-960.85,-0.88
+2026-12-29,day,ENRIN,Siemens Energy India,near1,13:20,3350.07,29,3182.57,cap 5%,4005.5,15:15,3329.23,square-off,-604.36,81.5,-685.86,-0.62
+2026-12-30,day,LEMONTREE,Lemon Tree Hotels,above,10:45,114.08,876,108.37,cap 5%,145.84,15:15,113.88,square-off,-175.2,82.61,-257.81,-0.18
+2026-12-30,day,ARVSMART,Arvind SmartSpaces,above,10:45,658.73,151,625.79,cap 5%,813.95,15:15,645.43,square-off,-2008.3,81.92,-2090.22,-2.02
+2026-12-30,day,CRAFTSMAN,Craftsman Automation,above,10:45,13968.98,7,13270.53,cap 5%,16849.0,15:15,14371.81,square-off,2819.81,82.7,2737.11,2.88
+2026-12-30,day,MOTILALOFS,Motilal Oswal,above,10:45,1334.07,74,1267.36,cap 5%,1603.9,15:15,1335.03,square-off,71.04,82.25,-11.21,0.07
+2026-12-30,day,AETHER,Aether Industries,above,10:45,2162.98,46,2112.3,breakout,2567.3,15:15,2164.82,square-off,84.64,82.53,2.11,0.09
+2026-12-30,day,METROPOLIS,Metropolis Healthcare,above,10:45,657.43,152,638.0,breakout,774.3,15:15,649.77,square-off,-1164.32,82.32,-1246.64,-1.17
+2026-12-30,day,INDHOTEL,Indian Hotels,above,10:45,926.26,107,879.95,cap 5%,1064.3,15:15,928.44,square-off,233.26,82.43,150.83,0.24
+2026-12-30,day,SANSERA,Sansera Engineering,near1,11:50,5539.37,18,5262.4,cap 5%,6508.0,15:15,5479.26,square-off,-1081.98,82.27,-1164.25,-1.09

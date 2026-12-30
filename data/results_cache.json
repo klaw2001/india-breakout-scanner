@@ -76,6 +76,13 @@
   "checked": "2026-11-30",
   "source": "web search"
  },
+ "ABSLAMC": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹484 Cr +5%, PAT ₹221 Cr -8% YoY",
+  "checked": "2026-12-30",
+  "source": "https://univest.in/blogs/aditya-birla-sun-life-amc-q2-results-fy27-pat-221-crore"
+ },
  "ACE": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1217,6 +1224,13 @@
   "checked": "2026-12-01",
   "source": "web search"
  },
+ "GLENMARK": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹4,247 Cr -30%, PAT ₹264 Cr -57% YoY (high licensing base)",
+  "checked": "2026-12-30",
+  "source": "https://www.freepressjournal.in/business/glenmark-pharmaceuticals-q2-profit-plunges-567-to-264-crore"
+ },
  "GMMPFAUDLR": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -1314,6 +1328,13 @@
   "text": "Rev ₹440 Cr +16%, PAT ₹45 Cr +24% YoY",
   "checked": "2026-12-26",
   "source": "web search"
+ },
+ "HBLENGINE": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹872 Cr -29%, PAT ₹193 Cr -50% YoY",
+  "checked": "2026-12-30",
+  "source": "https://univest.in/blogs/hbl-engineering-q2-results-fy27-pat-193-crore"
  },
  "HCLTECH": {
   "quarter": "Q2 FY27",
@@ -1553,6 +1574,13 @@
   "checked": "2026-12-03",
   "source": "web search"
  },
+ "JMFINANCIL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Net rev ₹712 Cr +1%, PAT ₹240 Cr -11% YoY",
+  "checked": "2026-12-30",
+  "source": "https://pro.edgex.exchange/en-US/news/article/jm-financial-q2-results-profit-down-nii-up"
+ },
  "JSWCEMENT": {
   "quarter": "Q2 FY27",
   "verdict": "In-line",
@@ -1566,6 +1594,13 @@
   "text": "Rev ₹6,368 Cr +23%, PAT ₹1,141 Cr +38% YoY",
   "checked": "2026-12-18",
   "source": "web search"
+ },
+ "JSWINFRA": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹1,481 Cr +17%, PAT ₹318 Cr -12% YoY (forex loss)",
+  "checked": "2026-12-30",
+  "source": "https://upstox.com/news/market-news/earnings/jsw-infrastructure-q2-results-net-profit-declines-12-on-unrealised-forex-losses-revenue-rises-to-1-481-crore/article-202486/"
  },
  "JSWSTEEL": {
   "quarter": "Q2 FY27",
@@ -1671,6 +1706,13 @@
   "text": "Rev ₹2,206 Cr +33%, PAT ₹441 Cr +126% YoY",
   "checked": "2026-12-02",
   "source": "web search"
+ },
+ "LENSKART": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹2,845 Cr +36%, PAT ₹232 Cr +125% YoY",
+  "checked": "2026-12-30",
+  "source": "https://www.freepressjournal.in/business/lenskart-q2-fy27-profit-surges-125-to-23245-crore-revenue-climbs-36-to-2845-crore"
  },
  "LGEINDIA": {
   "quarter": "Q2 FY27",
@@ -1980,6 +2022,13 @@
   "checked": "2026-12-02",
   "source": "web search"
  },
+ "NUVAMA": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Net rev ₹937 Cr +21%, PAT ₹304 Cr +19% YoY",
+  "checked": "2026-12-30",
+  "source": "https://www.kotakneo.com/news/stocks/nuvama-wealth-management-q2-fy27-results-share-price-in-focus/"
+ },
  "NYKAA": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -2000,6 +2049,13 @@
   "text": "Rev ₹1,907 Cr +7%, PAT ₹702 Cr +29% YoY",
   "checked": "2026-12-22",
   "source": "web search"
+ },
+ "OIL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹11,915 Cr +22%, PAT ₹2,309 Cr +62% YoY",
+  "checked": "2026-12-30",
+  "source": "https://www.businessworld.in/article/oil-india-q2-profit-jumps-62-to-rs-2-309-cr-revenue-rises-22-633313"
  },
  "OLECTRA": {
   "quarter": "Q2 FY27",
@@ -2372,6 +2428,13 @@
   "checked": "2026-12-03",
   "source": "web search"
  },
+ "TATACAP": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹9,342 Cr +21%, NII ₹3,696 Cr +23%, PAT ₹1,660 Cr +51% YoY",
+  "checked": "2026-12-30",
+  "source": "https://www.freepressjournal.in/business/tata-capital-q2-results-net-profit-jumps-51-to-1660-crore-as-revenue-rises-21"
+ },
  "TATACHEM": {
   "quarter": "Q2 FY27",
   "verdict": "Bad",
@@ -2420,6 +2483,13 @@
   "text": "Rev ₹65,436 Cr +11.5%, PAT ₹3,700 Cr +16% YoY",
   "checked": "2026-12-21",
   "source": "web search"
+ },
+ "TBOTEK": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹866 Cr +53%, PAT ₹76 Cr +12% YoY",
+  "checked": "2026-12-30",
+  "source": "https://inc42.com/buzz/tbo-tek-q2-profit-rises-12-5-yoy-to-%E2%82%B976-cr-revenue-up-53/"
  },
  "TCS": {
   "quarter": "Q2 FY27",
@@ -2560,6 +2630,13 @@
   "text": "Rev ₹2,866 Cr +16%, PAT ₹359 Cr +91% YoY",
   "checked": "2026-12-15",
   "source": "web search"
+ },
+ "WELCORP": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹4,644 Cr +6%, PAT ₹499 Cr +13% YoY",
+  "checked": "2026-12-30",
+  "source": "https://www.oquilia.com/news/welspun-corp-q2-results-net-profit-rises-13-percent-to-rs-498-crore"
  },
  "WELSPUNLIV": {
   "quarter": "Q2 FY27",

@@ -28,7 +28,8 @@ For day: the subject date must be TODAY. For night: it must be the last trading 
 - day: search again every 5 minutes (`sleep 300`) until 11:15 IST.
 
 Still nothing: send ONE message with SendUserMessage, e.g. "Setup A: Grokbot's night report hadn't
-arrived by 05:05 IST, so Setup A won't trade today." (Setup B: "...by 11:15 IST..."). Then stop.
+arrived by 05:05 IST, so Setup A isn't trading yet; it will be filled in from 09:20 once the report is in." (Setup B: "...by 11:15 IST...
+from 10:45..."). Then stop.
 
 ## 2. Download the PDF
 Call Gmail `download_gmail_attachment` with **only the message id** (the PDF is the email's only attachment;

@@ -34,6 +34,10 @@ carried overnight.
 - **Re-entry:** allowed after a candle closes back at/below the breakout and then closes above it again.
 - **Charges:** Zerodha equity intraday (0.03%/₹20 brokerage, 0.025% STT on sell, 0.00307% NSE,
   ₹10/crore SEBI, 0.003% stamp on buy, 18% GST).
+- **Late watchlist:** the day is still traded from the setup's normal start, on the real 5-minute candles, as if
+  the list had been on time (never from before Grokbot's email was received). The dashboard marks it "Backfilled".
+  Sessions missed in the last 5 trading days are filled in as soon as their watchlist is in the repo. The version
+  that started late, if there was one, is kept in `grok/state/<book>/late_start/`. Off switch: `BACKFILL` in config.
 - **Pause** (button in the web app): no new buys for that setup; open positions are still managed.
 
 ## Files
@@ -63,11 +67,18 @@ It adds an nginx site (installing nginx if nothing is on port 80; other nginx si
 Let's Encrypt certificate that renews itself, and makes the app listen on 127.0.0.1 only, so from then on the
 dashboard is at `https://ai-trader.shringar.co.in` and the bare `:8090` address stops working.
 
+### Backup when a Claude task doesn't run (optional, once)
+`bash ~/grok-paper/grok/setup_mail.sh` asks for a Google app password (stored only on the server, in
+`~/.grok-mail.env`). From then on, if a watchlist is missing at 08:50 (A) or 10:40 (B), the server reads
+Grokbot's email itself. With `~/.paper.env` set, it also sends one Telegram alert if a list is still missing at
+09:20 (A) or 11:20 (B).
+
 ## Useful commands (on the server)
 ```bash
 tail -f ~/grok-logs/$(TZ=IST-5:30 date +%F).log                 # today's activity
 cd ~/grok-paper && ~/grok-venv/bin/python -m grok.engine check   # data feed OK?
 ~/grok-venv/bin/python -m grok.engine replay --book night --date 2026-12-08   # replay a past day (Yahoo keeps ~60 days)
+~/grok-venv/bin/python -m grok.engine backfill --date 2026-12-29                # fill in one missed session
 systemctl restart grok-web                                        # restart the web app
 cd ~/grok-paper && git pull                                       # pick up rule changes (cron also pulls)
 ```

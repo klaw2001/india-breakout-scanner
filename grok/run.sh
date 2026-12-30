@@ -33,11 +33,15 @@ flock -w 240 9 || { echo "$(date '+%T') lock busy, skipping $MODE" >>"$LOG"; exi
 
 pull() { git pull --rebase --autostash -q || echo "git pull failed (using the copy on disk)"; }
 
-need_pull() {   # true while a setup's watchlist for today hasn't arrived (and could still be traded)
-  [ "$HM" -gt 1445 ] && return 1
+need_pull() {   # true while a setup's watchlist for today hasn't arrived (a late one is filled in from the morning)
   [ -f "grok/state/night/days/$TODAY.json" ] || return 0
   [ "$HM" -ge 1020 ] && [ ! -f "grok/state/day/days/$TODAY.json" ] && return 0
   return 1
+}
+
+from_mail() {   # backup when no Claude task delivered the watchlist: read the report from Gmail (off until setup_mail.sh)
+  [ -f "$HOME/.grok-mail.env" ] && need_pull || return 0
+  "$PY" -m grok.fetch_mail
 }
 
 push() {
@@ -52,11 +56,15 @@ push() {
   echo "=== $(TZ=$TZ_IST date '+%F %T') IST  $MODE"
   case "$MODE" in
     prepare) pull
+             from_mail
              "$PY" -m grok.engine run ;;
     run)     need_pull && pull
+             from_mail
              sleep "${GROK_RUN_DELAY:-50}"      # let Yahoo finish the candle that just closed
              "$PY" -m grok.engine run ;;
-    close)   "$PY" -m grok.engine close && touch "$HOME/grok-logs/.closed-$TODAY"
+    close)   pull
+             from_mail
+             "$PY" -m grok.engine close && touch "$HOME/grok-logs/.closed-$TODAY"
              push close ;;
     *)       echo "usage: run.sh auto|prepare|run|close" ;;
   esac

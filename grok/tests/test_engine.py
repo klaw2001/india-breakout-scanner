@@ -88,9 +88,65 @@ def test_day_book_and_late_load():
     st = run("day", rows, paths)
     assert [(t["symbol"], t["entry_time"]) for t in st["closed"]] == [("EARLY", "10:45"), ("LATE", "11:15")], st["closed"]
     st2 = run("day", rows, paths, loaded_at=pd.Timestamp(f"{DAY} 11:07").to_pydatetime())
-    assert st2["start_after"] == "11:05", st2["start_after"]
-    assert [(t["symbol"], t["entry_time"]) for t in st2["closed"]] == [("EARLY", "11:10"), ("LATE", "11:15")], st2["closed"]
-    print("day book ok: first entry 10:45; late load starts", st2["start_after"])
+    assert st2["closed"] == st["closed"], "a late watchlist must give the same trades as an on-time one"
+    assert st2["backfilled_until"] == "11:05" and st["backfilled_until"] is None
+    # the report itself only came at 11:03: nothing may be bought before that, however late it is loaded
+    w = wl(rows)
+    w["meta"]["email_received"] = f"{DAY}T05:33:00Z"
+    st3 = E.new_state("day", DAY, w, loaded_at=pd.Timestamp(f"{DAY} 13:00").to_pydatetime())
+    E.process(st3, {f"{s}.NS": candles(p) for s, p in paths.items()})
+    assert st3["start_after"] == "11:00" and [t["entry_time"] for t in st3["closed"]] == ["11:05", "11:15"], st3["closed"]
+    print("day book ok: first entry 10:45; late load fills in the same trades; never before the report arrived")
+
+
+def test_backfill_files():
+    """Late start is redone from the morning, a missed session is filled in, and nothing is counted twice."""
+    import json
+    import tempfile
+    from datetime import date, datetime
+    from pathlib import Path
+    keep = E.STATE, E.WATCHLISTS, E.LOCAL, E.fetch_candles, E.now_ist, C.BACKFILL
+    quiet, E.alert_missing = E.alert_missing, lambda *a: None
+    tmp = Path(tempfile.mkdtemp())
+    E.STATE, E.WATCHLISTS, E.LOCAL = tmp / "state", tmp / "wl", tmp / "local"
+    rows = [row("AAA"), row("BBB")]
+    data = {"AAA.NS": candles({"09:20": 101.0, "15:15": 103.0}), "BBB.NS": candles({"12:00": 101.0, "15:15": 100.5})}
+    E.fetch_candles = lambda t, day, now=None, **k: {
+        s: d[d.index + pd.Timedelta(minutes=5) <= pd.Timestamp(now)] if now else d for s, d in data.items()}
+    try:
+        day = date.fromisoformat(DAY)
+        E.save(wl(rows), E.WATCHLISTS / f"{DAY}_night.json")
+        C.BACKFILL = False                                   # the old rule: loaded 11:40, so it buys at 11:45
+        E.now_ist = lambda: datetime(2026, 12, 9, 11, 46)
+        E.save(E.new_state("night", DAY, wl(rows), loaded_at=datetime(2026, 12, 9, 11, 40)), E.day_file("night", day))
+        E.cmd_run(day)
+        assert E.load_json(E.day_file("night", day))["open"]["AAA"]["entry_time"] == "11:45"
+        C.BACKFILL = True                                    # the server gets the new code at 12:06
+        E.now_ist = lambda: datetime(2026, 12, 9, 12, 6)
+        E.cmd_run(day)
+        st = E.load_json(E.day_file("night", day))
+        assert {k: p["entry_time"] for k, p in st["open"].items()} == {"AAA": "09:20", "BBB": "12:00"}, st["open"]
+        assert st["backfilled_until"] == "12:05" and st["loaded_at"] == "11:40"
+        assert (E.book_dir("night") / "late_start" / f"{DAY}.json").exists()
+        E.now_ist = lambda: datetime(2026, 12, 9, 15, 21)
+        E.cmd_close(day)
+        E.cmd_close(day)
+        s = E.load_json(E.book_dir("night") / "summary.json")
+        assert s["trades"] == 2 and s["days"] == 1 and s["daily"][0]["backfilled"] == "12:05", s
+        assert E.load_json(E.day_file("day", day))["status"] == "no-report"
+        E.save(wl(rows), E.WATCHLISTS / f"{DAY}_day.json")   # setup B's list turns up a day later
+        E.now_ist = lambda: datetime(2026, 12, 10, 8, 50)
+        for _ in range(2):
+            E.catch_up(date(2026, 12, 10))
+        s = E.load_json(E.book_dir("day") / "summary.json")
+        assert s["trades"] == 2 and E.load_json(E.day_file("day", day))["closed"][0]["entry_time"] == "10:45", s
+        assert json.loads((E.book_dir("night") / "summary.json").read_text())["trades"] == 2
+        E.save(dict(meta={}, rows=[]), E.LOCAL / f"{DAY}_day.json")
+        assert E.watchlist_file("day", DAY).parent == E.WATCHLISTS, "the list in git wins over the server's own"
+    finally:
+        E.STATE, E.WATCHLISTS, E.LOCAL, E.fetch_candles, E.now_ist, C.BACKFILL = keep
+        E.alert_missing = quiet
+    print("backfill ok: late start redone from 09:20, missed session filled in, no double counting")
 
 
 def test_pause_and_last_entry():
@@ -112,6 +168,7 @@ if __name__ == "__main__":
     test_rules()
     test_slots_and_ranking()
     test_day_book_and_late_load()
+    test_backfill_files()
     test_pause_and_last_entry()
     test_charges()
     print("ALL OK")

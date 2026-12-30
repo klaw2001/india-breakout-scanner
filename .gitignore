@@ -3,3 +3,4 @@ __pycache__/
 .venv/
 grok/control.json
 grok/state/**/*.tmp
+grok/local/

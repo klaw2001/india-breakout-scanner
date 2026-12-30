@@ -2,6 +2,7 @@
 
     python -m grok.engine run        # every 5 min in market hours: load watchlists, process closed candles
     python -m grok.engine close      # after 15:15: square off leftovers, ledger, summary
+    python -m grok.engine backfill   # fill sessions a setup missed or started late (also happens by itself in run/close)
     python -m grok.engine check      # smoke test on the server (Yahoo 5-minute data)
     python -m grok.engine replay --book night --date 2026-12-08 [--watchlist grok/watchlists/2026-12-08_night.json]
 
@@ -34,6 +35,7 @@ from . import config as C
 ROOT = Path(__file__).resolve().parent.parent
 GROK = ROOT / "grok"
 WATCHLISTS = GROK / "watchlists"
+LOCAL = GROK / "local"                 # not in git: watchlists the server read from Gmail itself (grok/fetch_mail.py)
 STATE = GROK / "state"
 CONTROL = GROK / "control.json"
 LEDGER_COLS = ["date", "book", "symbol", "name", "group", "entry_time", "entry", "qty", "stop", "stop_rule",
@@ -75,7 +77,9 @@ def day_file(book: str, day, replay=False) -> Path:
 
 
 def watchlist_file(book: str, day) -> Path:
-    return WATCHLISTS / f"{day}_{book}.json"
+    p = WATCHLISTS / f"{day}_{book}.json"
+    q = LOCAL / p.name
+    return q if q.exists() and not p.exists() else p
 
 
 def save(obj, path: Path):
@@ -117,11 +121,30 @@ def eligibility(r: dict):
     return None
 
 
+def _floor(t) -> int:
+    return (t.hour * 60 + t.minute) // C.CANDLE_MINUTES * C.CANDLE_MINUTES
+
+
+def proper_start(book: str, day, wl: dict) -> int:
+    """Minutes after which this setup may trade: its normal start, but never before the report was received."""
+    start = hm(C.BOOKS[book]["first_entry"]) - C.CANDLE_MINUTES   # first candle processed is the one ending first_entry
+    try:
+        got = datetime.fromisoformat(str(wl["meta"]["email_received"]).replace("Z", "+00:00"))
+        got = got.astimezone(C.IST) if got.tzinfo else got
+    except (KeyError, ValueError):
+        return start
+    return max(start, _floor(got)) if str(got.date()) == str(day) else start
+
+
 def new_state(book: str, day, wl: dict, loaded_at=None) -> dict:
-    first = hm(C.BOOKS[book]["first_entry"])
-    start_after = first - C.CANDLE_MINUTES                 # first candle processed is the one ending first_entry
-    if loaded_at is not None:                               # loaded late: only candles that close after loading
-        start_after = max(start_after, (loaded_at.hour * 60 + loaded_at.minute) // C.CANDLE_MINUTES * C.CANDLE_MINUTES)
+    start_after, backfilled = proper_start(book, day, wl), None
+    if loaded_at is not None:
+        load = _floor(loaded_at) if str(loaded_at.date()) == str(day) else hm(C.SQUARE_OFF)   # filled in on a later day
+        if load > start_after:                              # loaded late
+            if C.BACKFILL:
+                backfilled = fmt(min(load, hm(C.SQUARE_OFF)))   # candles up to here are filled in from price history
+            else:
+                start_after = load
     watch = []
     for r in wl["rows"]:
         why = eligibility(r)
@@ -135,7 +158,7 @@ def new_state(book: str, day, wl: dict, loaded_at=None) -> dict:
                             stocks=len(wl["rows"]), results=m.get("results")),
                 capital=C.CAPITAL, slots=C.SLOTS, position_size=C.POSITION_SIZE,
                 loaded_at=(loaded_at.strftime("%H:%M") if loaded_at else None), start_after=fmt(start_after),
-                processed_until=None, watch=watch, open={}, closed=[], skipped=[], events=[])
+                backfilled_until=backfilled, processed_until=None, watch=watch, open={}, closed=[], skipped=[], events=[])
 
 
 # ---------------------------------------------------------------- candles
@@ -324,6 +347,33 @@ def append_ledger(st):
             w.writerow(dict(t, date=st["date"], book=st["book"]))
 
 
+def drop_from_ledger(book: str, day):
+    """Remove a session's trades before it is filled in again, so nothing is counted twice."""
+    path = book_dir(book) / "ledger.csv"
+    if not path.exists():
+        return
+    with path.open() as f:
+        rows = [r for r in csv.DictReader(f) if r["date"] != str(day)]
+    _write_ledger(path, rows)
+
+
+def sort_ledger(book: str):
+    path = book_dir(book) / "ledger.csv"
+    if path.exists():
+        with path.open() as f:
+            rows = sorted(csv.DictReader(f), key=lambda r: r["date"])      # stable: keeps the order within a day
+        _write_ledger(path, rows)
+
+
+def _write_ledger(path: Path, rows: list):
+    tmp = path.with_suffix(".csv.tmp")
+    with tmp.open("w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=LEDGER_COLS, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(rows)
+    os.replace(tmp, path)
+
+
 def rebuild_summary(book: str) -> dict:
     path = book_dir(book) / "ledger.csv"
     days = {}
@@ -336,7 +386,9 @@ def rebuild_summary(book: str) -> dict:
     for p in sorted((book_dir(book) / "days").glob("*.json")):
         st = load_json(p, {})
         if st.get("status") in ("closed",):
-            days.setdefault(st["date"], dict(date=st["date"], trades=0, wins=0, net=0.0))
+            d = days.setdefault(st["date"], dict(date=st["date"], trades=0, wins=0, net=0.0))
+            if st.get("backfilled_until"):
+                d["backfilled"] = st["backfilled_until"]
     for t in trades:
         d = days.setdefault(t["date"], dict(date=t["date"], trades=0, wins=0, net=0.0))
         d["trades"] += 1
@@ -372,17 +424,90 @@ def ensure_state(book, day, now=None):
     """Today's state for a book: existing file, or a new one if the watchlist has arrived. None if no watchlist yet."""
     path = day_file(book, day)
     st = load_json(path)
-    if st:
-        return st
     wl = load_json(watchlist_file(book, day))
+    if st and not (wl and needs_backfill(st, book, day, wl)):
+        return st
     if not wl:
         return None
+    redone = None
+    if st and st.get("loaded_at"):                          # started late under the old rule: keep that version, redo the day
+        save(st, book_dir(book) / "late_start" / f"{day}.json")
+        redone = fmt(min(_floor(now or now_ist()), hm(C.SQUARE_OFF)))
+        now = datetime.combine(date.fromisoformat(str(day)), datetime.strptime(st["loaded_at"], "%H:%M").time())
     st = new_state(book, day, wl, loaded_at=now)
+    st["backfilled_until"] = redone or st["backfilled_until"]
     save(st, path)
     n = sum(1 for w in st["watch"] if w["eligible"])
     print(f"[{C.BOOKS[book]['short']}] {day}: watchlist loaded at {st['loaded_at']}: {len(st['watch'])} stocks in the report, "
-          f"{n} tradeable; first candle after {st['start_after']}")
+          f"{n} tradeable; first candle after {st['start_after']}"
+          + (f"; filling in {st['start_after']}-{st['backfilled_until']} from price history" if st["backfilled_until"] else ""))
     return st
+
+
+def needs_backfill(st, book, day, wl) -> bool:
+    """A session that was never traded although its watchlist exists now, or that started later than it should have."""
+    if not C.BACKFILL:
+        return False
+    if not st or st.get("status") == "no-report":
+        return True
+    return st.get("status") in ("open", "closed") and hm(st.get("start_after") or "00:00") > proper_start(book, day, wl)
+
+
+def catch_up(today, days=None):
+    """Fill earlier sessions a setup missed (no watchlist at the time) or started late, once their watchlist is here."""
+    d, left = today, days or C.BACKFILL_DAYS
+    while left > 0:
+        d -= timedelta(days=1)
+        if not C.is_trading_day(d):
+            continue
+        left -= 1
+        for b in C.BOOKS:
+            wl = load_json(watchlist_file(b, d))
+            if wl and needs_backfill(load_json(day_file(b, d)), b, d, wl):
+                try:
+                    backfill_day(b, d, wl)
+                except Exception as e:  # noqa: BLE001  (an old session must never stop today's trading)
+                    print(f"[{C.BOOKS[b]['short']}] {d}: could not fill in this session: {e}")
+
+
+def backfill_day(book, day, wl):
+    """Trade a finished session from its normal start on the real 5-minute candles and put it in the ledger."""
+    old = load_json(day_file(book, day))
+    st = new_state(book, day, wl, loaded_at=now_ist())
+    tickers = [w["ticker"] for w in st["watch"] if w["eligible"]]
+    age = (now_ist().date() - day).days
+    candles = fetch_candles(tickers, day, period="5d" if age < 4 else ("1mo" if age < 25 else "60d")) if tickers else {}
+    if len(candles) < 0.8 * len(tickers):
+        raise RuntimeError(f"candles for only {len(candles)} of {len(tickers)} stocks")
+    ev = process(st, candles)
+    if st["status"] == "open":
+        force_square_off(st, ev)
+    st["updated"] = now_ist().strftime("%Y-%m-%d %H:%M")
+    if old and old.get("loaded_at"):
+        save(old, book_dir(book) / "late_start" / f"{day}.json")
+    save(st, day_file(book, day))
+    drop_from_ledger(book, day)
+    append_ledger(st)
+    sort_ledger(book)
+    rebuild_summary(book)
+    print(f"[{C.BOOKS[book]['short']}] {day}: session filled in from price history\n{day_report(st)}")
+
+
+def alert_missing(book, day, now):
+    """One Telegram message per setup and day when its watchlist hasn't come (needs ~/.paper.env, like the other trader)."""
+    limit = "09:20" if book == "night" else "11:20"
+    mark = LOCAL / f"alert-{day}-{book}"
+    if now.hour * 60 + now.minute < hm(limit) or mark.exists():
+        return
+    try:
+        from paper.notify import send
+        ok = send(f"⚠️ {C.BOOKS[book]['label']}: no watchlist by {limit} today, so nothing is trading. "
+                  f"Check the Claude scheduled task. Once the list arrives, the day is filled in from the normal start.")
+    except Exception:  # noqa: BLE001
+        ok = False
+    if ok:
+        mark.parent.mkdir(parents=True, exist_ok=True)
+        mark.write_text(now.strftime("%H:%M"))
 
 
 def cmd_run(day):
@@ -392,6 +517,8 @@ def cmd_run(day):
     for b, st in books.items():
         if st is None:
             print(f"[{C.BOOKS[b]['short']}] {day}: no watchlist yet")
+            alert_missing(b, day, now)
+    catch_up(day)
     if not live:
         return
     tickers = {w["ticker"] for st in live.values() for w in st["watch"] if w["eligible"] or w["symbol"] in st["open"]}
@@ -427,8 +554,8 @@ def day_report(st) -> str:
 
 def cmd_close(day):
     for b in C.BOOKS:
-        st = ensure_state(b, day)
-        if st is None:
+        st = ensure_state(b, day, now_ist())
+        if st is None or st["status"] == "no-report":
             save(dict(date=str(day), book=b, label=C.BOOKS[b]["label"], status="no-report", watch=[], open={},
                       closed=[], skipped=[], events=[]), day_file(b, day))
             print(f"[{C.BOOKS[b]['short']}] {day}: no report today, nothing traded")
@@ -438,7 +565,7 @@ def cmd_close(day):
             tickers = {w["ticker"] for w in st["watch"] if w["eligible"] or w["symbol"] in st["open"]}
             try:
                 candles = fetch_candles(sorted(tickers), day, now=now_ist())
-                ev += process(st, candles, paused=True)
+                ev += process(st, candles, paused=is_paused(b))
             except Exception as e:  # noqa: BLE001  (never leave positions open because of a data error)
                 print(f"[{C.BOOKS[b]['short']}] candle fetch failed at close: {e}")
             if st["status"] == "open":
@@ -453,6 +580,7 @@ def cmd_close(day):
         if s.get("trades"):
             print(f"  since start: {s['trades']} trades over {s['days']} days, win rate {s['win_rate']}%, "
                   f"net {inr(s['net'])}, equity {inr(s['equity'])}")
+    catch_up(day)
 
 
 def cmd_replay(book, day, watchlist=None):
@@ -494,7 +622,7 @@ def cmd_check():
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["run", "close", "check", "replay"])
+    ap.add_argument("cmd", choices=["run", "close", "check", "replay", "backfill"])
     ap.add_argument("--date", help="YYYY-MM-DD (default: today IST)")
     ap.add_argument("--book", choices=list(C.BOOKS))
     ap.add_argument("--watchlist")
@@ -506,6 +634,7 @@ def main(argv=None):
     if a.cmd == "replay" and not a.book:
         ap.error("replay needs --book")
     {"run": lambda: cmd_run(day), "close": lambda: cmd_close(day), "check": cmd_check,
+     "backfill": lambda: catch_up(day + timedelta(days=1) if day < now_ist().date() else day, 1 if a.date else None),
      "replay": lambda: cmd_replay(a.book, day, a.watchlist)}[a.cmd]()
 
 

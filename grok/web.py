@@ -63,8 +63,9 @@ def book_payload(book: str) -> dict:
         opens = []
         for p in st.get("open", {}).values():
             ltp = p.get("ltp") or p["entry"]
-            opens.append(dict(p, unrealized=round((ltp - p["entry"]) * p["qty"], 2),
-                              pct=round((ltp / p["entry"] - 1) * 100, 2)))
+            buy, sell = p["entry"] * p["qty"], ltp * (1 - C.SLIPPAGE) * p["qty"]     # as if sold now, after all costs
+            net = round(sell - buy - E.charges(buy, sell), 2)
+            opens.append(dict(p, unrealized=net, pct=round(net / buy * 100, 2)))
         realized = round(sum(t["net"] for t in st.get("closed", [])), 2)
         unreal = round(sum(o["unrealized"] for o in opens), 2)
         watch = []
@@ -77,7 +78,8 @@ def book_payload(book: str) -> dict:
         order = {"holding": 0, "waiting": 1, "sold": 2, "excluded": 3}
         watch.sort(key=lambda x: (order[x["status"]], x["symbol"]))
         out["today"] = dict(date=st["date"], status=st["status"], report=st.get("report"),
-                            loaded_at=st.get("loaded_at"), processed_until=st.get("processed_until"),
+                            loaded_at=st.get("loaded_at"), start_after=st.get("start_after"),
+                            backfilled_until=st.get("backfilled_until"), processed_until=st.get("processed_until"),
                             updated=st.get("updated"), open=opens, closed=st.get("closed", []),
                             realized=realized, unrealized=unreal, watch=watch,
                             skipped=st.get("skipped", [])[-60:], events=st.get("events", [])[-60:][::-1])

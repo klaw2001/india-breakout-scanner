@@ -24,6 +24,7 @@
   .kpi .l { color:var(--muted); font-size:12px; }
   .pill { font-size:11px; font-weight:600; padding:2px 8px; border-radius:20px; background:#eef1f5; color:var(--muted); }
   .pill.live { background:#e3f4ea; color:var(--up); } .pill.paused { background:#fff1dc; color:var(--warn); }
+  .pill.fill { background:#e8eefc; color:var(--accent); }
   .pill.closed { background:#eef1f5; color:#454c57; }
   .row { display:flex; justify-content:space-between; align-items:center; margin-top:12px; gap:10px; flex-wrap:wrap; }
   .meta { color:var(--muted); font-size:12px; }
@@ -94,10 +95,10 @@ function card(b) {
   const live = t && b.is_today;
   const dayPnl = live ? (t.realized + t.unrealized) : null;
   return `<div class="card">
-    <h2>${esc(b.label)} <span class="pill ${sc}">${esc(st)}</span></h2>
+    <h2>${esc(b.label)} <span class="pill ${sc}">${esc(st)}</span>${live && t.backfilled_until ? ` <span class="pill fill" title="The watchlist arrived at ${esc(t.loaded_at)}. Trades up to ${t.backfilled_until} were filled in from the real 5-minute prices, by the normal rules.">Backfilled to ${t.backfilled_until}</span>` : ""}</h2>
     <div class="desc">${esc(b.report)} · buys from ${b.first_entry} · sells by 15:15</div>
     <div class="kpis">
-      <div class="kpi"><div class="v ${cls(dayPnl)}">${R(dayPnl)}</div><div class="l">Today P&L${live && t.unrealized ? " (incl. open " + R(t.unrealized) + ")" : ""}</div></div>
+      <div class="kpi"><div class="v ${cls(dayPnl)}">${R(dayPnl)}</div><div class="l">Today P&L${live && t.unrealized ? " (incl. open " + R(t.unrealized) + ", if sold now)" : ""}</div></div>
       <div class="kpi"><div class="v">${live ? t.open.length : 0} / 10</div><div class="l">Open positions</div></div>
       <div class="kpi"><div class="v">${live ? t.closed.length : 0}</div><div class="l">Trades closed today</div></div>
       <div class="kpi"><div class="v ${cls(s.net)}">${R(s.net ?? 0)}</div><div class="l">Net since start (after charges)</div></div>
@@ -122,8 +123,10 @@ function detail(b) {
   if (!t) return `<section><div class="empty">No watchlist yet for ${esc(b.label)}. It appears here once the scheduled task has read Grokbot's ${esc(b.report)}.</div></section>`;
   const tradeable = t.watch.filter(w => w.status !== "excluded").length;
   const name = r => `<b>${esc(r.symbol)}</b> <span class="n">${esc(r.name || "")}</span>`;
-  return `
-  <section><h3>Open positions <small>${t.open.length} of 10 slots · ₹1 lakh each</small></h3>
+  const fill = b.is_today && t.backfilled_until
+    ? `<div class="rules">This watchlist arrived late (${esc(t.loaded_at)}). Trades up to ${t.backfilled_until} were filled in afterwards from the real 5-minute prices, using the normal rules from ${b.first_entry}. Later trades are live.</div>` : "";
+  return fill + `
+  <section><h3>Open positions <small>${t.open.length} of 10 slots · ₹1 lakh each · P&L if sold now, after costs</small></h3>
     ${table([["Stock", name, "l"], ["Bought", r => r.entry_time], ["Qty", r => r.qty], ["Buy", r => P(r.entry)],
              ["Last", r => P(r.ltp) + ` <span class="n">${r.ltp_time || ""}</span>`],
              ["Stop", r => P(r.stop) + ` <span class="n">${esc(r.stop_rule)}</span>`], ["Target", r => P(r.target)],
@@ -144,7 +147,7 @@ function detail(b) {
             t.watch, "Empty watchlist.")}
   </section>
   <section><h3>Day by day <small>${s.days || 0} sessions · charges paid ${R(s.charges)} · max drawdown ${s.max_drawdown_pct ?? 0}%</small></h3>
-    ${table([["Date", r => r.date, "l"], ["Trades", r => r.trades], ["Winners", r => r.wins],
+    ${table([["Date", r => r.date + (r.backfilled ? ` <span class="tag sold">backfilled to ${esc(r.backfilled)}</span>` : ""), "l"], ["Trades", r => r.trades], ["Winners", r => r.wins],
              ["Net", r => `<span class="${cls(r.net)}">${R(r.net)}</span>`], ["Equity", r => R(r.equity)]],
             (s.daily || []).slice().reverse(), "No finished sessions yet.")}
   </section>

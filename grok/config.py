@@ -22,6 +22,11 @@ CANDLE_MINUTES = 5
 LAST_ENTRY = "14:45"         # no new buys on candles ending after this
 SQUARE_OFF = "15:15"         # everything still open is sold at the close of the 15:10-15:15 candle
 
+# Late watchlist (Claude task failed, email read late ...): trade the day from the setup's normal start on the real
+# 5-minute candles, instead of from the moment the list arrived. Never from before Grokbot's email was received.
+BACKFILL = True
+BACKFILL_DAYS = 5            # each run also fills any of the last 5 trading days that a setup missed
+
 # Which stocks
 GROUPS = ("above", "on", "near1", "near2")   # all four groups the report lists
 RESULTS_ALLOWED = ("Good",)                  # only stocks whose latest quarterly result is 🟢 Good

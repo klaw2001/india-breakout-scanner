@@ -25,8 +25,10 @@ MONTHS = {m: i for i, m in enumerate(
 
 NUM = r"[\d,]+\.\d+"
 ROW = re.compile(
-    rf"^\s*(?P<name>\S.*?)\s{{2,}}(?P<price>{NUM})\s+(?P<bo>{NUM})\s+(?P<vs>[+\-−]?\d+\.\d+)%\s+"
-    rf"(?P<inv>{NUM}|[—–-]|n/a)\s+(?P<tgt>{NUM}|[—–-]|n/a)\s+(?:W\s+)?(?P<w>above|below|on|not marked)"
+    rf"^\s*(?P<name>\S.*?)\s{{2,}}₹?(?P<price>{NUM})\s+₹?(?P<bo>{NUM})\s+(?P<vs>[+\-−]?\d+\.\d+)%\s+"
+    rf"₹?(?P<inv>{NUM}|[—–-]|n/a)\s+₹?(?P<tgt>{NUM}|[—–-]|n/a)\s+(?:W\s+)?(?P<w>above|below|on|not marked)"
+    # 29 Dec 2026 report: prices carry a ₹ sign, and a level can sit on the same line: "on (₹399.40)   below"
+    rf"(?:\s*\(₹?{NUM}\))?"
     # 10 Dec 2026 report: separate "Weekly breakout" and "Monthly breakout" columns without the W / M prefix
     rf"(?:\s+(?:M\s+)?(?P<m>above|below|on|not marked)\b)?\s*(?P<rest>.*)$")
 SYMBOL = re.compile(r"\b(NSE|BSE):([A-Z0-9][A-Z0-9&\-_.]*)")
@@ -45,7 +47,7 @@ def group_of(heading: str):
             return g
     return None
 VERDICT = re.compile(r"(Good|In-line|Bad|n/a)\b(.*)$")
-PAREN = re.compile(rf"\(({NUM})\)")
+PAREN = re.compile(rf"\(₹?({NUM})\)")
 M_LEVEL = re.compile(r"\bM\s+(above|below|on|not marked)")
 
 

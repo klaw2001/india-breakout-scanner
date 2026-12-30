@@ -47,7 +47,9 @@ def main(argv=None):
     upto = hm(t["processed_until"]) if t["processed_until"] else 0
     first = hm(C.BOOKS[a.book]["first_entry"])
     start_after = first - 5
-    if t.get("loaded_at"):
+    if t.get("start_after"):
+        start_after = hm(t["start_after"])
+    elif t.get("loaded_at"):
         start_after = max(start_after, hm(t["loaded_at"]) // 5 * 5)
     print(f"=== AUDIT {C.BOOKS[a.book]['label']} {day}: loaded {t.get('loaded_at')}, first candle after {fmt(start_after)}, "
           f"processed to {t['processed_until']}; {len(trades)} trades ({len(t['open'])} open, {len(t['closed'])} closed)")

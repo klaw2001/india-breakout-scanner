@@ -134,3 +134,11 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-30,night,CRAFTSMAN,Craftsman Automation,near1,09:25,13966.98,7,13268.63,cap 5%,16849.0,15:15,14371.81,square-off,2833.81,82.7,2751.11,2.9
 2026-12-30,night,METROPOLIS,Metropolis Healthcare,above,10:45,657.43,152,638.0,breakout,774.3,15:15,649.77,square-off,-1164.32,82.32,-1246.64,-1.17
 2026-12-30,night,ARVSMART,Arvind SmartSpaces,on,12:20,652.33,153,619.71,cap 5%,813.95,15:15,645.43,square-off,-1055.7,82.31,-1138.01,-1.06
+2026-12-31,night,CRAFTSMAN,Craftsman Automation,above,09:20,13958.98,7,13261.03,cap 5%,16849.0,15:15,13990.0,square-off,217.14,81.93,135.21,0.22
+2026-12-31,night,METROPOLIS,Metropolis Healthcare,above,09:20,653.03,153,638.0,breakout,774.3,15:15,666.72,square-off,2094.57,83.25,2011.32,2.1
+2026-12-31,night,INDHOTEL,Indian Hotels,near1,09:30,915.66,109,869.87,cap 5%,1064.3,15:15,921.29,square-off,613.67,82.79,530.88,0.61
+2026-12-31,night,ARVSMART,Arvind SmartSpaces,on,09:35,650.32,153,617.81,cap 5%,813.95,15:15,651.22,square-off,137.7,82.54,55.16,0.14
+2026-12-31,night,LANDMARK,Landmark Cars,near2,09:50,440.67,226,418.64,cap 5%,464.05,15:15,436.38,square-off,-969.54,82.26,-1051.8,-0.97
+2026-12-31,night,MOTILALOFS,Motilal Oswal,on,11:10,1333.37,74,1266.7,cap 5%,1603.9,15:15,1347.53,square-off,1047.84,82.51,965.33,1.06
+2026-12-31,night,AETHER,Aether Industries,above,12:30,2118.06,47,2012.16,cap 5%,2567.3,15:15,2106.65,square-off,-536.27,82.37,-618.64,-0.54
+2026-12-31,night,LEMONTREE,Lemon Tree Hotels,above,13:20,113.41,881,107.74,cap 5%,145.84,15:15,113.01,square-off,-352.4,82.55,-434.95,-0.35

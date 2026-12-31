@@ -130,3 +130,11 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-30,day,METROPOLIS,Metropolis Healthcare,above,10:45,657.43,152,638.0,breakout,774.3,15:15,649.77,square-off,-1164.32,82.32,-1246.64,-1.17
 2026-12-30,day,INDHOTEL,Indian Hotels,above,10:45,926.26,107,879.95,cap 5%,1064.3,15:15,928.44,square-off,233.26,82.43,150.83,0.24
 2026-12-30,day,SANSERA,Sansera Engineering,near1,11:50,5539.37,18,5262.4,cap 5%,6508.0,15:15,5479.26,square-off,-1081.98,82.27,-1164.25,-1.09
+2026-12-31,day,ARVSMART,Arvind SmartSpaces,on,10:45,651.08,153,618.52,cap 5%,813.95,15:15,651.22,square-off,21.42,82.55,-61.13,0.02
+2026-12-31,day,CRAFTSMAN,Craftsman Automation,above,10:45,13944.97,7,13247.72,cap 5%,16849.0,15:15,13990.0,square-off,315.21,81.93,233.28,0.32
+2026-12-31,day,METROPOLIS,Metropolis Healthcare,above,10:45,656.83,152,638.0,breakout,774.3,15:15,666.72,square-off,1503.28,83.06,1420.22,1.51
+2026-12-31,day,INDHOTEL,Indian Hotels,on,10:45,917.76,108,871.87,cap 5%,1064.3,15:15,921.29,square-off,381.24,82.48,298.76,0.38
+2026-12-31,day,MOTILALOFS,Motilal Oswal,on,11:10,1333.37,74,1266.7,cap 5%,1603.9,15:15,1347.53,square-off,1047.84,82.51,965.33,1.06
+2026-12-31,day,AETHER,Aether Industries,near1,12:30,2118.06,47,2012.16,cap 5%,2567.3,15:15,2106.65,square-off,-536.27,82.37,-618.64,-0.54
+2026-12-31,day,LEMONTREE,Lemon Tree Hotels,on,13:20,113.41,881,107.74,cap 5%,145.84,15:15,113.01,square-off,-352.4,82.55,-434.95,-0.35
+2026-12-31,day,LANDMARK,Landmark Cars,above,13:30,437.22,228,415.36,cap 5%,464.05,15:15,436.38,square-off,-191.52,82.51,-274.03,-0.19

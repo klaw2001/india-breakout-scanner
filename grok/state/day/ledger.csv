@@ -138,3 +138,13 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-31,day,AETHER,Aether Industries,near1,12:30,2118.06,47,2012.16,cap 5%,2567.3,15:15,2106.65,square-off,-536.27,82.37,-618.64,-0.54
 2026-12-31,day,LEMONTREE,Lemon Tree Hotels,on,13:20,113.41,881,107.74,cap 5%,145.84,15:15,113.01,square-off,-352.4,82.55,-434.95,-0.35
 2026-12-31,day,LANDMARK,Landmark Cars,above,13:30,437.22,228,415.36,cap 5%,464.05,15:15,436.38,square-off,-191.52,82.51,-274.03,-0.19
+2027-01-01,day,LEMONTREE,Lemon Tree Hotels,on,10:45,113.18,883,107.52,cap 5%,145.84,15:15,113.9,square-off,635.76,82.84,552.92,0.64
+2027-01-01,day,ARVSMART,Arvind SmartSpaces,above,10:45,658.98,151,626.03,cap 5%,813.95,15:15,656.92,square-off,-311.06,82.42,-393.48,-0.31
+2027-01-01,day,FORCEMOT,Force Motors,above,10:45,27888.94,3,27100.0,breakout,33845.0,15:15,28105.94,square-off,651.0,77.07,573.93,0.78
+2027-01-01,day,CRAFTSMAN,Craftsman Automation,on,10:45,13915.95,7,13220.16,cap 5%,16849.0,15:15,13687.15,square-off,-1601.6,81.3,-1682.9,-1.64
+2027-01-01,day,AETHER,Aether Industries,above,10:45,2169.08,46,2112.3,breakout,2567.3,15:15,2152.92,square-off,-743.36,82.39,-825.75,-0.75
+2027-01-01,day,INDHOTEL,Indian Hotels,above,10:45,918.66,108,872.73,cap 5%,1064.3,15:15,908.95,square-off,-1048.68,82.1,-1130.78,-1.06
+2027-01-01,day,GROWW,Groww,above,10:45,250.87,398,238.32,cap 5%,289.95,15:15,249.99,square-off,-350.24,82.53,-432.77,-0.35
+2027-01-01,day,ARVIND,Arvind,on,10:45,550.63,181,523.09,cap 5%,632.25,15:15,549.43,square-off,-217.2,82.5,-299.7,-0.22
+2027-01-01,day,TITAGARH,Titagarh Rail Systems,above,10:45,719.81,138,696.2,invalidation,802.0,15:15,727.24,square-off,1025.34,82.74,942.6,1.03
+2027-01-01,day,ABCAPITAL,Aditya Birla Capital,near1,10:50,410.41,243,389.88,cap 5%,484.9,15:15,411.14,square-off,177.39,82.64,94.75,0.18

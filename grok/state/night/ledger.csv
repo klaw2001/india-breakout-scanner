@@ -142,3 +142,14 @@ date,book,symbol,name,group,entry_time,entry,qty,stop,stop_rule,target,exit_time
 2026-12-31,night,MOTILALOFS,Motilal Oswal,on,11:10,1333.37,74,1266.7,cap 5%,1603.9,15:15,1347.53,square-off,1047.84,82.51,965.33,1.06
 2026-12-31,night,AETHER,Aether Industries,above,12:30,2118.06,47,2012.16,cap 5%,2567.3,15:15,2106.65,square-off,-536.27,82.37,-618.64,-0.54
 2026-12-31,night,LEMONTREE,Lemon Tree Hotels,above,13:20,113.41,881,107.74,cap 5%,145.84,15:15,113.01,square-off,-352.4,82.55,-434.95,-0.35
+2027-01-01,night,YUKEN,YUKEN,on,09:20,1079.04,92,1025.09,cap 5%,1193.4,09:45,1022.69,stop,-5184.2,80.93,-5265.13,-5.22
+2027-01-01,night,ARVSMART,Arvind SmartSpaces,on,09:20,654.03,152,621.33,cap 5%,813.95,15:15,656.92,square-off,439.28,82.6,356.68,0.44
+2027-01-01,night,FORCEMOT,Force Motors,on,09:20,27428.71,3,26057.27,cap 5%,33845.0,15:15,28105.94,square-off,2031.69,76.98,1954.71,2.47
+2027-01-01,night,CRAFTSMAN,Craftsman Automation,above,09:20,14052.02,7,13349.42,cap 5%,16849.0,15:15,13687.15,square-off,-2554.09,81.37,-2635.46,-2.6
+2027-01-01,night,MOTILALOFS,Motilal Oswal,above,09:20,1351.08,74,1283.52,cap 5%,1603.9,15:15,1389.8,square-off,2865.28,83.5,2781.78,2.87
+2027-01-01,night,GROWW,Groww,above,09:20,247.82,403,235.43,cap 5%,289.95,15:15,249.99,square-off,874.51,82.89,791.62,0.88
+2027-01-01,night,INDHOTEL,Indian Hotels,above,09:20,919.66,108,873.68,cap 5%,1064.3,15:15,908.95,square-off,-1156.68,82.11,-1238.79,-1.16
+2027-01-01,night,ARVIND,Arvind,above,09:20,551.83,181,524.23,cap 5%,632.25,15:15,549.43,square-off,-434.4,82.51,-516.91,-0.43
+2027-01-01,night,TITAGARH,TITAGARH,above,09:20,726.36,137,696.2,invalidation,802.0,15:15,727.24,square-off,120.56,82.54,38.02,0.12
+2027-01-01,night,LEMONTREE,Lemon Tree Hotels,on,09:25,113.04,884,107.38,cap 5%,145.84,15:15,113.9,square-off,760.24,82.87,677.37,0.76
+2027-01-01,night,AETHER,Aether Industries,on,09:45,2147.37,46,2040.0,cap 5%,2567.3,15:15,2152.92,square-off,255.3,82.32,172.98,0.26

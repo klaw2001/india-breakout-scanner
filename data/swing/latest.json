@@ -5,23 +5,23 @@
   "short": "Swing",
   "session_date": "2027-01-01",
   "session_label": "1 Jan 2027 (Fri)",
-  "generated_at": "2027-01-01T14:23:21Z",
-  "generated_ist": "01 Jan 2027 19:53 IST",
+  "generated_at": "2027-01-01T20:54:12Z",
+  "generated_ist": "02 Jan 2027 02:24 IST",
   "universe": "nifty500",
   "universe_size": 501,
   "indices": 12,
-  "scanned": 509,
-  "stale": 2,
+  "scanned": 497,
+  "stale": 14,
   "illiquid": 0,
   "nodata": 2,
   "errors": 0,
-  "filled_from_bhavcopy": 0,
+  "filled_from_bhavcopy": 497,
   "counts": {
    "above": 35,
    "on": 1,
    "near1": 15,
-   "near2": 14,
-   "far": 440,
+   "near2": 13,
+   "far": 429,
    "extended": 4
   },
   "vol_confirmed_above": 17,
@@ -48,8 +48,12 @@
    "universe nifty500: 501 symbols",
    "yahoo: 511 of 513 tickers returned data",
    "bhavcopy 2027-01-01: 3027 rows from nsearchives.nseindia.com",
+   "yahoo's latest NSE bar is 2026-12-31; session 2027-01-01 taken from the NSE bhavcopy",
    "stale BIRET.NS: last bar 2026-12-31 00:00:00",
-   "stale EMBASSY.NS: last bar 2026-12-31 00:00:00"
+   "stale EMBASSY.NS: last bar 2026-12-31 00:00:00",
+   "stale ^NSEI: last bar 2026-12-31 00:00:00",
+   "stale ^NSEBANK: last bar 2026-12-31 00:00:00",
+   "stale NIFTY_FIN_SERVICE.NS: last bar 2026-12-31 00:00:00"
   ]
  },
  "rows": [
@@ -1241,31 +1245,6 @@
    "ticker": "NESTLEIND.NS",
    "index": false,
    "deliv": 51.97
-  },
-  {
-   "close": 31212.9,
-   "level": 31769.55,
-   "diff": -1.75,
-   "group": "near2",
-   "days": 0,
-   "kind": "overhead",
-   "level_date": "2026-12-18",
-   "atr": 468.64,
-   "inv": 30040.15,
-   "target": 35228.35,
-   "w": {
-    "level": 29224.85,
-    "above": true
-   },
-   "m": {
-    "level": 23907.9,
-    "above": true
-   },
-   "symbol": "CNXPHARMA",
-   "name": "Nifty Pharma",
-   "code": "NSE:CNXPHARMA",
-   "ticker": "^CNXPHARMA",
-   "index": true
   },
   {
    "close": 1794.8,

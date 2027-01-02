@@ -1035,6 +1035,13 @@
   "checked": "2026-12-01",
   "source": "web search"
  },
+ "EIMCOELECO": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Standalone: Rev ₹57 Cr +71%, PAT ₹7.8 Cr +46% YoY",
+  "checked": "2027-01-02",
+  "source": "web search"
+ },
  "ELGIEQUIP": {
   "quarter": "Q2 FY27",
   "verdict": "In-line",
@@ -1343,6 +1350,13 @@
   "checked": "2026-12-05",
   "source": "web search"
  },
+ "HALDYNGL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹140 Cr +21%, PAT ₹12.8 Cr +88% YoY",
+  "checked": "2027-01-02",
+  "source": "web search"
+ },
  "HARSHA": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1483,6 +1497,13 @@
   "checked": "2026-12-08",
   "source": "web search"
  },
+ "INDGN": {
+  "quarter": "Q2 FY27",
+  "verdict": "In-line",
+  "text": "Rev ₹1,122 Cr +40%, PAT ₹112 Cr +10% YoY",
+  "checked": "2027-01-02",
+  "source": "web search"
+ },
  "INDHOTEL": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1496,6 +1517,13 @@
   "text": "Net loss ₹1,879 Cr (vs −₹2,582 Cr); loss wider than estimates on fuel + ₹1,333 Cr forex hit",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "INDOCO": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹520 Cr +7%, PAT ₹19.5 Cr vs loss ₹9.2 Cr (incl. ₹37 Cr one-off gain) YoY",
+  "checked": "2027-01-02",
+  "source": "web search"
  },
  "INDUSINDBK": {
   "quarter": "Q2 FY27",
@@ -1560,6 +1588,13 @@
   "checked": "2026-12-02",
   "source": "web search"
  },
+ "IVALUE": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹192 Cr -42%, PAT ₹23.6 Cr -20% YoY",
+  "checked": "2027-01-02",
+  "source": "web search"
+ },
  "IXIGO": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1614,6 +1649,13 @@
   "verdict": "Good",
   "text": "Rev ₹6,368 Cr +23%, PAT ₹1,141 Cr +38% YoY",
   "checked": "2026-12-18",
+  "source": "web search"
+ },
+ "JSWHL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹166.6 Cr +99%, PAT ₹130.9 Cr +95% YoY",
+  "checked": "2027-01-02",
   "source": "web search"
  },
  "JSWINFRA": {
@@ -1721,6 +1763,20 @@
   "checked": "2026-12-10",
   "source": "web search"
  },
+ "KRISHANA": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Standalone: Rev ₹703 Cr +16%, PAT ₹77.9 Cr +135% YoY",
+  "checked": "2027-01-02",
+  "source": "web search"
+ },
+ "KSCL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹244 Cr +12%, loss ₹8.8 Cr (narrower than ₹16.2 Cr loss) YoY",
+  "checked": "2027-01-02",
+  "source": "web search"
+ },
  "LALPATHLAB": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
@@ -1811,6 +1867,13 @@
   "text": "Rev ₹3,040 Cr +12%; PAT ₹548 Cr +67% (+16.5% ex ₹165 Cr one-off), beat consensus",
   "checked": "2026-11-15",
   "source": "Grok scan 26 Nov 2026 (cache checked 15 Nov)"
+ },
+ "LUMAXIND": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹1,342 Cr +33%, PAT ₹52 Cr +46% YoY",
+  "checked": "2027-01-02",
+  "source": "web search"
  },
  "LUPIN": {
   "quarter": "Q2 FY27",
@@ -1917,11 +1980,25 @@
   "checked": "2026-12-21",
   "source": "web search"
  },
+ "MIIL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Bad",
+  "text": "Rev ₹15.3 Cr +74%, PAT ₹0.7 Cr -41% YoY",
+  "checked": "2027-01-02",
+  "source": "web search"
+ },
  "MINDACORP": {
   "quarter": "Q2 FY27",
   "verdict": "Good",
   "text": "Rev ₹2,189 Cr +43%, PAT ₹143 Cr +69% YoY",
   "checked": "2026-12-11",
+  "source": "web search"
+ },
+ "MMFL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹537 Cr +40%, PAT ₹41.7 Cr, more than doubled YoY",
+  "checked": "2027-01-02",
   "source": "web search"
  },
  "MOTHERSON": {
@@ -2321,6 +2398,13 @@
   "verdict": "Good",
   "text": "Rev ₹1,405 Cr +55%, PAT ₹70.6 Cr vs ₹9.5 Cr loss YoY",
   "checked": "2026-12-03",
+  "source": "web search"
+ },
+ "RPEL": {
+  "quarter": "Q2 FY27",
+  "verdict": "Good",
+  "text": "Rev ₹92.8 Cr +46%, PAT ₹21.6 Cr +56% YoY",
+  "checked": "2027-01-02",
   "source": "web search"
  },
  "RUBICON": {
